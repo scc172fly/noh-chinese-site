@@ -1,5 +1,7 @@
 # HoN 重生中文资料站
 
+**[打开 HoN 中文资料站](https://scc172fly.github.io/noh-chinese-site/)**
+
 Heroes of Newerth Reborn 官网公开资料的中文静态快照。原站入口：
 https://heroesofnewerth.com/zh-hans/learnatorium/
 
