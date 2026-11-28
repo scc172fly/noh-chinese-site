@@ -1,0 +1,67 @@
+{
+  "incremental_pending": [],
+  "manual_exact_overrides": 1027,
+  "preserved_custom_labels": [
+    {
+      "idx": 244,
+      "en": "pogi",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "idx": 245,
+      "en": "Ting",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "idx": 300,
+      "en": "arc val drg",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "idx": 322,
+      "en": "https://www.twitch.tv/thefrenchguyzlive",
+      "reason": "原始网址，保留地址以维持链接目标"
+    },
+    {
+      "idx": 325,
+      "en": "www.twitch.tv/thefrenchguyzlive",
+      "reason": "原始网址，保留地址以维持链接目标"
+    },
+    {
+      "idx": 327,
+      "en": "www.youtube.com/@TheFrenchGuyzLive",
+      "reason": "原始网址，保留地址以维持链接目标"
+    },
+    {
+      "idx": 635,
+      "en": "Muloch'",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "idx": 636,
+      "en": "babb babble bab ba ba babb bable babels bublibibbum",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "idx": 676,
+      "en": "lorkorlor",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    },
+    {
+      "incremental_id": 297,
+      "en": "GM_EDIT",
+      "reason": "玩家昵称、占位或含义不明的自定义标签，保留原文"
+    }
+  ],
+  "remaining": [],
+  "numeric_mismatches": 0,
+  "non_numeric_slang_normalization": [
+    {
+      "idx": 403,
+      "source_token": "b4",
+      "meaning": "before / 之前",
+      "occurrences": 2,
+      "reason": "数字4属于英文短信缩写，不是游戏数值；按词义翻译。"
+    }
+  ]
+}

@@ -1,0 +1,3151 @@
+{
+  "scope": "实际构建使用记录与此前审校清单比对后补审的388个键；包括没有data-en包装的option、组合标题和原样保留项。",
+  "reviewed_count": 388,
+  "baseline_translated_keys": 44,
+  "baseline_identity_keys": 344,
+  "baseline_identity_classes": {
+    "source_already_chinese": 206,
+    "source_custom_title": 62,
+    "source_author": 37,
+    "identifier_brand_unit_or_name": 39
+  },
+  "correction_count": 2,
+  "corrections": [
+    {
+      "en": "100% RageBait",
+      "method": "reviewed-override",
+      "before": "100% RageBait",
+      "after": "100% 引战钓鱼",
+      "classification": "descriptive_guide_title",
+      "reason": "源作者为Master0ogway，此项是夜行猎犬攻略的描述性标题；翻译RageBait的激怒、钓鱼含义，保留100%。",
+      "routes": [
+        "/guides/7b0185d4-598c-48e0-80f8-c2e49c9eeb75"
+      ]
+    },
+    {
+      "en": "Gold Pack",
+      "method": "inline-glossary",
+      "before": "金币礼包",
+      "after": "黄金礼包",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "这是与青铜、白银并列的黄金礼包档位；不是金币货币礼包。",
+      "routes": [
+        "/patch-notes/0.13.1"
+      ]
+    }
+  ],
+  "reviewed_keys": [
+    {
+      "en": "经典 MOBA，强势回归。",
+      "method": "glossary",
+      "before": "经典 MOBA，强势回归。",
+      "after": "经典 MOBA，强势回归。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Heroes of Newerth Reborn: 经典 MOBA，强势回归。比你记忆中的更精彩",
+      "method": "glossary",
+      "before": "超神英雄：重生: 经典 MOBA，强势回归。比你记忆中的更精彩",
+      "after": "超神英雄：重生: 经典 MOBA，强势回归。比你记忆中的更精彩",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "GM · 游戏管理员",
+      "method": "glossary",
+      "before": "GM · 游戏管理员",
+      "after": "GM · 游戏管理员",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 的职责",
+      "method": "glossary",
+      "before": "GM 的职责",
+      "after": "GM 的职责",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "将存疑或严重的案例上报。高级 GM 负责审核申诉，意见僵持时将交由任意符合条件的 GM 重新进行盲审。",
+      "method": "glossary",
+      "before": "将存疑或严重的案例上报。高级 GM 负责审核申诉，意见僵持时将交由任意符合条件的 GM 重新进行盲审。",
+      "after": "将存疑或严重的案例上报。高级 GM 负责审核申诉，意见僵持时将交由任意符合条件的 GM 重新进行盲审。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "晋升高级 GM",
+      "method": "glossary",
+      "before": "晋升高级 GM",
+      "after": "晋升高级 GM",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "经验丰富的 GM 可晋升为高级 GM，负责指导新人、开展质量审核，并管理成员名单与排班轮换。",
+      "method": "glossary",
+      "before": "经验丰富的 GM 可晋升为高级 GM，负责指导新人、开展质量审核，并管理成员名单与排班轮换。",
+      "after": "经验丰富的 GM 可晋升为高级 GM，负责指导新人、开展质量审核，并管理成员名单与排班轮换。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "赚取 GM 积分",
+      "method": "glossary",
+      "before": "赚取 GM 积分",
+      "after": "赚取 GM 积分",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "完成符合条件的裁决、质量审核和项目里程碑即可获得 GM 积分，并可在 GM 商店中兑换。",
+      "method": "glossary",
+      "before": "完成符合条件的裁决、质量审核和项目里程碑即可获得 GM 积分，并可在 GM 商店中兑换。",
+      "after": "完成符合条件的裁决、质量审核和项目里程碑即可获得 GM 积分，并可在 GM 商店中兑换。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "与 GM 团队聊一聊，让我们更好地了解你。",
+      "method": "glossary",
+      "before": "与 GM 团队聊一聊，让我们更好地了解你。",
+      "after": "与 GM 团队聊一聊，让我们更好地了解你。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Kriknak",
+      "method": "reviewed-override",
+      "before": "Kriknak",
+      "after": "Kriknak",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "PAKKAD",
+      "method": "reviewed-override",
+      "before": "PAKKAD",
+      "after": "PAKKAD",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "ChaoPopzNaJa",
+      "method": "reviewed-override",
+      "before": "ChaoPopzNaJa",
+      "after": "ChaoPopzNaJa",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "AsuG",
+      "method": "reviewed-override",
+      "before": "AsuG",
+      "after": "AsuG",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "HONoob",
+      "method": "reviewed-override",
+      "before": "HONoob",
+      "after": "HONoob",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Mikey42",
+      "method": "reviewed-override",
+      "before": "Mikey42",
+      "after": "Mikey42",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Tesamento",
+      "method": "reviewed-override",
+      "before": "Tesamento",
+      "after": "Tesamento",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "ValdiValdiValdiValdiValdi",
+      "method": "reviewed-override",
+      "before": "ValdiValdiValdiValdiValdi",
+      "after": "ValdiValdiValdiValdiValdi",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "ValdiValdi",
+      "method": "reviewed-override",
+      "before": "ValdiValdi",
+      "after": "ValdiValdi",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "PrinceJackson",
+      "method": "reviewed-override",
+      "before": "PrinceJackson",
+      "after": "PrinceJackson",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "lorkorlor",
+      "method": "reviewed-override",
+      "before": "lorkorlor",
+      "after": "lorkorlor",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "pogi",
+      "method": "reviewed-override",
+      "before": "pogi",
+      "after": "pogi",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "xJEEDJAD",
+      "method": "reviewed-override",
+      "before": "xJEEDJAD",
+      "after": "xJEEDJAD",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "2",
+      "method": "reviewed-override",
+      "before": "2",
+      "after": "2",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+      "method": "reviewed-override",
+      "before": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+      "after": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Fookfay",
+      "method": "reviewed-override",
+      "before": "Fookfay",
+      "after": "Fookfay",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "EXISTANCE",
+      "method": "reviewed-override",
+      "before": "EXISTANCE",
+      "after": "EXISTANCE",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "alatoThunder",
+      "method": "reviewed-override",
+      "before": "alatoThunder",
+      "after": "alatoThunder",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Syzyty",
+      "method": "reviewed-override",
+      "before": "Syzyty",
+      "after": "Syzyty",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "jaja4",
+      "method": "reviewed-override",
+      "before": "jaja4",
+      "after": "jaja4",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "biclop",
+      "method": "reviewed-override",
+      "before": "biclop",
+      "after": "biclop",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "thaiD",
+      "method": "reviewed-override",
+      "before": "thaiD",
+      "after": "thaiD",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "ThaiD",
+      "method": "reviewed-override",
+      "before": "ThaiD",
+      "after": "ThaiD",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Pond",
+      "method": "reviewed-override",
+      "before": "Pond",
+      "after": "Pond",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Peh Jah Nam ja Tak",
+      "method": "reviewed-override",
+      "before": "Peh Jah Nam ja Tak",
+      "after": "Peh Jah Nam ja Tak",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "AdmiralPenguin",
+      "method": "reviewed-override",
+      "before": "AdmiralPenguin",
+      "after": "AdmiralPenguin",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Bloodydeadxd",
+      "method": "reviewed-override",
+      "before": "Bloodydeadxd",
+      "after": "Bloodydeadxd",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "BBB",
+      "method": "reviewed-override",
+      "before": "BBB",
+      "after": "BBB",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "PRO2",
+      "method": "reviewed-override",
+      "before": "PRO2",
+      "after": "PRO2",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Tepper",
+      "method": "reviewed-override",
+      "before": "Tepper",
+      "after": "Tepper",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "ww.tiktok.com/@thefrenchguyz",
+      "method": "reviewed-override",
+      "before": "ww.tiktok.com/@thefrenchguyz",
+      "after": "ww.tiktok.com/@thefrenchguyz",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "HoNAnnouncer",
+      "method": "reviewed-override",
+      "before": "HoNAnnouncer",
+      "after": "HoNAnnouncer",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Hugoslavia",
+      "method": "reviewed-override",
+      "before": "Hugoslavia",
+      "after": "Hugoslavia",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "spicyxd",
+      "method": "reviewed-override",
+      "before": "spicyxd",
+      "after": "spicyxd",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "babb babble bab ba ba babb bable babels bublibibbum",
+      "method": "reviewed-override",
+      "before": "babb babble bab ba ba babb bable babels bublibibbum",
+      "after": "babb babble bab ba ba babb bable babels bublibibbum",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "flamesut",
+      "method": "reviewed-override",
+      "before": "flamesut",
+      "after": "flamesut",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "asd",
+      "method": "reviewed-override",
+      "before": "asd",
+      "after": "asd",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "CodexMaster69",
+      "method": "reviewed-override",
+      "before": "CodexMaster69",
+      "after": "CodexMaster69",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "MongKo1rama",
+      "method": "reviewed-override",
+      "before": "MongKo1rama",
+      "after": "MongKo1rama",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "888",
+      "method": "reviewed-override",
+      "before": "888",
+      "after": "888",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "NNNNNNNNNN",
+      "method": "reviewed-override",
+      "before": "NNNNNNNNNN",
+      "after": "NNNNNNNNNN",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Donzii",
+      "method": "reviewed-override",
+      "before": "Donzii",
+      "after": "Donzii",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "diepille",
+      "method": "reviewed-override",
+      "before": "diepille",
+      "after": "diepille",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "insanbronarch1",
+      "method": "reviewed-override",
+      "before": "insanbronarch1",
+      "after": "insanbronarch1",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "d2jsp",
+      "method": "reviewed-override",
+      "before": "d2jsp",
+      "after": "d2jsp",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Yanimba",
+      "method": "reviewed-override",
+      "before": "Yanimba",
+      "after": "Yanimba",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "KNT",
+      "method": "reviewed-override",
+      "before": "KNT",
+      "after": "KNT",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Q8Riew",
+      "method": "reviewed-override",
+      "before": "Q8Riew",
+      "after": "Q8Riew",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "8888",
+      "method": "reviewed-override",
+      "before": "8888",
+      "after": "8888",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "colic",
+      "method": "reviewed-override",
+      "before": "colic",
+      "after": "colic",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "PlagueZ",
+      "method": "reviewed-override",
+      "before": "PlagueZ",
+      "after": "PlagueZ",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "AleshaDance1",
+      "method": "reviewed-override",
+      "before": "AleshaDance1",
+      "after": "AleshaDance1",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Lavenol",
+      "method": "reviewed-override",
+      "before": "Lavenol",
+      "after": "Lavenol",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "DeadVoop_01",
+      "method": "reviewed-override",
+      "before": "DeadVoop_01",
+      "after": "DeadVoop_01",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "kiki",
+      "method": "reviewed-override",
+      "before": "kiki",
+      "after": "kiki",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "/// SAMOGON \\\\\\",
+      "method": "reviewed-override",
+      "before": "/// SAMOGON \\\\\\",
+      "after": "/// SAMOGON \\\\\\",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "insanbrompage2",
+      "method": "reviewed-override",
+      "before": "insanbrompage2",
+      "after": "insanbrompage2",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "mypriv",
+      "method": "reviewed-override",
+      "before": "mypriv",
+      "after": "mypriv",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "YANIMBAZ",
+      "method": "reviewed-override",
+      "before": "YANIMBAZ",
+      "after": "YANIMBAZ",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "GosuPhantary",
+      "method": "reviewed-override",
+      "before": "GosuPhantary",
+      "after": "GosuPhantary",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Ting",
+      "method": "reviewed-override",
+      "before": "Ting",
+      "after": "Ting",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "ParAL",
+      "method": "reviewed-override",
+      "before": "ParAL",
+      "after": "ParAL",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "LOLINYOURFACE",
+      "method": "reviewed-override",
+      "before": "LOLINYOURFACE",
+      "after": "LOLINYOURFACE",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "ULTRAPULTRA",
+      "method": "reviewed-override",
+      "before": "ULTRAPULTRA",
+      "after": "ULTRAPULTRA",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "BubTonick",
+      "method": "reviewed-override",
+      "before": "BubTonick",
+      "after": "BubTonick",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "hab",
+      "method": "reviewed-override",
+      "before": "hab",
+      "after": "hab",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "100% RageBait",
+      "method": "reviewed-override",
+      "before": "100% RageBait",
+      "after": "100% 引战钓鱼",
+      "classification": "descriptive_guide_title",
+      "reason": "源作者为Master0ogway，此项是夜行猎犬攻略的描述性标题；翻译RageBait的激怒、钓鱼含义，保留100%。",
+      "routes": [
+        "/guides/7b0185d4-598c-48e0-80f8-c2e49c9eeb75"
+      ]
+    },
+    {
+      "en": "Loveyou_Morethan 3000",
+      "method": "reviewed-override",
+      "before": "Loveyou_Morethan 3000",
+      "after": "Loveyou_Morethan 3000",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Theory",
+      "method": "reviewed-override",
+      "before": "Theory",
+      "after": "Theory",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "BlG",
+      "method": "reviewed-override",
+      "before": "BlG",
+      "after": "BlG",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "POngfat",
+      "method": "reviewed-override",
+      "before": "POngfat",
+      "after": "POngfat",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "herrtorta",
+      "method": "reviewed-override",
+      "before": "herrtorta",
+      "after": "herrtorta",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "pirreskomp",
+      "method": "reviewed-override",
+      "before": "pirreskomp",
+      "after": "pirreskomp",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "winguT",
+      "method": "reviewed-override",
+      "before": "winguT",
+      "after": "winguT",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "sop agi",
+      "method": "reviewed-override",
+      "before": "sop agi",
+      "after": "sop agi",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Mind",
+      "method": "reviewed-override",
+      "before": "Mind",
+      "after": "Mind",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Gustav",
+      "method": "reviewed-override",
+      "before": "Gustav",
+      "after": "Gustav",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "----",
+      "method": "reviewed-override",
+      "before": "----",
+      "after": "----",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "jaja44",
+      "method": "reviewed-override",
+      "before": "jaja44",
+      "after": "jaja44",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "arc val drg",
+      "method": "reviewed-override",
+      "before": "arc val drg",
+      "after": "arc val drg",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "toome010",
+      "method": "reviewed-override",
+      "before": "toome010",
+      "after": "toome010",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Wowee",
+      "method": "reviewed-override",
+      "before": "Wowee",
+      "after": "Wowee",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Hellbing",
+      "method": "reviewed-override",
+      "before": "Hellbing",
+      "after": "Hellbing",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "BullNymph",
+      "method": "reviewed-override",
+      "before": "BullNymph",
+      "after": "BullNymph",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "SGT_Milktash",
+      "method": "reviewed-override",
+      "before": "SGT_Milktash",
+      "after": "SGT_Milktash",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "ArmaCorrupt",
+      "method": "reviewed-override",
+      "before": "ArmaCorrupt",
+      "after": "ArmaCorrupt",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "BullNympho",
+      "method": "reviewed-override",
+      "before": "BullNympho",
+      "after": "BullNympho",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Custy",
+      "method": "reviewed-override",
+      "before": "Custy",
+      "after": "Custy",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Elba",
+      "method": "reviewed-override",
+      "before": "Elba",
+      "after": "Elba",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Guconanzaahi",
+      "method": "reviewed-override",
+      "before": "Guconanzaahi",
+      "after": "Guconanzaahi",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "MGS",
+      "method": "reviewed-override",
+      "before": "MGS",
+      "after": "MGS",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "insanebrompage1",
+      "method": "reviewed-override",
+      "before": "insanebrompage1",
+      "after": "insanebrompage1",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Pope",
+      "method": "reviewed-override",
+      "before": "Pope",
+      "after": "Pope",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "LordSellFy_01",
+      "method": "reviewed-override",
+      "before": "LordSellFy_01",
+      "after": "LordSellFy_01",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Kups Wasupp",
+      "method": "reviewed-override",
+      "before": "Kups Wasupp",
+      "after": "Kups Wasupp",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Hag",
+      "method": "reviewed-override",
+      "before": "Hag",
+      "after": "Hag",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "GM_EDIT",
+      "method": "reviewed-override",
+      "before": "GM_EDIT",
+      "after": "GM_EDIT",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "Dfs123",
+      "method": "reviewed-override",
+      "before": "Dfs123",
+      "after": "Dfs123",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "FixTwix",
+      "method": "reviewed-override",
+      "before": "FixTwix",
+      "after": "FixTwix",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "VindGuard",
+      "method": "reviewed-override",
+      "before": "VindGuard",
+      "after": "VindGuard",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Haggardo",
+      "method": "reviewed-override",
+      "before": "Haggardo",
+      "after": "Haggardo",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "mujiah97",
+      "method": "reviewed-override",
+      "before": "mujiah97",
+      "after": "mujiah97",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "arya",
+      "method": "reviewed-override",
+      "before": "arya",
+      "after": "arya",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "อีอี",
+      "method": "reviewed-override",
+      "before": "อีอี",
+      "after": "อีอี",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "RENZOOOOOOOOOOOO",
+      "method": "reviewed-override",
+      "before": "RENZOOOOOOOOOOOO",
+      "after": "RENZOOOOOOOOOOOO",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Muloch'",
+      "method": "reviewed-override",
+      "before": "Muloch'",
+      "after": "Muloch'",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Mikey",
+      "method": "reviewed-override",
+      "before": "Mikey",
+      "after": "Mikey",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "xHisokax",
+      "method": "reviewed-override",
+      "before": "xHisokax",
+      "after": "xHisokax",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "hagras",
+      "method": "reviewed-override",
+      "before": "hagras",
+      "after": "hagras",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "OTide",
+      "method": "reviewed-override",
+      "before": "OTide",
+      "after": "OTide",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Kor 4 Dai Bor",
+      "method": "reviewed-override",
+      "before": "Kor 4 Dai Bor",
+      "after": "Kor 4 Dai Bor",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "itskerpaal",
+      "method": "reviewed-override",
+      "before": "itskerpaal",
+      "after": "itskerpaal",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "asdf",
+      "method": "reviewed-override",
+      "before": "asdf",
+      "after": "asdf",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "BullEmp",
+      "method": "reviewed-override",
+      "before": "BullEmp",
+      "after": "BullEmp",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "akitunluvdaisy",
+      "method": "reviewed-override",
+      "before": "akitunluvdaisy",
+      "after": "akitunluvdaisy",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "lorgorlor",
+      "method": "reviewed-override",
+      "before": "lorgorlor",
+      "after": "lorgorlor",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "DRIZLO",
+      "method": "reviewed-override",
+      "before": "DRIZLO",
+      "after": "DRIZLO",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "fullsend",
+      "method": "reviewed-override",
+      "before": "fullsend",
+      "after": "fullsend",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "UncleBill",
+      "method": "reviewed-override",
+      "before": "UncleBill",
+      "after": "UncleBill",
+      "classification": "source_author",
+      "reason": "与公开攻略 authorName 精确匹配，作为作者昵称保留。"
+    },
+    {
+      "en": "AlphaThunder",
+      "method": "reviewed-override",
+      "before": "AlphaThunder",
+      "after": "AlphaThunder",
+      "classification": "source_custom_title",
+      "reason": "已回查攻略名和作者及英雄/物品语境；个人标识、未知简称或音译无可靠展开依据，保留原字形。"
+    },
+    {
+      "en": "Heroes of Newerth: Reborn",
+      "method": "glossary",
+      "before": "Heroes of Newerth: Reborn",
+      "after": "Heroes of Newerth: Reborn",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "Kongor Studios 让愿景成为现实",
+      "method": "reviewed-override",
+      "before": "Kongor Studios 让愿景成为现实",
+      "after": "Kongor Studios 让愿景成为现实",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Garena 对该系列的持续投入",
+      "method": "glossary",
+      "before": "Garena 对该系列的持续投入",
+      "after": "Garena 对该系列的持续投入",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "关于 Garena",
+      "method": "glossary",
+      "before": "关于 Garena",
+      "after": "关于 Garena",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Garena 隶属于全球领先的消费互联网公司 Sea Limited（NYSE:SE）。除 Garena 外，Sea 的其他核心业务还包括电商平台 Shopee 和数字金融服务平台 SeaMoney。Sea 的使命是以科技改善消费者和小型企业的生活。",
+      "method": "glossary",
+      "before": "Garena 隶属于全球领先的消费互联网公司 Sea Limited（NYSE:SE）。除 Garena 外，Sea 的其他核心业务还包括电商平台 Shopee 和数字金融服务平台 SeaMoney。Sea 的使命是以科技改善消费者和小型企业的生活。",
+      "after": "Garena 隶属于全球领先的消费互联网公司 Sea Limited（NYSE:SE）。除 Garena 外，Sea 的其他核心业务还包括电商平台 Shopee 和数字金融服务平台 SeaMoney。Sea 的使命是以科技改善消费者和小型企业的生活。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "官方服务器于 2022 年 6 月关闭。停服之后，由社区运营的服务器 Project KONGOR 让这款游戏得以继续游玩。",
+      "method": "glossary",
+      "before": "官方服务器于 2022 年 6 月关闭。停服之后，由社区运营的服务器 Project KONGOR 让这款游戏得以继续游玩。",
+      "after": "官方服务器于 2022 年 6 月关闭。停服之后，由社区运营的服务器 Project KONGOR 让这款游戏得以继续游玩。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Windows 10 或更高版本",
+      "method": "glossary",
+      "before": "Windows 10 或更高版本",
+      "after": "Windows 10 或更高版本",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "8 GB",
+      "method": "glossary",
+      "before": "8 GB",
+      "after": "8 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "NVIDIA GeForce GTX 1050 或同等配置",
+      "method": "glossary",
+      "before": "NVIDIA GeForce GTX 1050 或同等配置",
+      "after": "NVIDIA GeForce GTX 1050 或同等配置",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "50 GB",
+      "method": "glossary",
+      "before": "50 GB",
+      "after": "50 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "为想要体验纯正原版的玩家，我们新增了源自 HoN 最初版本的",
+      "method": "glossary",
+      "before": "为想要体验纯正原版的玩家，我们新增了源自 HoN 最初版本的",
+      "after": "为想要体验纯正原版的玩家，我们新增了源自 HoN 最初版本的",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "现在每次激活商品时都会显示已拥有的物品数量和物品 ID。",
+      "method": "glossary",
+      "before": "现在每次激活商品时都会显示已拥有的物品数量和物品 ID。",
+      "after": "现在每次激活商品时都会显示已拥有的物品数量和物品 ID。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "为了照顾想要体验最原汁原味玩法的玩家，现已推出源自 HoN 最初版本的",
+      "method": "glossary",
+      "before": "为了照顾想要体验最原汁原味玩法的玩家，现已推出源自 HoN 最初版本的",
+      "after": "为了照顾想要体验最原汁原味玩法的玩家，现已推出源自 HoN 最初版本的",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "，有效生命值（EHP）提升约",
+      "method": "glossary",
+      "before": "，有效生命值（EHP）提升约",
+      "after": "，有效生命值（EHP）提升约",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "调整了 MTU 设置以提升网络兼容性。",
+      "method": "glossary",
+      "before": "调整了 MTU 设置以提升网络兼容性。",
+      "after": "调整了 MTU 设置以提升网络兼容性。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "VPN",
+      "method": "reviewed-override",
+      "before": "VPN",
+      "after": "VPN",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "修复了与 UI 列表元素交互时发生的崩溃（例如商店、英雄列表）。",
+      "method": "glossary",
+      "before": "修复了与 UI 列表元素交互时发生的崩溃（例如商店、英雄列表）。",
+      "after": "修复了与 UI 列表元素交互时发生的崩溃（例如商店、英雄列表）。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了关闭或切换 UI 面板时发生的崩溃。",
+      "method": "glossary",
+      "before": "修复了关闭或切换 UI 面板时发生的崩溃。",
+      "after": "修复了关闭或切换 UI 面板时发生的崩溃。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "计分板 / HUD 帧开销降低约 1.5 ms。",
+      "method": "glossary",
+      "before": "计分板 / HUD 帧开销降低约 1.5 ms。",
+      "after": "计分板 / HUD 帧开销降低约 1.5 ms。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "对计分板和 HUD 更新循环（最繁重的 UI 更新路径）进行了三方面优化，帧间隔明显更加平稳，在后期团战中尤为显著。",
+      "method": "glossary",
+      "before": "对计分板和 HUD 更新循环（最繁重的 UI 更新路径）进行了三方面优化，帧间隔明显更加平稳，在后期团战中尤为显著。",
+      "after": "对计分板和 HUD 更新循环（最繁重的 UI 更新路径）进行了三方面优化，帧间隔明显更加平稳，在后期团战中尤为显著。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "（位于底部中央 HUD），",
+      "method": "glossary",
+      "before": "（位于底部中央 HUD），",
+      "after": "（位于底部中央 HUD），",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "HDR 显示支持",
+      "method": "glossary",
+      "before": "HDR 显示支持",
+      "after": "HDR 显示支持",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "信号。渲染器以 float16 绘制场景，并针对你的显示器进行色调映射，因此明亮的高光（技能特效、爆炸、阳光照耀的地形）能保持冲击力，而不会被截断成一片死白。新增的",
+      "method": "glossary",
+      "before": "信号。渲染器以 float16 绘制场景，并针对你的显示器进行色调映射，因此明亮的高光（技能特效、爆炸、阳光照耀的地形）能保持冲击力，而不会被截断成一片死白。新增的",
+      "after": "信号。渲染器以 float16 绘制场景，并针对你的显示器进行色调映射，因此明亮的高光（技能特效、爆炸、阳光照耀的地形）能保持冲击力，而不会被截断成一片死白。新增的",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "这是 HDR 渲染管线的首个实验性版本。该功能默认关闭，且需要先在 Windows 中开启 HDR。如果画面看起来不对劲，你可以随时切换输出模式或将其关闭；关闭 HDR 后，游戏的渲染效果与之前完全一致。",
+      "method": "glossary",
+      "before": "这是 HDR 渲染管线的首个实验性版本。该功能默认关闭，且需要先在 Windows 中开启 HDR。如果画面看起来不对劲，你可以随时切换输出模式或将其关闭；关闭 HDR 后，游戏的渲染效果与之前完全一致。",
+      "after": "这是 HDR 渲染管线的首个实验性版本。该功能默认关闭，且需要先在 Windows 中开启 HDR。如果画面看起来不对劲，你可以随时切换输出模式或将其关闭；关闭 HDR 后，游戏的渲染效果与之前完全一致。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "技能特效、火焰和夜间地形的高光更亮，色彩更丰富。（游戏内截图；在 HDR 显示器上观看动态画面效果最佳。）",
+      "method": "glossary",
+      "before": "技能特效、火焰和夜间地形的高光更亮，色彩更丰富。（游戏内截图；在 HDR 显示器上观看动态画面效果最佳。）",
+      "after": "技能特效、火焰和夜间地形的高光更亮，色彩更丰富。（游戏内截图；在 HDR 显示器上观看动态画面效果最佳。）",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "在 Windows 显示设置中开启",
+      "method": "glossary",
+      "before": "在 Windows 显示设置中开启",
+      "after": "在 Windows 显示设置中开启",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "直到 HUD 看起来舒适为止。",
+      "method": "glossary",
+      "before": "直到 HUD 看起来舒适为止。",
+      "after": "直到 HUD 看起来舒适为止。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "scRGB",
+      "method": "reviewed-override",
+      "before": "scRGB",
+      "after": "scRGB",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "HDR 面板提供完整的调色和色调映射流程，让你随心调出想要的画面风格：",
+      "method": "glossary",
+      "before": "HDR 面板提供完整的调色和色调映射流程，让你随心调出想要的画面风格：",
+      "after": "HDR 面板提供完整的调色和色调映射流程，让你随心调出想要的画面风格：",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "没有 HDR 显示器？新的",
+      "method": "glossary",
+      "before": "没有 HDR 显示器？新的",
+      "after": "没有 HDR 显示器？新的",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "开关可以在标准显示器上运行同一套对比度、饱和度、黑位和色调映射流程，无需 HDR 硬件也能让游戏画面更有冲击力、色彩更丰富。",
+      "method": "glossary",
+      "before": "开关可以在标准显示器上运行同一套对比度、饱和度、黑位和色调映射流程，无需 HDR 硬件也能让游戏画面更有冲击力、色彩更丰富。",
+      "after": "开关可以在标准显示器上运行同一套对比度、饱和度、黑位和色调映射流程，无需 HDR 硬件也能让游戏画面更有冲击力、色彩更丰富。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "启用后，游戏在后台运行时光标仍可移动，但会禁用屏幕边缘镜头平移，悬停在 UI 元素上也不会高亮或播放音效。",
+      "method": "glossary",
+      "before": "启用后，游戏在后台运行时光标仍可移动，但会禁用屏幕边缘镜头平移，悬停在 UI 元素上也不会高亮或播放音效。",
+      "after": "启用后，游戏在后台运行时光标仍可移动，但会禁用屏幕边缘镜头平移，悬停在 UI 元素上也不会高亮或播放音效。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Annihilation",
+      "method": "reviewed-override",
+      "before": "全歼",
+      "after": "全歼",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "heroesofnewerth.com 现已推出泰语版。",
+      "method": "glossary",
+      "before": "heroesofnewerth.com 现已推出泰语版。",
+      "after": "heroesofnewerth.com 现已推出泰语版。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了 UI 事件处理器销毁其正在派发事件的界面时引发的连锁崩溃。",
+      "method": "glossary",
+      "before": "修复了 UI 事件处理器销毁其正在派发事件的界面时引发的连锁崩溃。",
+      "after": "修复了 UI 事件处理器销毁其正在派发事件的界面时引发的连锁崩溃。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "这些均为内部稳定性修复，不涉及玩法改动。在涉及快速生成与销毁、UI 销毁以及资源流式加载的边缘情况下，游戏的崩溃应该会更少。",
+      "method": "glossary",
+      "before": "这些均为内部稳定性修复，不涉及玩法改动。在涉及快速生成与销毁、UI 销毁以及资源流式加载的边缘情况下，游戏的崩溃应该会更少。",
+      "after": "这些均为内部稳定性修复，不涉及玩法改动。在涉及快速生成与销毁、UI 销毁以及资源流式加载的边缘情况下，游戏的崩溃应该会更少。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "聊天和游戏内 HUD 在重连后依然正常，此外还有崩溃修复和更轻量的游戏服务器。",
+      "method": "glossary",
+      "before": "聊天和游戏内 HUD 在重连后依然正常，此外还有崩溃修复和更轻量的游戏服务器。",
+      "after": "聊天和游戏内 HUD 在重连后依然正常，此外还有崩溃修复和更轻量的游戏服务器。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "按住 Ctrl+Shift 点击物品栏中的物品",
+      "method": "glossary",
+      "before": "按住 Ctrl+Shift 点击物品栏中的物品",
+      "after": "按住 Ctrl+Shift 点击物品栏中的物品",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "聊天和游戏内 HUD 在重连后不再丢失。",
+      "method": "glossary",
+      "before": "聊天和游戏内 HUD 在重连后不再丢失。",
+      "after": "聊天和游戏内 HUD 在重连后不再丢失。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "我们全面梳理了游戏的美术资源，修复了发现的每一处失效引用。多年来，文件夹重命名、文件迁移，以及我们 Linux 游戏服务器上的大小写敏感差异，悄无声息地破坏了数百个特效、模型、材质和音效链接，导致技能播放时没有声音、特效渲染时缺失贴图（甚至完全不显示），部分头像还会退回使用原版英雄的资源。如今它们终于恢复了应有的外观与音效，新增的构建检查也将确保今后资源保持整洁。",
+      "method": "glossary",
+      "before": "我们全面梳理了游戏的美术资源，修复了发现的每一处失效引用。多年来，文件夹重命名、文件迁移，以及我们 Linux 游戏服务器上的大小写敏感差异，悄无声息地破坏了数百个特效、模型、材质和音效链接，导致技能播放时没有声音、特效渲染时缺失贴图（甚至完全不显示），部分头像还会退回使用原版英雄的资源。如今它们终于恢复了应有的外观与音效，新增的构建检查也将确保今后资源保持整洁。",
+      "after": "我们全面梳理了游戏的美术资源，修复了发现的每一处失效引用。多年来，文件夹重命名、文件迁移，以及我们 Linux 游戏服务器上的大小写敏感差异，悄无声息地破坏了数百个特效、模型、材质和音效链接，导致技能播放时没有声音、特效渲染时缺失贴图（甚至完全不显示），部分头像还会退回使用原版英雄的资源。如今它们终于恢复了应有的外观与音效，新增的构建检查也将确保今后资源保持整洁。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "在 Linux 游戏服务器上因路径中含有大写文件夹而悄然加载失败的皮肤、模型、音效和特效，现在都能正确加载并真正显示出来。",
+      "method": "glossary",
+      "before": "在 Linux 游戏服务器上因路径中含有大写文件夹而悄然加载失败的皮肤、模型、音效和特效，现在都能正确加载并真正显示出来。",
+      "after": "在 Linux 游戏服务器上因路径中含有大写文件夹而悄然加载失败的皮肤、模型、音效和特效，现在都能正确加载并真正显示出来。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了一个 UI 错误：投票后",
+      "method": "glossary",
+      "before": "修复了一个 UI 错误：投票后",
+      "after": "修复了一个 UI 错误：投票后",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "观战 HUD 已修复并改进。",
+      "method": "glossary",
+      "before": "观战 HUD 已修复并改进。",
+      "after": "观战 HUD 已修复并改进。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "视觉与 UI 清理。",
+      "method": "glossary",
+      "before": "视觉与 UI 清理。",
+      "after": "视觉与 UI 清理。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "观战 HUD 已修复并改进，与玩家 HUD 保持一致",
+      "method": "glossary",
+      "before": "观战 HUD 已修复并改进，与玩家 HUD 保持一致",
+      "after": "观战 HUD 已修复并改进，与玩家 HUD 保持一致",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "以前观战时，界面的大部分区域会损坏或一片空白。现在观战 HUD 可以正常加载，并与常规游戏内 HUD 保持一致：",
+      "method": "glossary",
+      "before": "以前观战时，界面的大部分区域会损坏或一片空白。现在观战 HUD 可以正常加载，并与常规游戏内 HUD 保持一致：",
+      "after": "以前观战时，界面的大部分区域会损坏或一片空白。现在观战 HUD 可以正常加载，并与常规游戏内 HUD 保持一致：",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了一个 Lua 错误，该错误可能在处理以下消息时触发：",
+      "method": "glossary",
+      "before": "修复了一个 Lua 错误，该错误可能在处理以下消息时触发：",
+      "after": "修复了一个 Lua 错误，该错误可能在处理以下消息时触发：",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "内置根证书包现在通过网络库自身的 API 加载，修复了更新后与后端服务的安全握手可能失败的问题。",
+      "method": "glossary",
+      "before": "内置根证书包现在通过网络库自身的 API 加载，修复了更新后与后端服务的安全握手可能失败的问题。",
+      "after": "内置根证书包现在通过网络库自身的 API 加载，修复了更新后与后端服务的安全握手可能失败的问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "可将这些账号合并到你要保留的那个账号中，这是一次性的永久转移，你拥有的全部内容都会一并转过去。想全面了解整套机制，请前往 Discord 上的",
+      "method": "glossary",
+      "before": "可将这些账号合并到你要保留的那个账号中，这是一次性的永久转移，你拥有的全部内容都会一并转过去。想全面了解整套机制，请前往 Discord 上的",
+      "after": "可将这些账号合并到你要保留的那个账号中，这是一次性的永久转移，你拥有的全部内容都会一并转过去。想全面了解整套机制，请前往 Discord 上的",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "#one-account-faq",
+      "method": "reviewed-override",
+      "before": "#one-account-faq",
+      "after": "#one-account-faq",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "别让它淹没在 Discord 的帖子里。",
+      "method": "glossary",
+      "before": "别让它淹没在 Discord 的帖子里。",
+      "after": "别让它淹没在 Discord 的帖子里。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "heroesofnewerth.com/player/<name>",
+      "method": "reviewed-override",
+      "before": "heroesofnewerth.com/player/<name>",
+      "after": "heroesofnewerth.com/player/<name>",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "地面贴图不再拖累 FPS",
+      "method": "glossary",
+      "before": "地面贴图不再拖累 FPS",
+      "after": "地面贴图不再拖累 FPS",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "地面贴图是指平铺在地形上的贴图，从技能和范围指示器到特效贴花都属于此类。它们过去会一点点吃掉你的帧率，同屏数量越多，影响越大。现在它们的渲染几乎零开销，即使在满是贴图的激烈团战中，你的 FPS 也不会再被拖垮。",
+      "method": "glossary",
+      "before": "地面贴图是指平铺在地形上的贴图，从技能和范围指示器到特效贴花都属于此类。它们过去会一点点吃掉你的帧率，同屏数量越多，影响越大。现在它们的渲染几乎零开销，即使在满是贴图的激烈团战中，你的 FPS 也不会再被拖垮。",
+      "after": "地面贴图是指平铺在地形上的贴图，从技能和范围指示器到特效贴花都属于此类。它们过去会一点点吃掉你的帧率，同屏数量越多，影响越大。现在它们的渲染几乎零开销，即使在满是贴图的激烈团战中，你的 FPS 也不会再被拖垮。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "对冷却中的技能进行 Alt 标记时，现在会显示正确的名称。",
+      "method": "glossary",
+      "before": "对冷却中的技能进行 Alt 标记时，现在会显示正确的名称。",
+      "after": "对冷却中的技能进行 Alt 标记时，现在会显示正确的名称。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "游戏服务器现已针对现代服务器 CPU（x86-64-v3）构建。",
+      "method": "glossary",
+      "before": "游戏服务器现已针对现代服务器 CPU（x86-64-v3）构建。",
+      "after": "游戏服务器现已针对现代服务器 CPU（x86-64-v3）构建。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了在 4K 及其他高 DPI 设置下界面重载的问题。",
+      "method": "glossary",
+      "before": "修复了在 4K 及其他高 DPI 设置下界面重载的问题。",
+      "after": "修复了在 4K 及其他高 DPI 设置下界面重载的问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "降低聊天和战斗日志刷屏时的每帧开销，修复观看回放时的 FPS 下降，并且在设置文件被锁定时也能顺利恢复。",
+      "method": "glossary",
+      "before": "降低聊天和战斗日志刷屏时的每帧开销，修复观看回放时的 FPS 下降，并且在设置文件被锁定时也能顺利恢复。",
+      "after": "降低聊天和战斗日志刷屏时的每帧开销，修复观看回放时的 FPS 下降，并且在设置文件被锁定时也能顺利恢复。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "浏览并选择礼包，只有最后安全的 Stripe 付款步骤才会在浏览器中打开。",
+      "method": "glossary",
+      "before": "浏览并选择礼包，只有最后安全的 Stripe 付款步骤才会在浏览器中打开。",
+      "after": "浏览并选择礼包，只有最后安全的 Stripe 付款步骤才会在浏览器中打开。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "多个常驻 HUD 元素（聊天、战斗日志、击杀日志、战术日志以及动态小地图标记）以前会",
+      "method": "glossary",
+      "before": "多个常驻 HUD 元素（聊天、战斗日志、击杀日志、战术日志以及动态小地图标记）以前会",
+      "after": "多个常驻 HUD 元素（聊天、战斗日志、击杀日志、战术日志以及动态小地图标记）以前会",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "，而不是无法启动。如果你的设置文件为只读、被锁定、因权限被阻止或无法访问（例如位于 OneDrive 或写保护的存储设备上），客户端会提供一种安全、不破坏数据的修复方式：将当前文件夹重命名为",
+      "method": "glossary",
+      "before": "，而不是无法启动。如果你的设置文件为只读、被锁定、因权限被阻止或无法访问（例如位于 OneDrive 或写保护的存储设备上），客户端会提供一种安全、不破坏数据的修复方式：将当前文件夹重命名为",
+      "after": "，而不是无法启动。如果你的设置文件为只读、被锁定、因权限被阻止或无法访问（例如位于 OneDrive 或写保护的存储设备上），客户端会提供一种安全、不破坏数据的修复方式：将当前文件夹重命名为",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "，然后新建一个干净的文件夹。只有在常规修复失败时才会请求 Windows 管理员权限，并且只会处理你自己“文档”中的 HoN 文件夹。本次修复还从渲染器中移除了多处仅供开发者使用的检查，这些检查可能导致正式版客户端直接崩溃。",
+      "method": "glossary",
+      "before": "，然后新建一个干净的文件夹。只有在常规修复失败时才会请求 Windows 管理员权限，并且只会处理你自己“文档”中的 HoN 文件夹。本次修复还从渲染器中移除了多处仅供开发者使用的检查，这些检查可能导致正式版客户端直接崩溃。",
+      "after": "，然后新建一个干净的文件夹。只有在常规修复失败时才会请求 Windows 管理员权限，并且只会处理你自己“文档”中的 HoN 文件夹。本次修复还从渲染器中移除了多处仅供开发者使用的检查，这些检查可能导致正式版客户端直接崩溃。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "下载清单文件时出现的不稳定连接失败现在会以更广泛的 TLS 兼容性自动重试，同时修复了启动器读取 DNS 结果时的一个漏洞，因此更新遇到短暂波动时可以继续进行，而不会直接报错。",
+      "method": "glossary",
+      "before": "下载清单文件时出现的不稳定连接失败现在会以更广泛的 TLS 兼容性自动重试，同时修复了启动器读取 DNS 结果时的一个漏洞，因此更新遇到短暂波动时可以继续进行，而不会直接报错。",
+      "after": "下载清单文件时出现的不稳定连接失败现在会以更广泛的 TLS 兼容性自动重试，同时修复了启动器读取 DNS 结果时的一个漏洞，因此更新遇到短暂波动时可以继续进行，而不会直接报错。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "不再给出含糊的文件夹访问警告，而是显示具体的诊断信息（文件只读、权限被拒、文件正在使用、OneDrive 内容不可用、存储设备写保护），并提供一键修复、重试或打开文件夹的操作。",
+      "method": "glossary",
+      "before": "不再给出含糊的文件夹访问警告，而是显示具体的诊断信息（文件只读、权限被拒、文件正在使用、OneDrive 内容不可用、存储设备写保护），并提供一键修复、重试或打开文件夹的操作。",
+      "after": "不再给出含糊的文件夹访问警告，而是显示具体的诊断信息（文件只读、权限被拒、文件正在使用、OneDrive 内容不可用、存储设备写保护），并提供一键修复、重试或打开文件夹的操作。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "TAA 以稳定的画面取代了以往的锯齿边缘，同时带来重写的 D3D11 渲染路径：帧率",
+      "method": "glossary",
+      "before": "TAA 以稳定的画面取代了以往的锯齿边缘，同时带来重写的 D3D11 渲染路径：帧率",
+      "after": "TAA 以稳定的画面取代了以往的锯齿边缘，同时带来重写的 D3D11 渲染路径：帧率",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "经典的 VRZO 泰语播报员回归",
+      "method": "glossary",
+      "before": "经典的 VRZO 泰语播报员回归",
+      "after": "经典的 VRZO 泰语播报员回归",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "VRZO",
+      "method": "reviewed-override",
+      "before": "VRZO",
+      "after": "VRZO",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "时间性抗锯齿（TAA）现已成为默认设置。",
+      "method": "glossary",
+      "before": "时间性抗锯齿（TAA）现已成为默认设置。",
+      "after": "时间性抗锯齿（TAA）现已成为默认设置。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "抗锯齿的作用是让画面边缘不再呈锯齿状。旧方案的做法是每一帧都额外渲染更多细节再取平均，这会消耗性能。TAA 用更省的方式实现同样效果：它会记住前几帧的画面并将其混合，因此无需额外开销就能得到平滑的边缘。树木、绳索、单位轮廓以及地图上的细节在镜头移动时都不再闪烁。",
+      "method": "glossary",
+      "before": "抗锯齿的作用是让画面边缘不再呈锯齿状。旧方案的做法是每一帧都额外渲染更多细节再取平均，这会消耗性能。TAA 用更省的方式实现同样效果：它会记住前几帧的画面并将其混合，因此无需额外开销就能得到平滑的边缘。树木、绳索、单位轮廓以及地图上的细节在镜头移动时都不再闪烁。",
+      "after": "抗锯齿的作用是让画面边缘不再呈锯齿状。旧方案的做法是每一帧都额外渲染更多细节再取平均，这会消耗性能。TAA 用更省的方式实现同样效果：它会记住前几帧的画面并将其混合，因此无需额外开销就能得到平滑的边缘。树木、绳索、单位轮廓以及地图上的细节在镜头移动时都不再闪烁。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "No AA 对比 TAA",
+      "method": "glossary",
+      "before": "关闭抗锯齿 对比 TAA",
+      "after": "关闭抗锯齿 对比 TAA",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "MSAA 对比 TAA",
+      "method": "glossary",
+      "before": "MSAA 对比 TAA",
+      "after": "MSAA 对比 TAA",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "为什么不用 MSAA？",
+      "method": "glossary",
+      "before": "为什么不用 MSAA？",
+      "after": "为什么不用 MSAA？",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "如果你更喜欢 MSAA，它仍保留在视频选项中。区别在于，MSAA 把每一帧都当作全新的开始，不记得上一帧的任何信息。这样截图看起来很干净，但镜头一动，边缘就又开始爬动和闪烁，而且你每一帧都要为此付出额外性能。TAA 会在帧与帧之间传递信息，因此画面能稳定下来，而不是每次都重新猜测。",
+      "method": "glossary",
+      "before": "如果你更喜欢 MSAA，它仍保留在视频选项中。区别在于，MSAA 把每一帧都当作全新的开始，不记得上一帧的任何信息。这样截图看起来很干净，但镜头一动，边缘就又开始爬动和闪烁，而且你每一帧都要为此付出额外性能。TAA 会在帧与帧之间传递信息，因此画面能稳定下来，而不是每次都重新猜测。",
+      "after": "如果你更喜欢 MSAA，它仍保留在视频选项中。区别在于，MSAA 把每一帧都当作全新的开始，不记得上一帧的任何信息。这样截图看起来很干净，但镜头一动，边缘就又开始爬动和闪烁，而且你每一帧都要为此付出额外性能。TAA 会在帧与帧之间传递信息，因此画面能稳定下来，而不是每次都重新猜测。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "同样的优化也贯穿了渲染管线的其余部分。其中三项改动贡献最大：客户端过去在等待显卡时会陷入空转循环白白消耗 CPU，现在会正确等待并把这段时间让出来；场景绘制完成后运行的一系列全屏特效经过重建，改为循环复用一小组图像缓冲区，而不是在整帧中不断分配新内存；TAA 混合本身现在",
+      "method": "glossary",
+      "before": "同样的优化也贯穿了渲染管线的其余部分。其中三项改动贡献最大：客户端过去在等待显卡时会陷入空转循环白白消耗 CPU，现在会正确等待并把这段时间让出来；场景绘制完成后运行的一系列全屏特效经过重建，改为循环复用一小组图像缓冲区，而不是在整帧中不断分配新内存；TAA 混合本身现在",
+      "after": "同样的优化也贯穿了渲染管线的其余部分。其中三项改动贡献最大：客户端过去在等待显卡时会陷入空转循环白白消耗 CPU，现在会正确等待并把这段时间让出来；场景绘制完成后运行的一系列全屏特效经过重建，改为循环复用一小组图像缓冲区，而不是在整帧中不断分配新内存；TAA 混合本身现在",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "测试均在三档硬件上的同一安静场景中进行。高端配置的结果触及了基准测试 1000 FPS 的上限，因此实际数值还要更高。请注意，这些数据需要",
+      "method": "glossary",
+      "before": "测试均在三档硬件上的同一安静场景中进行。高端配置的结果触及了基准测试 1000 FPS 的上限，因此实际数值还要更高。请注意，这些数据需要",
+      "after": "测试均在三档硬件上的同一安静场景中进行。高端配置的结果触及了基准测试 1000 FPS 的上限，因此实际数值还要更高。请注意，这些数据需要",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "关闭 V-Sync",
+      "method": "glossary",
+      "before": "关闭 V-Sync",
+      "after": "关闭 V-Sync",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "780-830 FPS",
+      "method": "glossary",
+      "before": "780-830 FPS",
+      "after": "780-830 FPS",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "heroesofnewerth.com/redeem",
+      "method": "reviewed-override",
+      "before": "heroesofnewerth.com/redeem",
+      "after": "heroesofnewerth.com/redeem",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "被孤立的玩家针对已看不见的目标所下达的排队指令，现在会被正确取消。此前服务器仍认为这些目标可见，因此通过 Shift 排队的指令依然能无视孤立效果继续执行。",
+      "method": "glossary",
+      "before": "被孤立的玩家针对已看不见的目标所下达的排队指令，现在会被正确取消。此前服务器仍认为这些目标可见，因此通过 Shift 排队的指令依然能无视孤立效果继续执行。",
+      "after": "被孤立的玩家针对已看不见的目标所下达的排队指令，现在会被正确取消。此前服务器仍认为这些目标可见，因此通过 Shift 排队的指令依然能无视孤立效果继续执行。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Köykäne",
+      "method": "reviewed-override",
+      "before": "Köykäne",
+      "after": "Köykäne",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "控件销毁、可见性循环与事件分发、小地图、英雄选择与大厅状态、已保存的选择数据、按键绑定与控制台处理，以及 IME（非拉丁文字）键盘的文本输入。",
+      "method": "glossary",
+      "before": "控件销毁、可见性循环与事件分发、小地图、英雄选择与大厅状态、已保存的选择数据、按键绑定与控制台处理，以及 IME（非拉丁文字）键盘的文本输入。",
+      "after": "控件销毁、可见性循环与事件分发、小地图、英雄选择与大厅状态、已保存的选择数据、按键绑定与控制台处理，以及 IME（非拉丁文字）键盘的文本输入。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "归档与 ZIP64 边界检查、散装文件缓冲区归属、XML 解析、UTF-8 解码、数字格式化、用于校验和的 CPU 特性检测、目录监控，以及更新程序的下载处理。",
+      "method": "glossary",
+      "before": "归档与 ZIP64 边界检查、散装文件缓冲区归属、XML 解析、UTF-8 解码、数字格式化、用于校验和的 CPU 特性检测、目录监控，以及更新程序的下载处理。",
+      "after": "归档与 ZIP64 边界检查、散装文件缓冲区归属、XML 解析、UTF-8 解码、数字格式化、用于校验和的 CPU 特性检测、目录监控，以及更新程序的下载处理。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "已被弹射的单位或树木在仍处于弹跳过程中时，无法再被第二次弹射。此问题曾造成预期 2-3 倍的伤害。感谢 dutchownage 低调地报告了这个漏洞。",
+      "method": "glossary",
+      "before": "已被弹射的单位或树木在仍处于弹跳过程中时，无法再被第二次弹射。此问题曾造成预期 2-3 倍的伤害。感谢 dutchownage 低调地报告了这个漏洞。",
+      "after": "已被弹射的单位或树木在仍处于弹跳过程中时，无法再被第二次弹射。此问题曾造成预期 2-3 倍的伤害。感谢 dutchownage 低调地报告了这个漏洞。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "在 1400 施法距离外指定目标时不再强制进入施法，超出距离施法时施法范围指示器也不再绘制在错误的位置。如果你开启了 force-cast-from-current-position，则不受影响。",
+      "method": "glossary",
+      "before": "在 1400 施法距离外指定目标时不再强制进入施法，超出距离施法时施法范围指示器也不再绘制在错误的位置。如果你开启了 force-cast-from-current-position，则不受影响。",
+      "after": "在 1400 施法距离外指定目标时不再强制进入施法，超出距离施法时施法范围指示器也不再绘制在错误的位置。如果你开启了 force-cast-from-current-position，则不受影响。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "HUD 头像现在在所有皮肤上都会切换她的白天和夜晚形态，而不仅限于基础形象。",
+      "method": "glossary",
+      "before": "HUD 头像现在在所有皮肤上都会切换她的白天和夜晚形态，而不仅限于基础形象。",
+      "after": "HUD 头像现在在所有皮肤上都会切换她的白天和夜晚形态，而不仅限于基础形象。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "/colors",
+      "method": "reviewed-override",
+      "before": "/colors",
+      "after": "/colors",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "启动器以前通过检查注册表来判断 Visual C++ 运行库是否需要修复，但注册表记录的是上次",
+      "method": "glossary",
+      "before": "启动器以前通过检查注册表来判断 Visual C++ 运行库是否需要修复，但注册表记录的是上次",
+      "after": "启动器以前通过检查注册表来判断 Visual C++ 运行库是否需要修复，但注册表记录的是上次",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "DNS 解析器故障时客户端也能正常连接",
+      "method": "glossary",
+      "before": "DNS 解析器故障时客户端也能正常连接",
+      "after": "DNS 解析器故障时客户端也能正常连接",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "以前域名解析失败时，启动器本来就会回退到 IP 直连，客户端却不会，而是显示",
+      "method": "glossary",
+      "before": "以前域名解析失败时，启动器本来就会回退到 IP 直连，客户端却不会，而是显示",
+      "after": "以前域名解析失败时，启动器本来就会回退到 IP 直连，客户端却不会，而是显示",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Origami：我们全新的游戏内 HTML 渲染器。",
+      "method": "glossary",
+      "before": "Origami：我们全新的游戏内 HTML 渲染器。",
+      "after": "Origami：我们全新的游戏内 HTML 渲染器。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "个人资料、更新日志、新闻、 大厅自定义和比赛统计现在全部由它渲染：打开更快、重绘更少， 终于可以使用现代 CSS 和内嵌视频。",
+      "method": "glossary",
+      "before": "个人资料、更新日志、新闻、 大厅自定义和比赛统计现在全部由它渲染：打开更快、重绘更少， 终于可以使用现代 CSS 和内嵌视频。",
+      "after": "个人资料、更新日志、新闻、 大厅自定义和比赛统计现在全部由它渲染：打开更快、重绘更少， 终于可以使用现代 CSS 和内嵌视频。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Origami：每个 HTML 面板背后的全新渲染器",
+      "method": "glossary",
+      "before": "Origami：每个 HTML 面板背后的全新渲染器",
+      "after": "Origami：每个 HTML 面板背后的全新渲染器",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Origami",
+      "method": "reviewed-override",
+      "before": "Origami",
+      "after": "Origami",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "，这是我们自研的渲染器，基于上游 WebKit 构建，并针对游戏客户端进行了调优。",
+      "method": "glossary",
+      "before": "，这是我们自研的渲染器，基于上游 WebKit 构建，并针对游戏客户端进行了调优。",
+      "after": "，这是我们自研的渲染器，基于上游 WebKit 构建，并针对游戏客户端进行了调优。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "默认开启 GPU 光栅化，面板只会重绘实际发生变化的区域，而不是每帧重绘整个页面。",
+      "method": "glossary",
+      "before": "默认开启 GPU 光栅化，面板只会重绘实际发生变化的区域，而不是每帧重绘整个页面。",
+      "after": "默认开启 GPU 光栅化，面板只会重绘实际发生变化的区域，而不是每帧重绘整个页面。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "面板现在会在会话之间保留真正的磁盘缓存和持久 Cookie，已打开过的面板无需重新获取全部内容。",
+      "method": "glossary",
+      "before": "面板现在会在会话之间保留真正的磁盘缓存和持久 Cookie，已打开过的面板无需重新获取全部内容。",
+      "after": "面板现在会在会话之间保留真正的磁盘缓存和持久 Cookie，已打开过的面板无需重新获取全部内容。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "现代 CSS",
+      "method": "glossary",
+      "before": "现代 CSS",
+      "after": "现代 CSS",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "面板可以使用当前的 CSS 特性，这意味着游戏内的更新日志能够忠实还原本页面，而不是简化版的重制。",
+      "method": "glossary",
+      "before": "面板可以使用当前的 CSS 特性，这意味着游戏内的更新日志能够忠实还原本页面，而不是简化版的重制。",
+      "after": "面板可以使用当前的 CSS 特性，这意味着游戏内的更新日志能够忠实还原本页面，而不是简化版的重制。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了关闭时由残留注册项比游戏模块存活更久导致的崩溃，包括 HTML 面板桥接和机器人脚本回调。两周内报告 216 次。",
+      "method": "glossary",
+      "before": "修复了关闭时由残留注册项比游戏模块存活更久导致的崩溃，包括 HTML 面板桥接和机器人脚本回调。两周内报告 216 次。",
+      "after": "修复了关闭时由残留注册项比游戏模块存活更久导致的崩溃，包括 HTML 面板桥接和机器人脚本回调。两周内报告 216 次。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "5 GB 的重复下载。",
+      "method": "glossary",
+      "before": "5 GB 的重复下载。",
+      "after": "5 GB 的重复下载。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Visual C++ 运行库现已随客户端一同提供，",
+      "method": "glossary",
+      "before": "Visual C++ 运行库现已随客户端一同提供，",
+      "after": "Visual C++ 运行库现已随客户端一同提供，",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Xsolla 现已上线，新增 GCash 和 Maya、TrueMoney 和本地银行转账、Pix 和 Boleto，原有的所有支付方式照常可用。",
+      "method": "glossary",
+      "before": "Xsolla 现已上线，新增 GCash 和 Maya、TrueMoney 和本地银行转账、Pix 和 Boleto，原有的所有支付方式照常可用。",
+      "after": "Xsolla 现已上线，新增 GCash 和 Maya、TrueMoney 和本地银行转账、Pix 和 Boleto，原有的所有支付方式照常可用。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "VRZO 播报员英文版登场。",
+      "method": "glossary",
+      "before": "VRZO 播报员英文版登场。",
+      "after": "VRZO 播报员英文版登场。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "游戏内更新日志面板现在内嵌真正的 YouTube 播放器，不会再把你踢到浏览器里。",
+      "method": "glossary",
+      "before": "游戏内更新日志面板现在内嵌真正的 YouTube 播放器，不会再把你踢到浏览器里。",
+      "after": "游戏内更新日志面板现在内嵌真正的 YouTube 播放器，不会再把你踢到浏览器里。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "我们正在招募游戏管理员（GM）。",
+      "method": "glossary",
+      "before": "我们正在招募游戏管理员（GM）。",
+      "after": "我们正在招募游戏管理员（GM）。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Xsolla 现已作为支付服务商在 heroesofnewerth.com 上线。这意味着你所在的地方终于有了真正能用的本地支付方式。",
+      "method": "glossary",
+      "before": "Xsolla 现已作为支付服务商在 heroesofnewerth.com 上线。这意味着你所在的地方终于有了真正能用的本地支付方式。",
+      "after": "Xsolla 现已作为支付服务商在 heroesofnewerth.com 上线。这意味着你所在的地方终于有了真正能用的本地支付方式。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Boleto",
+      "method": "reviewed-override",
+      "before": "Boleto",
+      "after": "Boleto",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "VRZO 播报员推出英文版。每一句播报都通过一台破旧的小型 CRT 显示器呈现，显示器会在冲击中四分五裂，所以这套语音包既值得一听，也值得一看。",
+      "method": "glossary",
+      "before": "VRZO 播报员推出英文版。每一句播报都通过一台破旧的小型 CRT 显示器呈现，显示器会在冲击中四分五裂，所以这套语音包既值得一听，也值得一看。",
+      "after": "VRZO 播报员推出英文版。每一句播报都通过一台破旧的小型 CRT 显示器呈现，显示器会在冲击中四分五裂，所以这套语音包既值得一听，也值得一看。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "现正招募：GM（游戏管理员）",
+      "method": "glossary",
+      "before": "现正招募：GM（游戏管理员）",
+      "after": "现正招募：GM（游戏管理员）",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "我们全新的行为管理系统即将上线，我们正在组建一支志愿 GM 团队，协助审核举报、维护对局公平。如果你在乎这款游戏，并且想真正参与到它的管理中来，我们期待你的加入。",
+      "method": "glossary",
+      "before": "我们全新的行为管理系统即将上线，我们正在组建一支志愿 GM 团队，协助审核举报、维护对局公平。如果你在乎这款游戏，并且想真正参与到它的管理中来，我们期待你的加入。",
+      "after": "我们全新的行为管理系统即将上线，我们正在组建一支志愿 GM 团队，协助审核举报、维护对局公平。如果你在乎这款游戏，并且想真正参与到它的管理中来，我们期待你的加入。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "每个案件都由多名 GM 共同裁定，且任何人都看不到其他人的裁决，因此每一个判决都真正独立。",
+      "method": "glossary",
+      "before": "每个案件都由多名 GM 共同裁定，且任何人都看不到其他人的裁决，因此每一个判决都真正独立。",
+      "after": "每个案件都由多名 GM 共同裁定，且任何人都看不到其他人的裁决，因此每一个判决都真正独立。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 不做什么",
+      "method": "glossary",
+      "before": "GM 不做什么",
+      "after": "GM 不做什么",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 无权处置你的账号。",
+      "method": "glossary",
+      "before": "GM 无权处置你的账号。",
+      "after": "GM 无权处置你的账号。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 无法挑选自己处理的案件。",
+      "method": "glossary",
+      "before": "GM 无法挑选自己处理的案件。",
+      "after": "GM 无法挑选自己处理的案件。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "任何案件都不会由单个 GM 独自裁定。",
+      "method": "glossary",
+      "before": "任何案件都不会由单个 GM 独自裁定。",
+      "after": "任何案件都不会由单个 GM 独自裁定。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "作弊、代练以及其他严重案件会直接交由官方团队处理，绝不会交给 GM 团队。",
+      "method": "glossary",
+      "before": "作弊、代练以及其他严重案件会直接交由官方团队处理，绝不会交给 GM 团队。",
+      "after": "作弊、代练以及其他严重案件会直接交由官方团队处理，绝不会交给 GM 团队。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "符合条件的裁决、优质审核以及项目里程碑均可获得 GM 积分，可在 GM 商店兑换奖励。",
+      "method": "glossary",
+      "before": "符合条件的裁决、优质审核以及项目里程碑均可获得 GM 积分，可在 GM 商店兑换奖励。",
+      "after": "符合条件的裁决、优质审核以及项目里程碑均可获得 GM 积分，可在 GM 商店兑换奖励。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "申请成为 GM",
+      "method": "glossary",
+      "before": "申请成为 GM",
+      "after": "申请成为 GM",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "游戏内 HTML 面板",
+      "method": "glossary",
+      "before": "游戏内 HTML 面板",
+      "after": "游戏内 HTML 面板",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Origami 是游戏内补丁说明、个人资料、商店、新闻和比赛数据面板背后的渲染器，本次进行了一轮大规模修复。",
+      "method": "glossary",
+      "before": "Origami 是游戏内补丁说明、个人资料、商店、新闻和比赛数据面板背后的渲染器，本次进行了一轮大规模修复。",
+      "after": "Origami 是游戏内补丁说明、个人资料、商店、新闻和比赛数据面板背后的渲染器，本次进行了一轮大规模修复。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "过去，每一个历史补丁说明页面都只放了一个替代按钮，点击后会在系统浏览器中打开视频，因为旧渲染器无法承载嵌入式播放器。现在它们都换成了真正的 YouTube 播放器，覆盖存档中全部 15 个英雄展示视频。",
+      "method": "glossary",
+      "before": "过去，每一个历史补丁说明页面都只放了一个替代按钮，点击后会在系统浏览器中打开视频，因为旧渲染器无法承载嵌入式播放器。现在它们都换成了真正的 YouTube 播放器，覆盖存档中全部 15 个英雄展示视频。",
+      "after": "过去，每一个历史补丁说明页面都只放了一个替代按钮，点击后会在系统浏览器中打开视频，因为旧渲染器无法承载嵌入式播放器。现在它们都换成了真正的 YouTube 播放器，覆盖存档中全部 15 个英雄展示视频。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "面板是透明的覆盖层，旧规则把光标下的任何元素都视为可交互，其中包括一个几乎覆盖整个面板的隐形容器。现在点击透明区域会传到后方的界面，而且在面板内点击后，按 Escape 也能再次关闭面板。",
+      "method": "glossary",
+      "before": "面板是透明的覆盖层，旧规则把光标下的任何元素都视为可交互，其中包括一个几乎覆盖整个面板的隐形容器。现在点击透明区域会传到后方的界面，而且在面板内点击后，按 Escape 也能再次关闭面板。",
+      "after": "面板是透明的覆盖层，旧规则把光标下的任何元素都视为可交互，其中包括一个几乎覆盖整个面板的隐形容器。现在点击透明区域会传到后方的界面，而且在面板内点击后，按 Escape 也能再次关闭面板。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Ctrl+C 和 Ctrl+V 可在面板中使用",
+      "method": "glossary",
+      "before": "Ctrl+C 和 Ctrl+V 可在面板中使用",
+      "after": "Ctrl+C 和 Ctrl+V 可在面板中使用",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "以前这两个快捷键根本传不到页面，更糟的是，在面板中按 Ctrl+C 会用空字符串覆盖你剪贴板里的内容。现在在游戏内任何地方，未选中内容时复制都不会再清空剪贴板。",
+      "method": "glossary",
+      "before": "以前这两个快捷键根本传不到页面，更糟的是，在面板中按 Ctrl+C 会用空字符串覆盖你剪贴板里的内容。现在在游戏内任何地方，未选中内容时复制都不会再清空剪贴板。",
+      "after": "以前这两个快捷键根本传不到页面，更糟的是，在面板中按 Ctrl+C 会用空字符串覆盖你剪贴板里的内容。现在在游戏内任何地方，未选中内容时复制都不会再清空剪贴板。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "以前 Ctrl+C 传过去只剩一个 C，Shift+Right 也只剩 Right，导致文本光标移动，而不是扩展选区。",
+      "method": "glossary",
+      "before": "以前 Ctrl+C 传过去只剩一个 C，Shift+Right 也只剩 Right，导致文本光标移动，而不是扩展选区。",
+      "after": "以前 Ctrl+C 传过去只剩一个 C，Shift+Right 也只剩 Right，导致文本光标移动，而不是扩展选区。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "已存放在游戏归档文件中的文件现在直接交给渲染器，不再先复制出来。打开补丁说明面板时，有 18.5 MB 的数据走这条路径。",
+      "method": "glossary",
+      "before": "已存放在游戏归档文件中的文件现在直接交给渲染器，不再先复制出来。打开补丁说明面板时，有 18.5 MB 的数据走这条路径。",
+      "after": "已存放在游戏归档文件中的文件现在直接交给渲染器，不再先复制出来。打开补丁说明面板时，有 18.5 MB 的数据走这条路径。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "采用与官网相同的分档货架布局，并且首次支持在客户端内使用 Xsolla 结账。",
+      "method": "glossary",
+      "before": "采用与官网相同的分档货架布局，并且首次支持在客户端内使用 Xsolla 结账。",
+      "after": "采用与官网相同的分档货架布局，并且首次支持在客户端内使用 Xsolla 结账。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "仅商城美术资源一项，就占了游戏在主菜单时约 1.7 GB 的内存。",
+      "method": "glossary",
+      "before": "仅商城美术资源一项，就占了游戏在主菜单时约 1.7 GB 的内存。",
+      "after": "仅商城美术资源一项，就占了游戏在主菜单时约 1.7 GB 的内存。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "需要先进行一次约 900 MB 的较大更新来完成准备；此后，小补丁就会重新变小。",
+      "method": "glossary",
+      "before": "需要先进行一次约 900 MB 的较大更新来完成准备；此后，小补丁就会重新变小。",
+      "after": "需要先进行一次约 900 MB 的较大更新来完成准备；此后，小补丁就会重新变小。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Xsolla 支付现已可在客户端内使用。",
+      "method": "glossary",
+      "before": "Xsolla 支付现已可在客户端内使用。",
+      "after": "Xsolla 支付现已可在客户端内使用。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "支付表单之前会列出 Klarna、iDEAL、Amazon Pay 和 Cash App，而这些方式都需要跳转到完整页面，游戏内面板无法完成跳转。现在只会显示可以在面板内直接完成的支付方式。",
+      "method": "glossary",
+      "before": "支付表单之前会列出 Klarna、iDEAL、Amazon Pay 和 Cash App，而这些方式都需要跳转到完整页面，游戏内面板无法完成跳转。现在只会显示可以在面板内直接完成的支付方式。",
+      "after": "支付表单之前会列出 Klarna、iDEAL、Amazon Pay 和 Cash App，而这些方式都需要跳转到完整页面，游戏内面板无法完成跳转。现在只会显示可以在面板内直接完成的支付方式。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "1.7 GB",
+      "method": "glossary",
+      "before": "1.7 GB",
+      "after": "1.7 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "900 MB",
+      "method": "glossary",
+      "before": "900 MB",
+      "after": "900 MB",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "将直接交由高级 GM 和官方工作人员调查。",
+      "method": "glossary",
+      "before": "将直接交由高级 GM 和官方工作人员调查。",
+      "after": "将直接交由高级 GM 和官方工作人员调查。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "所有匹配模式停赛 14 天，并由高级 GM 复审。",
+      "method": "glossary",
+      "before": "所有匹配模式停赛 14 天，并由高级 GM 复审。",
+      "after": "所有匹配模式停赛 14 天，并由高级 GM 复审。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "，客户端内存占用减少约 1 GB。",
+      "method": "glossary",
+      "before": "，客户端内存占用减少约 1 GB。",
+      "after": "，客户端内存占用减少约 1 GB。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "以前只要开关一次，就可能让队友永久控制你的信使，且 UI 中没有任何撤销方法。",
+      "method": "glossary",
+      "before": "以前只要开关一次，就可能让队友永久控制你的信使，且 UI 中没有任何撤销方法。",
+      "after": "以前只要开关一次，就可能让队友永久控制你的信使，且 UI 中没有任何撤销方法。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "队友购买物品会在 HUD 上弹出提示",
+      "method": "glossary",
+      "before": "队友购买物品会在 HUD 上弹出提示",
+      "after": "队友购买物品会在 HUD 上弹出提示",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "HTML 面板会跟随客户端语言，而不再总是显示英文。",
+      "method": "glossary",
+      "before": "HTML 面板会跟随客户端语言，而不再总是显示英文。",
+      "after": "HTML 面板会跟随客户端语言，而不再总是显示英文。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "客户端启动时的内存占用减少约 1 GB",
+      "method": "glossary",
+      "before": "客户端启动时的内存占用减少约 1 GB",
+      "after": "客户端启动时的内存占用减少约 1 GB",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SSAA 与抗锯齿",
+      "method": "glossary",
+      "before": "SSAA 与抗锯齿",
+      "after": "SSAA 与抗锯齿",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SSAA 开启前后对比",
+      "method": "glossary",
+      "before": "SSAA 开启前后对比",
+      "after": "SSAA 开启前后对比",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SSAA",
+      "method": "reviewed-override",
+      "before": "SSAA",
+      "after": "SSAA",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "MSAA 提供",
+      "method": "glossary",
+      "before": "MSAA 提供",
+      "after": "MSAA 提供",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "采样等级，SSAA 则提供超采样倍数",
+      "method": "glossary",
+      "before": "采样等级，SSAA 则提供超采样倍数",
+      "after": "采样等级，SSAA 则提供超采样倍数",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SSAA 会以更高的分辨率进行渲染，再将结果缩放至原尺寸。2x 倍数渲染的像素数为原来的 4 倍，3x 为 9 倍，4x 则为 16 倍。",
+      "method": "glossary",
+      "before": "SSAA 会以更高的分辨率进行渲染，再将结果缩放至原尺寸。2x 倍数渲染的像素数为原来的 4 倍，3x 为 9 倍，4x 则为 16 倍。",
+      "after": "SSAA 会以更高的分辨率进行渲染，再将结果缩放至原尺寸。2x 倍数渲染的像素数为原来的 4 倍，3x 为 9 倍，4x 则为 16 倍。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了用户名包含重音字母或其他非 ASCII 字符时被意外登出的问题。",
+      "method": "glossary",
+      "before": "修复了用户名包含重音字母或其他非 ASCII 字符时被意外登出的问题。",
+      "after": "修复了用户名包含重音字母或其他非 ASCII 字符时被意外登出的问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "同时改进了 PBR 英雄材质的反射效果，修复了阴影区域中的画面瑕疵。",
+      "method": "glossary",
+      "before": "同时改进了 PBR 英雄材质的反射效果，修复了阴影区域中的画面瑕疵。",
+      "after": "同时改进了 PBR 英雄材质的反射效果，修复了阴影区域中的画面瑕疵。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "10月19日 00:00 PST",
+      "method": "glossary",
+      "before": "10月19日 00:00 PST",
+      "after": "10月19日 00:00 PST",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "（即 UTC+8 时间 10月19日 16:00）。",
+      "method": "glossary",
+      "before": "（即 UTC+8 时间 10月19日 16:00）。",
+      "after": "（即 UTC+8 时间 10月19日 16:00）。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Bronze Pack",
+      "method": "reviewed-override",
+      "before": "青铜礼包",
+      "after": "青铜礼包",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "内含 100 Jade",
+      "method": "glossary",
+      "before": "内含 100 翡翠币",
+      "after": "内含 100 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "价值 725 Jade",
+      "method": "glossary",
+      "before": "价值 725 翡翠币",
+      "after": "价值 725 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Silver Pack",
+      "method": "reviewed-override",
+      "before": "白银礼包",
+      "after": "白银礼包",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "内含 500 Jade",
+      "method": "glossary",
+      "before": "内含 500 翡翠币",
+      "after": "内含 500 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "价值 1,775 Jade",
+      "method": "glossary",
+      "before": "价值 1,775 翡翠币",
+      "after": "价值 1,775 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "包含 Bronze Pack 的全部奖励。从 Bronze Pack 升级仅需 $8",
+      "method": "glossary",
+      "before": "包含 青铜礼包 的全部奖励。从 青铜礼包 升级仅需 $8",
+      "after": "包含 青铜礼包 的全部奖励。从 青铜礼包 升级仅需 $8",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Gold Pack",
+      "method": "inline-glossary",
+      "before": "金币礼包",
+      "after": "黄金礼包",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "这是与青铜、白银并列的黄金礼包档位；不是金币货币礼包。",
+      "routes": [
+        "/patch-notes/0.13.1"
+      ]
+    },
+    {
+      "en": "内含 1,000 Jade",
+      "method": "glossary",
+      "before": "内含 1,000 翡翠币",
+      "after": "内含 1,000 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "价值 4,075-4,375 Jade",
+      "method": "glossary",
+      "before": "价值 4,075-4,375 翡翠币",
+      "after": "价值 4,075-4,375 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "包含 Silver Pack 的全部奖励。从 Silver Pack 升级仅需 $10",
+      "method": "glossary",
+      "before": "包含 白银礼包 的全部奖励。从 白银礼包 升级仅需 $10",
+      "after": "包含 白银礼包 的全部奖励。从 白银礼包 升级仅需 $10",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Badass Announcer - 600 Jade",
+      "method": "reviewed-override",
+      "before": "硬汉播报员 - 600 翡翠币",
+      "after": "硬汉播报员 - 600 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Flamboyant Announcer - 900 Jade",
+      "method": "reviewed-override",
+      "before": "浮夸播报员 - 900 翡翠币",
+      "after": "浮夸播报员 - 900 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Pimp Pack - 750 Jade",
+      "method": "reviewed-override",
+      "before": "皮条客语音包 - 750 翡翠币",
+      "after": "皮条客语音包 - 750 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Paragon Announcer - 750 Jade",
+      "method": "reviewed-override",
+      "before": "典范播报员 - 750 翡翠币",
+      "after": "典范播报员 - 750 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Ninja Announcer - 800 Jade",
+      "method": "reviewed-override",
+      "before": "忍者播报员 - 800 翡翠币",
+      "after": "忍者播报员 - 800 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "VRZO Thai Announcer - 900 Jade",
+      "method": "reviewed-override",
+      "before": "VRZO 泰语播报员 - 900 翡翠币",
+      "after": "VRZO 泰语播报员 - 900 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Worldcup Announcer - 800 Jade",
+      "method": "reviewed-override",
+      "before": "世界杯播报员 - 800 翡翠币",
+      "after": "世界杯播报员 - 800 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "VRZO English Announcer - 900 Jade",
+      "method": "reviewed-override",
+      "before": "VRZO 英语播报员 - 900 翡翠币",
+      "after": "VRZO 英语播报员 - 900 翡翠币",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "First Blood",
+      "method": "reviewed-override",
+      "before": "第一滴血",
+      "after": "第一滴血",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Hat Trick",
+      "method": "reviewed-override",
+      "before": "三杀",
+      "after": "三杀",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Serial Killer",
+      "method": "reviewed-override",
+      "before": "连环杀手",
+      "after": "连环杀手",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Ultimate Warrior",
+      "method": "reviewed-override",
+      "before": "终极战士",
+      "after": "终极战士",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Onslaught",
+      "method": "reviewed-override",
+      "before": "势不可挡",
+      "after": "势不可挡",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Savage Sick",
+      "method": "reviewed-override",
+      "before": "疯狂杀戮",
+      "after": "疯狂杀戮",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Dominating",
+      "method": "reviewed-override",
+      "before": "主宰战场",
+      "after": "主宰战场",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Champion of Newerth",
+      "method": "reviewed-override",
+      "before": "纽沃斯冠军",
+      "after": "纽沃斯冠军",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Bloodbath",
+      "method": "reviewed-override",
+      "before": "血流成河",
+      "after": "血流成河",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Humiliation",
+      "method": "reviewed-override",
+      "before": "羞辱",
+      "after": "羞辱",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Payback",
+      "method": "reviewed-override",
+      "before": "复仇",
+      "after": "复仇",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Nemesis",
+      "method": "reviewed-override",
+      "before": "宿敌",
+      "after": "宿敌",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Rival",
+      "method": "reviewed-override",
+      "before": "劲敌",
+      "after": "劲敌",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Victory",
+      "method": "glossary",
+      "before": "胜利",
+      "after": "胜利",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Team Wipe",
+      "method": "reviewed-override",
+      "before": "团灭",
+      "after": "团灭",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Tower Deny",
+      "method": "inline-glossary",
+      "before": "反补防御塔",
+      "after": "反补防御塔",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Kongor Kill",
+      "method": "inline-glossary",
+      "before": "击杀孔格",
+      "after": "击杀孔格",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Team Killstreak",
+      "method": "reviewed-override",
+      "before": "团队连杀",
+      "after": "团队连杀",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "恢复缺失的播报员语音，更新音乐，并修复开启 MSAA 时的特效问题。",
+      "method": "glossary",
+      "before": "恢复缺失的播报员语音，更新音乐，并修复开启 MSAA 时的特效问题。",
+      "after": "恢复缺失的播报员语音，更新音乐，并修复开启 MSAA 时的特效问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Ghostly Return",
+      "method": "reviewed-override",
+      "before": "幽魂归来",
+      "after": "幽魂归来",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "修复了开启 MSAA 时，烟雾、气泡等柔和特效与地面交界处出现硬边的问题。",
+      "method": "glossary",
+      "before": "修复了开启 MSAA 时，烟雾、气泡等柔和特效与地面交界处出现硬边的问题。",
+      "after": "修复了开启 MSAA 时，烟雾、气泡等柔和特效与地面交界处出现硬边的问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "本次更新聚焦性能优化：FPS 大幅提升，团战更加流畅，挂机弃赛规则也得到改进。",
+      "method": "glossary",
+      "before": "本次更新聚焦性能优化：FPS 大幅提升，团战更加流畅，挂机弃赛规则也得到改进。",
+      "after": "本次更新聚焦性能优化：FPS 大幅提升，团战更加流畅，挂机弃赛规则也得到改进。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "本次更新带来了迄今为止最大的一次性能提升，所有硬件配置下的 FPS 稳定性都显著改善。 团战明显更加流畅，激烈交战时也更加稳定。",
+      "method": "glossary",
+      "before": "本次更新带来了迄今为止最大的一次性能提升，所有硬件配置下的 FPS 稳定性都显著改善。 团战明显更加流畅，激烈交战时也更加稳定。",
+      "after": "本次更新带来了迄今为止最大的一次性能提升，所有硬件配置下的 FPS 稳定性都显著改善。 团战明显更加流畅，激烈交战时也更加稳定。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "尽管性能已大幅提升，我们仍在努力解决游戏中期 FPS 下降和 CPU 占用骤增的问题。 更多优化即将推出。",
+      "method": "glossary",
+      "before": "尽管性能已大幅提升，我们仍在努力解决游戏中期 FPS 下降和 CPU 占用骤增的问题。 更多优化即将推出。",
+      "after": "尽管性能已大幅提升，我们仍在努力解决游戏中期 FPS 下降和 CPU 占用骤增的问题。 更多优化即将推出。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "经典拳套斗士已完整加入 Reborn，带来更新的视觉特效与音效，上线首日即可在匹配中使用。",
+      "method": "glossary",
+      "before": "经典拳套斗士已完整加入 Reborn，带来更新的视觉特效与音效，上线首日即可在匹配中使用。",
+      "after": "经典拳套斗士已完整加入 Reborn，带来更新的视觉特效与音效，上线首日即可在匹配中使用。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "沙哑嗓音里的狂放霸气，以经典 HoN 风味为每一次击杀加注。",
+      "method": "glossary",
+      "before": "沙哑嗓音里的狂放霸气，以经典 HoN 风味为每一次击杀加注。",
+      "after": "沙哑嗓音里的狂放霸气，以经典 HoN 风味为每一次击杀加注。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "UI / UX 与客户端打磨",
+      "method": "glossary",
+      "before": "UI / UX 与客户端打磨",
+      "after": "UI / UX 与客户端打磨",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "HUD 与增益栏",
+      "method": "glossary",
+      "before": "HUD 与增益栏",
+      "after": "HUD 与增益栏",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "顶部中央 HUD 新增旋转表盘、随昼夜变化的环境音效，以及实时 K/D/A/CS 快捷数据。",
+      "method": "glossary",
+      "before": "顶部中央 HUD 新增旋转表盘、随昼夜变化的环境音效，以及实时 K/D/A/CS 快捷数据。",
+      "after": "顶部中央 HUD 新增旋转表盘、随昼夜变化的环境音效，以及实时 K/D/A/CS 快捷数据。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "来自 breakycpk",
+      "method": "glossary",
+      "before": "来自 breakycpk",
+      "after": "来自 breakycpk",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "DDS 文件",
+      "method": "glossary",
+      "before": "DDS 文件",
+      "after": "DDS 文件",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "每日票券价格于 00:00 UTC 重置：",
+      "method": "glossary",
+      "before": "每日票券价格于 00:00 UTC 重置：",
+      "after": "每日票券价格于 00:00 UTC 重置：",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "我们已经注意到许多服务问题，尤其集中在 TH 和 SEA 地区（但不仅限于这两个地区），我们正在进行更多改进，很快就会有所改善。",
+      "method": "glossary",
+      "before": "我们已经注意到许多服务问题，尤其集中在 TH 和 SEA 地区（但不仅限于这两个地区），我们正在进行更多改进，很快就会有所改善。",
+      "after": "我们已经注意到许多服务问题，尤其集中在 TH 和 SEA 地区（但不仅限于这两个地区），我们正在进行更多改进，很快就会有所改善。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "在受到强化时以地面为目标会错误播放 VFX/SFX 的问题，强化来源为",
+      "method": "glossary",
+      "before": "在受到强化时以地面为目标会错误播放 VFX/SFX 的问题，强化来源为",
+      "after": "在受到强化时以地面为目标会错误播放 VFX/SFX 的问题，强化来源为",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "的一项改动。对主要目标的伤害重新改为在投射物命中时结算，而不是在 affector 生成时结算。",
+      "method": "glossary",
+      "before": "的一项改动。对主要目标的伤害重新改为在投射物命中时结算，而不是在 affector 生成时结算。",
+      "after": "的一项改动。对主要目标的伤害重新改为在投射物命中时结算，而不是在 affector 生成时结算。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "社区贡献：特别感谢 Chaca",
+      "method": "glossary",
+      "before": "社区贡献：特别感谢 Chaca",
+      "after": "社区贡献：特别感谢 Chaca",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "全部视觉特效、音效和语音台词均已针对 Reborn 进行现代化重制。",
+      "method": "glossary",
+      "before": "全部视觉特效、音效和语音台词均已针对 Reborn 进行现代化重制。",
+      "after": "全部视觉特效、音效和语音台词均已针对 Reborn 进行现代化重制。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "新增 HUD 语音指示器浮层，让你轻松看清谁在说话、何时说话。",
+      "method": "glossary",
+      "before": "新增 HUD 语音指示器浮层，让你轻松看清谁在说话、何时说话。",
+      "after": "新增 HUD 语音指示器浮层，让你轻松看清谁在说话、何时说话。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Shift 队列修饰键绑定改进",
+      "method": "glossary",
+      "before": "Shift 队列修饰键绑定改进",
+      "after": "Shift 队列修饰键绑定改进",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "改进了修饰键组合与 Shift 队列操作的配合方式。",
+      "method": "glossary",
+      "before": "改进了修饰键组合与 Shift 队列操作的配合方式。",
+      "after": "改进了修饰键组合与 Shift 队列操作的配合方式。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "同时修正了将 Shift 队列修饰键更改为其他按键的支持。",
+      "method": "glossary",
+      "before": "同时修正了将 Shift 队列修饰键更改为其他按键的支持。",
+      "after": "同时修正了将 Shift 队列修饰键更改为其他按键的支持。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "UI 与界面",
+      "method": "glossary",
+      "before": "UI 与界面",
+      "after": "UI 与界面",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "即可发送内嵌表情，从经典笑脸和手势，到 HoN 专属图标，例如",
+      "method": "glossary",
+      "before": "即可发送内嵌表情，从经典笑脸和手势，到 HoN 专属图标，例如",
+      "after": "即可发送内嵌表情，从经典笑脸和手势，到 HoN 专属图标，例如",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "HoN 表情",
+      "method": "glossary",
+      "before": "HoN 表情",
+      "after": "HoN 表情",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "修复了 Lua cvar 版本处理问题。",
+      "method": "glossary",
+      "before": "修复了 Lua cvar 版本处理问题。",
+      "after": "修复了 Lua cvar 版本处理问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "。此前这些按钮会受到游戏 FPS 缩放的影响。",
+      "method": "glossary",
+      "before": "。此前这些按钮会受到游戏 FPS 缩放的影响。",
+      "after": "。此前这些按钮会受到游戏 FPS 缩放的影响。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "跳转到玩家资料页现在会使用玩家的账号 ID。修复了用户更改名称后，旧回放会链接到无效或错误资料页的问题。",
+      "method": "glossary",
+      "before": "跳转到玩家资料页现在会使用玩家的账号 ID。修复了用户更改名称后，旧回放会链接到无效或错误资料页的问题。",
+      "after": "跳转到玩家资料页现在会使用玩家的账号 ID。修复了用户更改名称后，旧回放会链接到无效或错误资料页的问题。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "UI / 视觉",
+      "method": "glossary",
+      "before": "UI / 视觉",
+      "after": "UI / 视觉",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "本次更新将试行一套全新的死亡损失公式。目标是让经济处于两端的英雄（最穷和最富）的死亡惩罚基本保持不变，同时显著提高中等经济英雄的死亡代价。这一调整旨在让每次击杀都更具分量，并进一步贴合 HoN 激进、以战斗为核心的玩法风格。我们会密切关注并根据你的反馈进行调整，欢迎在 Discord 分享你的体验。",
+      "method": "glossary",
+      "before": "本次更新将试行一套全新的死亡损失公式。目标是让经济处于两端的英雄（最穷和最富）的死亡惩罚基本保持不变，同时显著提高中等经济英雄的死亡代价。这一调整旨在让每次击杀都更具分量，并进一步贴合 HoN 激进、以战斗为核心的玩法风格。我们会密切关注并根据你的反馈进行调整，欢迎在 Discord 分享你的体验。",
+      "after": "本次更新将试行一套全新的死亡损失公式。目标是让经济处于两端的英雄（最穷和最富）的死亡惩罚基本保持不变，同时显著提高中等经济英雄的死亡代价。这一调整旨在让每次击杀都更具分量，并进一步贴合 HoN 激进、以战斗为核心的玩法风格。我们会密切关注并根据你的反馈进行调整，欢迎在 Discord 分享你的体验。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "针对大型游戏状态更新实现了数据包拆分，提升了低 MTU 网络环境下以及单位众多的对局中玩家的连接可靠性。",
+      "method": "glossary",
+      "before": "针对大型游戏状态更新实现了数据包拆分，提升了低 MTU 网络环境下以及单位众多的对局中玩家的连接可靠性。",
+      "after": "针对大型游戏状态更新实现了数据包拆分，提升了低 MTU 网络环境下以及单位众多的对局中玩家的连接可靠性。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "提升了 RU 和 SA 地区玩家连接游戏服务器时的稳定性。",
+      "method": "glossary",
+      "before": "提升了 RU 和 SA 地区玩家连接游戏服务器时的稳定性。",
+      "after": "提升了 RU 和 SA 地区玩家连接游戏服务器时的稳定性。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "UI 与前端",
+      "method": "glossary",
+      "before": "UI 与前端",
+      "after": "UI 与前端",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "为个人资料、比赛数据、荣誉系统和举报玩家界面添加了音效，改善 UI 反馈。",
+      "method": "glossary",
+      "before": "为个人资料、比赛数据、荣誉系统和举报玩家界面添加了音效，改善 UI 反馈。",
+      "after": "为个人资料、比赛数据、荣誉系统和举报玩家界面添加了音效，改善 UI 反馈。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Authorized Resellers",
+      "method": "reviewed-override",
+      "before": "授权经销商",
+      "after": "授权经销商",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣。",
+      "method": "glossary",
+      "before": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣。",
+      "after": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 审核流程",
+      "method": "glossary",
+      "before": "GM 审核流程",
+      "after": "GM 审核流程",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣，这意味着要对破坏游戏乐趣的行为设立切实的标准，包括：恶意游戏、骚扰、作弊和蓄意破坏。",
+      "method": "glossary",
+      "before": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣，这意味着要对破坏游戏乐趣的行为设立切实的标准，包括：恶意游戏、骚扰、作弊和蓄意破坏。",
+      "after": "Reborn 为竞技而生，而竞技难免火药味十足。我们无意对胶着对局中一时激动说出的每一句话都加以管束。我们真正在意的，是确保这款游戏玩起来确实有乐趣，这意味着要对破坏游戏乐趣的行为设立切实的标准，包括：恶意游戏、骚扰、作弊和蓄意破坏。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "此类举报将直接交由高级 GM / 工作人员调查，因为确认此类行为通常需要查看账号层面的历史记录，而常规审核无权访问这些信息。我们也在通过匹配和账号系统直接打击炸鱼行为，此举报选项是第二道防线，而非唯一的防线。",
+      "method": "glossary",
+      "before": "此类举报将直接交由高级 GM / 工作人员调查，因为确认此类行为通常需要查看账号层面的历史记录，而常规审核无权访问这些信息。我们也在通过匹配和账号系统直接打击炸鱼行为，此举报选项是第二道防线，而非唯一的防线。",
+      "after": "此类举报将直接交由高级 GM / 工作人员调查，因为确认此类行为通常需要查看账号层面的历史记录，而常规审核无权访问这些信息。我们也在通过匹配和账号系统直接打击炸鱼行为，此举报选项是第二道防线，而非唯一的防线。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "经确认的故意送人头、技能 / 物品滥用、拒绝担任位置、挂机以及不参与对局举报，采用记分制，而非单一的固定处罚。由多名 GM 组成的评审小组判定被举报者是否违规，随后系统会根据你的账号历史自动计算相应处罚。GM 不会直接决定你的处罚。",
+      "method": "glossary",
+      "before": "经确认的故意送人头、技能 / 物品滥用、拒绝担任位置、挂机以及不参与对局举报，采用记分制，而非单一的固定处罚。由多名 GM 组成的评审小组判定被举报者是否违规，随后系统会根据你的账号历史自动计算相应处罚。GM 不会直接决定你的处罚。",
+      "after": "经确认的故意送人头、技能 / 物品滥用、拒绝担任位置、挂机以及不参与对局举报，采用记分制，而非单一的固定处罚。由多名 GM 组成的评审小组判定被举报者是否违规，随后系统会根据你的账号历史自动计算相应处罚。GM 不会直接决定你的处罚。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "所有匹配模式禁赛 14 天 + 高级 GM 审核。",
+      "method": "glossary",
+      "before": "所有匹配模式禁赛 14 天 + 高级 GM 审核。",
+      "after": "所有匹配模式禁赛 14 天 + 高级 GM 审核。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "如果你此前已经受过严重的封停处罚，再次出现严重不当行为时，高级 GM 或工作人员可酌情给予比上述标准阶梯更重的处罚。此类情况会在审核后逐案决定，而非依据固定的公开公式。",
+      "method": "glossary",
+      "before": "如果你此前已经受过严重的封停处罚，再次出现严重不当行为时，高级 GM 或工作人员可酌情给予比上述标准阶梯更重的处罚。此类情况会在审核后逐案决定，而非依据固定的公开公式。",
+      "after": "如果你此前已经受过严重的封停处罚，再次出现严重不当行为时，高级 GM 或工作人员可酌情给予比上述标准阶梯更重的处罚。此类情况会在审核后逐案决定，而非依据固定的公开公式。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "这些行为不适用上述记分制度。它们由 Kongor Studios 工作人员直接审核，而非志愿者管理团队，并有其专门的处罚措施：对代练行为回滚分数并追回奖励；对因作弊导致的永久封禁施加硬件限制；如果利用漏洞等行为明显扭曲了玩家的数据，工作人员可直接修正受影响的数据。",
+      "method": "reviewed-override",
+      "before": "这些行为不适用上述记分制度。它们由 Kongor Studios 工作人员直接审核，而非志愿者管理团队，并有其专门的处罚措施：对代练行为回滚分数并追回奖励；对因作弊导致的永久封禁施加硬件限制；如果利用漏洞等行为明显扭曲了玩家的数据，工作人员可直接修正受影响的数据。",
+      "after": "这些行为不适用上述记分制度。它们由 Kongor Studios 工作人员直接审核，而非志愿者管理团队，并有其专门的处罚措施：对代练行为回滚分数并追回奖励；对因作弊导致的永久封禁施加硬件限制；如果利用漏洞等行为明显扭曲了玩家的数据，工作人员可直接修正受影响的数据。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "具体处罚由 Kongor Studios 工作人员决定，工作人员保留按其认为适当的方式施加任何此类处罚的权利。",
+      "method": "reviewed-override",
+      "before": "具体处罚由 Kongor Studios 工作人员决定，工作人员保留按其认为适当的方式施加任何此类处罚的权利。",
+      "after": "具体处罚由 Kongor Studios 工作人员决定，工作人员保留按其认为适当的方式施加任何此类处罚的权利。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "每一份恶意游戏举报都会随机、匿名地分配给由管理团队志愿者（GM）组成的评审小组。小组成员各自独立审核，在所有人提交结果之前，既不知道小组里还有谁，也看不到其他人的决定。",
+      "method": "glossary",
+      "before": "每一份恶意游戏举报都会随机、匿名地分配给由管理团队志愿者（GM）组成的评审小组。小组成员各自独立审核，在所有人提交结果之前，既不知道小组里还有谁，也看不到其他人的决定。",
+      "after": "每一份恶意游戏举报都会随机、匿名地分配给由管理团队志愿者（GM）组成的评审小组。小组成员各自独立审核，在所有人提交结果之前，既不知道小组里还有谁，也看不到其他人的决定。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "如果小组无法达到这种程度的共识，案件将转交高级 GM 作出最终决定。这样可以让人数不多的高级 GM 团队专注于真正存在争议的案件，而不必处理每一个碰巧意见不一的案件。",
+      "method": "glossary",
+      "before": "如果小组无法达到这种程度的共识，案件将转交高级 GM 作出最终决定。这样可以让人数不多的高级 GM 团队专注于真正存在争议的案件，而不必处理每一个碰巧意见不一的案件。",
+      "after": "如果小组无法达到这种程度的共识，案件将转交高级 GM 作出最终决定。这样可以让人数不多的高级 GM 团队专注于真正存在争议的案件，而不必处理每一个碰巧意见不一的案件。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 能做什么、不能做什么",
+      "method": "glossary",
+      "before": "GM 能做什么、不能做什么",
+      "after": "GM 能做什么、不能做什么",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 能做的事",
+      "method": "glossary",
+      "before": "GM 能做的事",
+      "after": "GM 能做的事",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "普通 GM 仅判定两件事：该行为属于轻微还是严重违规，以及被举报的用户就该具体举报而言是否违规属实。",
+      "method": "glossary",
+      "before": "普通 GM 仅判定两件事：该行为属于轻微还是严重违规，以及被举报的用户就该具体举报而言是否违规属实。",
+      "after": "普通 GM 仅判定两件事：该行为属于轻微还是严重违规，以及被举报的用户就该具体举报而言是否违规属实。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 不能做的事",
+      "method": "glossary",
+      "before": "GM 不能做的事",
+      "after": "GM 不能做的事",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "普通 GM 不决定你的禁赛、封号、禁言或任何其他处罚。这些处罚由系统根据你的账号历史记录自动计算；对于利用漏洞/作弊、小号炸鱼/代练以及其他类别的案件，则由工作人员直接决定。",
+      "method": "glossary",
+      "before": "普通 GM 不决定你的禁赛、封号、禁言或任何其他处罚。这些处罚由系统根据你的账号历史记录自动计算；对于利用漏洞/作弊、小号炸鱼/代练以及其他类别的案件，则由工作人员直接决定。",
+      "after": "普通 GM 不决定你的禁赛、封号、禁言或任何其他处罚。这些处罚由系统根据你的账号历史记录自动计算；对于利用漏洞/作弊、小号炸鱼/代练以及其他类别的案件，则由工作人员直接决定。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "任何一名普通 GM 都无法单独处理案件。在对账号采取任何措施之前，每个案件都必须经过审核小组。",
+      "method": "glossary",
+      "before": "任何一名普通 GM 都无法单独处理案件。在对账号采取任何措施之前，每个案件都必须经过审核小组。",
+      "after": "任何一名普通 GM 都无法单独处理案件。在对账号采取任何措施之前，每个案件都必须经过审核小组。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "GM 不具备单方面处置账号的权力，例如永久封号或手动调整积分。该权力属于高级 GM 和工作人员，他们同样须在这一结构内行使权力，而非凭个人意愿无限制地裁量。",
+      "method": "glossary",
+      "before": "GM 不具备单方面处置账号的权力，例如永久封号或手动调整积分。该权力属于高级 GM 和工作人员，他们同样须在这一结构内行使权力，而非凭个人意愿无限制地裁量。",
+      "after": "GM 不具备单方面处置账号的权力，例如永久封号或手动调整积分。该权力属于高级 GM 和工作人员，他们同样须在这一结构内行使权力，而非凭个人意愿无限制地裁量。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "这是 Reborn 在处理行为举报方式上的一次有意转变。我们正在为审核举报投入实实在在的时间和人力，因为恶意游戏和恶劣言行一直是切实存在的问题，仅靠玩家自我管理的工具并不足以解决。",
+      "method": "glossary",
+      "before": "这是 Reborn 在处理行为举报方式上的一次有意转变。我们正在为审核举报投入实实在在的时间和人力，因为恶意游戏和恶劣言行一直是切实存在的问题，仅靠玩家自我管理的工具并不足以解决。",
+      "after": "这是 Reborn 在处理行为举报方式上的一次有意转变。我们正在为审核举报投入实实在在的时间和人力，因为恶意游戏和恶劣言行一直是切实存在的问题，仅靠玩家自我管理的工具并不足以解决。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "举报并不是我们唯一的防线。Reborn 将匹配资格与每台设备上唯一的主账号绑定。一旦你在某个账号上进行过对局，该设备上其他任何账号的匹配功能都会受到限制，直到完成正式的账号切换流程为止。举报正是为了处理这一系统级防范机制未能拦截的情况。",
+      "method": "glossary",
+      "before": "举报并不是我们唯一的防线。Reborn 将匹配资格与每台设备上唯一的主账号绑定。一旦你在某个账号上进行过对局，该设备上其他任何账号的匹配功能都会受到限制，直到完成正式的账号切换流程为止。举报正是为了处理这一系统级防范机制未能拦截的情况。",
+      "after": "举报并不是我们唯一的防线。Reborn 将匹配资格与每台设备上唯一的主账号绑定。一旦你在某个账号上进行过对局，该设备上其他任何账号的匹配功能都会受到限制，直到完成正式的账号切换流程为止。举报正是为了处理这一系统级防范机制未能拦截的情况。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "任何由高级 GM / 工作人员做出的决定（利用漏洞/作弊、小号炸鱼/代练、其他）。",
+      "method": "glossary",
+      "before": "任何由高级 GM / 工作人员做出的决定（利用漏洞/作弊、小号炸鱼/代练、其他）。",
+      "after": "任何由高级 GM / 工作人员做出的决定（利用漏洞/作弊、小号炸鱼/代练、其他）。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "：前往 heroesofnewerth.com/support 提交申诉，并在创建帖子时选择申诉选项。这是提交申诉的唯一途径。",
+      "method": "reviewed-override",
+      "before": "：前往 heroesofnewerth.com/support 提交申诉，并在创建帖子时选择申诉选项。这是提交申诉的唯一途径。",
+      "after": "：前往 heroesofnewerth.com/support 提交申诉，并在创建帖子时选择申诉选项。这是提交申诉的唯一途径。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Kongor Studios 保留更新或修订本行为准则的权利，以维护公平竞技、竞技诚信和社区信任。游玩 Reborn 即表示你已知悉并同意遵守本行为准则。",
+      "method": "reviewed-override",
+      "before": "Kongor Studios 保留更新或修订本行为准则的权利，以维护公平竞技、竞技诚信和社区信任。游玩 Reborn 即表示你已知悉并同意遵守本行为准则。",
+      "after": "Kongor Studios 保留更新或修订本行为准则的权利，以维护公平竞技、竞技诚信和社区信任。游玩 Reborn 即表示你已知悉并同意遵守本行为准则。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SBT · 超级测试员",
+      "method": "glossary",
+      "before": "SBT · 超级测试员",
+      "after": "SBT · 超级测试员",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "SBT",
+      "method": "glossary",
+      "before": "SBT",
+      "after": "SBT",
+      "classification": "identifier_brand_unit_or_name",
+      "reason": "品牌、代码、单位、频道、网址或含义未确认的自定义名称；与来源语境对应后保留。"
+    },
+    {
+      "en": "获得 SBT 专属的昵称颜色和头像，别处无法获得。",
+      "method": "glossary",
+      "before": "获得 SBT 专属的昵称颜色和头像，别处无法获得。",
+      "after": "获得 SBT 专属的昵称颜色和头像，别处无法获得。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "骄傲地展示吧，这些专属外观只有 SBT 成员才能解锁。",
+      "method": "glossary",
+      "before": "骄傲地展示吧，这些专属外观只有 SBT 成员才能解锁。",
+      "after": "骄傲地展示吧，这些专属外观只有 SBT 成员才能解锁。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "只有久经考验的 SBT 成员才能佩戴的头像。",
+      "method": "glossary",
+      "before": "只有久经考验的 SBT 成员才能佩戴的头像。",
+      "after": "只有久经考验的 SBT 成员才能佩戴的头像。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "关联你的 Discord，并简单介绍你的 HoN 游戏经历。",
+      "method": "glossary",
+      "before": "关联你的 Discord，并简单介绍你的 HoN 游戏经历。",
+      "after": "关联你的 Discord，并简单介绍你的 HoN 游戏经历。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "通过审核的测试员将收到专属 SBT 服务器的 Discord 邀请。",
+      "method": "glossary",
+      "before": "通过审核的测试员将收到专属 SBT 服务器的 Discord 邀请。",
+      "after": "通过审核的测试员将收到专属 SBT 服务器的 Discord 邀请。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "登录你的 HoN 账号，申请加入 SBT 计划。",
+      "method": "glossary",
+      "before": "登录你的 HoN 账号，申请加入 SBT 计划。",
+      "after": "登录你的 HoN 账号，申请加入 SBT 计划。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "测试 未来 的 Newerth",
+      "method": "glossary",
+      "before": "测试 未来 的 纽沃斯",
+      "after": "测试 未来 的 纽沃斯",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    },
+    {
+      "en": "注册一个免费账号，下载 Windows 版游戏，然后用该账号登录即可。",
+      "method": "glossary",
+      "before": "注册一个免费账号，下载 Windows 版游戏，然后用该账号登录即可。",
+      "after": "注册一个免费账号，下载 Windows 版游戏，然后用该账号登录即可。",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "玩过 Project KONGOR？",
+      "method": "glossary",
+      "before": "玩过 Project KONGOR？",
+      "after": "玩过 Project KONGOR？",
+      "classification": "source_already_chinese",
+      "reason": "源节点已是中文，英文部分为品牌、技术缩写、代码或标识；已逐条通读，保持其来源表述，不虚称独立英文复译。"
+    },
+    {
+      "en": "Heroes of Newerth 强势回归。现已上线，免费畅玩。",
+      "method": "glossary",
+      "before": "超神英雄 强势回归。现已上线，免费畅玩。",
+      "after": "超神英雄 强势回归。现已上线，免费畅玩。",
+      "classification": "translated_ui_option_or_composite",
+      "reason": "已逐项比较完整含义、播报/礼包语境、数值和既定术语；除明确修订外保留当前译文。"
+    }
+  ],
+  "peer_review": "101个自定义标题/其他保留项另由核心组回查来源；完整结果见translation-accuracy-identity-review.json。",
+  "method": "AI辅助逐项阅读原文与译文；作者字段、标题字段和技术标识分开核验，不为追求英文零残留而杜撰名字。"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 730,
+    "en": "alato build",
+    "reason": "alato 为作者未说明的标签，保留标签并翻译 build。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/d4297d62-577c-4ad1-bad7-e31dbea56b52"
+    ]
+  },
+  {
+    "id": 991,
+    "en": "NIGGER! <3",
+    "reason": "原文为种族歧视性辱称，中文版用中性标注表达；原始数据保留供核对。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/69b426c5-a8bb-4aea-9242-809041bad7dd"
+    ]
+  },
+  {
+    "id": 1012,
+    "en": "ThaiD",
+    "reason": "作者自定义标签，与原攻略标题呼应，保留原名。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a"
+    ]
+  },
+  {
+    "id": 1021,
+    "en": "d2jsp",
+    "reason": "原文社区/账号标记，保留名称。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/43b9811f-3201-4ad1-90fa-7597642b9251"
+    ]
+  },
+  {
+    "id": 732,
+    "en": "asd",
+    "reason": "无意义占位字符，无可靠可译含义。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/303cac51-e0a1-4c89-83e3-6edbb422cd63"
+    ]
+  },
+  {
+    "id": 733,
+    "en": "asdf",
+    "reason": "无意义占位字符，无可靠可译含义。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1"
+    ]
+  },
+  {
+    "id": 756,
+    "en": "lorgorlor",
+    "reason": "作者自造标签，现有上下文不足以确定含义。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/f2ca9ec1-e8fc-4ba0-aea2-67b0c0f25b0e"
+    ]
+  },
+  {
+    "id": 775,
+    "en": "sop agi",
+    "reason": "作者缩写标签，sop 的含义无法从物品上下文可靠确认。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/86d78b5e-f85b-40ce-84a8-0eb149c72d0d"
+    ]
+  },
+  {
+    "id": 782,
+    "en": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+    "reason": "作者 TECHNO 的装饰性签名，按要求原样保留。",
+    "sources": [
+      "https://heroesofnewerth.com/zh-hans/guides/14785a62-4be9-4c8f-81fd-ad3c7a12af35"
+    ]
+  }
+]

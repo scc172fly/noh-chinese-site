@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>King Klout God MW by XOXZ | HoN King Klout Guide</title>
+    <meta name="description" content="King Klout mid guide for Heroes of Newerth by XOXZ. Core items: Master's Legacy, Grimoire of Power and Restoration Stone. Skill order and item build for…" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="en_US" data-seo />
+    <meta property="og:title" content="King Klout God MW by XOXZ | HoN King Klout Guide" data-seo />
+    <meta property="og:description" content="King Klout mid guide for Heroes of Newerth by XOXZ. Core items: Master's Legacy, Grimoire of Power and Restoration Stone. Skill order and item build for…" data-seo />
+    <meta property="og:image" content="https://gamestorage.juvio.com/heroes/3149/icon.webp" data-seo />
+    <meta property="og:image:alt" content="King Klout hero icon" data-seo />
+    <meta name="twitter:card" content="summary" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta name="robots" content="noindex, follow" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://heroesofnewerth.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://heroesofnewerth.com/guides"},{"@type":"ListItem","position":3,"name":"King Klout Guides","item":"https://heroesofnewerth.com/guides/heroes/king-klout"},{"@type":"ListItem","position":4,"name":"King Klout God MW by XOXZ","item":"https://heroesofnewerth.com/guides/02ee30c7-5e51-4b53-8832-0b3bb1a702d6"}]}</script>
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"Article","headline":"King Klout God MW by XOXZ","url":"https://heroesofnewerth.com/guides/02ee30c7-5e51-4b53-8832-0b3bb1a702d6","mainEntityOfPage":"https://heroesofnewerth.com/guides/02ee30c7-5e51-4b53-8832-0b3bb1a702d6","dateModified":"2026-05-21T12:16:27.5055380Z","image":["https://gamestorage.juvio.com/heroes/3149/icon.webp"],"author":{"@type":"Person","name":"XOXZ"},"about":{"@type":"Thing","name":"King Klout (Heroes of Newerth hero)","url":"https://heroesofnewerth.com/learnatorium/heroes/king-klout"},"isPartOf":{"@type":"WebSite","name":"Heroes of Newerth","url":"https://heroesofnewerth.com/"}}</script>
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"></div>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

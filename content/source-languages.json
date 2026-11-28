@@ -1,0 +1,555 @@
+{
+  "เล่นตามถ้าไม่โง่ก็ชนะ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "153eb108-9d58-4698-ac91-697a04607619"
+    ]
+  },
+  "No sabia que podiamos hacer el amor por telepatia": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "21dc5718-1dbe-4eff-8402-fe1c55436698"
+    ]
+  },
+  "opcional": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "21dc5718-1dbe-4eff-8402-fe1c55436698"
+    ]
+  },
+  "Chuchulupan para MW, buen iniciador, super importante saca barbed e inhabilita a los héroes molestos.": {
+    "language": "es",
+    "confidence": 0.999983,
+    "detection": "langid-long",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "Con estos items deberías tener la partida controlada, tu tercera funciona con tu str, asi que tener mucha str te ayudara a matar": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "langid-long",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "Inicia apunta a tener tu Barbed Armor, en MW se puede conseguir este item facilmente.": {
+    "language": "es",
+    "confidence": 0.999993,
+    "detection": "langid-long",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "Items Iniciales": {
+    "language": "es",
+    "confidence": 0.972678,
+    "detection": "guide-context+langid",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "La Barbed Armor es escencial para el elefante, saca PK cuando tengas dificultades para entrar, trata de ir directo por los heroes molestos o los carry activas ulti y Barbed para inhabilitarlos y que tu team pueda ayudarte a matarlos rápido, ten cuidado con los héroes que aplican stun al golpear (como el chronos) ya que el ultimate es channeling y pueden cancelartelo al golpearte.": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "langid-long",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "Si la partida se alarga, puedes optar por estos items, en caso algun otro jugador haya sacado Daemonic tu puedes sacar Frostfield, si hay demasiados heroes que apliquen stun por skill puedes sacar Shrunken para que no te cancelen el ultimate.": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "langid-long",
+    "guide_ids": [
+      "282069d1-84a6-406b-bd2f-4da1ad8ce53f"
+    ]
+  },
+  "Also · ตัวเลือกอื่น": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2a294b68-7624-4533-bf16-eaa9f9ba2d51",
+      "9e3252d3-c06f-4dc1-81d0-0df64a897207",
+      "c3b0875f-a099-4eb9-a22d-dce29063fa90"
+    ]
+  },
+  "Buy order · ลำดับออกของ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2a294b68-7624-4533-bf16-eaa9f9ba2d51",
+      "9e3252d3-c06f-4dc1-81d0-0df64a897207",
+      "c3b0875f-a099-4eb9-a22d-dce29063fa90"
+    ]
+  },
+  "Finished instead by at least 8% of players · ผู้เล่นอย่างน้อย 8% มีไอเทมนี้ตอนจบเกมแทน": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2a294b68-7624-4533-bf16-eaa9f9ba2d51",
+      "9e3252d3-c06f-4dc1-81d0-0df64a897207",
+      "c3b0875f-a099-4eb9-a22d-dce29063fa90"
+    ]
+  },
+  "Kinesis กลาง: สูตรออกของจาก 1,338 เกมแรงค์ แพทช์ 0.13.4 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2a294b68-7624-4533-bf16-eaa9f9ba2d51"
+    ]
+  },
+  "What players finish with most, in the order they buy it · ของที่ผู้เล่นมีตอนจบเกมมากที่สุด เรียงตามลำดับที่ซื้อ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2a294b68-7624-4533-bf16-eaa9f9ba2d51",
+      "9e3252d3-c06f-4dc1-81d0-0df64a897207",
+      "c3b0875f-a099-4eb9-a22d-dce29063fa90"
+    ]
+  },
+  "โหดแน่นอนรับรอง": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "2d3d1482-fc2c-44b6-af6d-b806c9b0ad06"
+    ]
+  },
+  "คนโหดเขาเล่นกัน": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "unicode-script",
+    "guide_ids": [
+      "4730832f-550a-40a0-8f0d-47d94f462f21"
+    ]
+  },
+  "Guia para supportear como corresponde! EXA MALO QL!!": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "4efc7e54-7f94-446f-9750-8c771b5ccdeb"
+    ]
+  },
+  "เล่นตามก็ชนะถ้าไม่โง่": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "unicode-script",
+    "guide_ids": [
+      "591cba81-191d-4bee-a436-351867ac4339",
+      "725a683b-ce93-49a8-9d3c-4ba57eaf1177"
+    ]
+  },
+  "Думайте на 5 секунд вперед - умереть легко, но еще легче забустить кери и выиграть катку": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "5f82c32f-66c6-480f-b392-0ac3aeea3b35"
+    ]
+  },
+  "Харасим регеном с первой минуты. Байтим на килл для кери": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "5f82c32f-66c6-480f-b392-0ac3aeea3b35"
+    ]
+  },
+  "ยืนเลนแบบเซฟ ไม่เน้นชน และเอาชีวิตรอด": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "67bf6284-0222-4103-9082-c1d6a4e1b4c8"
+    ]
+  },
+  "ออกตามเกมและสถานการณ์ที่แตกต่างกันไป": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "67bf6284-0222-4103-9082-c1d6a4e1b4c8"
+    ]
+  },
+  "เน้นฮีลเลือด และเข้าไฟต์เปิดได้โดยที่ไม่ตาย": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "67bf6284-0222-4103-9082-c1d6a4e1b4c8"
+    ]
+  },
+  "GUIDE BOOK สำหรับคนโหดเท่านั้น By POngfat": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "80c82af5-6427-485e-ac28-a1b669d3d548"
+    ]
+  },
+  "Item เผื่อใช้": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "80c82af5-6427-485e-ac28-a1b669d3d548"
+    ]
+  },
+  "ถ้าเจอตัวสกิลไม่บ่อยก็ไม่ต้องออกซัพพลายหรือออกเเค่ซัพพลายเล็กก็พอ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "80c82af5-6427-485e-ac28-a1b669d3d548"
+    ]
+  },
+  "วู้วววววฮู้วววววววววววว": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "80c82af5-6427-485e-ac28-a1b669d3d548"
+    ]
+  },
+  "Bra o ha": {
+    "language": "sv",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "82cea706-d131-442e-86e3-8aabad5708fe"
+    ]
+  },
+  "Kötta ut jannen mid - bränn mana för att få snabb bottle - pusha lanes och ta runa": {
+    "language": "sv",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "82cea706-d131-442e-86e3-8aabad5708fe"
+    ]
+  },
+  "beroende på motstånd": {
+    "language": "sv",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "82cea706-d131-442e-86e3-8aabad5708fe"
+    ]
+  },
+  "COMO A MAQUINA PROCA O SHOCK FAZER ELA DE COMEÇO VAI TE AJUDAR A PUXAR WAVE MT RAPIDO": {
+    "language": "pt",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "868e869d-f983-48c8-b722-963a332601e4"
+    ]
+  },
+  "PRINCIPAIS ITENS": {
+    "language": "pt",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "868e869d-f983-48c8-b722-963a332601e4"
+    ]
+  },
+  "Качаемся через убийственную тучу крипов": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "Не стакаем кемпы иначе минус еблыч": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "Прокаченный самонер": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "Самонер": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "Уничтожаем": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "Это все что нужно для старта": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "8823dda6-7d5c-493d-b149-f4a1d26705d5"
+    ]
+  },
+  "เล่นตามไม่โง่ก็ชนะ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "9c3e13c0-269a-4a19-b2eb-4056f127bdca"
+    ]
+  },
+  "Kane ออฟเลน: สูตรออกของจาก 1,301 เกมแรงค์ แพทช์ 0.13.4 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "9e3252d3-c06f-4dc1-81d0-0df64a897207"
+    ]
+  },
+  "busht da minha jironba": {
+    "language": "pt",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "9e5300de-9ec4-4cbc-bd82-78f597aecde8"
+    ]
+  },
+  "gordao do esmaga": {
+    "language": "pt",
+    "confidence": 0.878276,
+    "detection": "guide-context+langid",
+    "guide_ids": [
+      "9e5300de-9ec4-4cbc-bd82-78f597aecde8"
+    ]
+  },
+  "AQUI VOCÊ TEM QUEIMA DE MANA BKB PARA PROTEÇÃO E A CURA NO AA": {
+    "language": "pt",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad064211-ac4d-40c4-a74b-de21ebc5ba57"
+    ]
+  },
+  "QUANDO FECHAR ISSO AQUI É SO ANDAR PRA FRENTE !!!!": {
+    "language": "pt",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad064211-ac4d-40c4-a74b-de21ebc5ba57"
+    ]
+  },
+  "Ваще у тя ток один кор айтем, но я для приличия выставлю несколько.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad38c054-8fff-4cc2-be03-60e8d1c58dd3"
+    ]
+  },
+  "Дэгон макси, и будет те счастье.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad38c054-8fff-4cc2-be03-60e8d1c58dd3"
+    ]
+  },
+  "Если ты конченный долбоеб, у которого оторвано, атрофировано или отсутствует пара конечностей или полушарие, а то и весь мозг, то этот гайд, дебил ты ебаный, специально для тебя. А если ты дочитал до этого момента, то ты долбоеб в квадрате.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad38c054-8fff-4cc2-be03-60e8d1c58dd3"
+    ]
+  },
+  "Ну эт ващ похуй, потому что ты в любом случае будешь шотать.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "ad38c054-8fff-4cc2-be03-60e8d1c58dd3"
+    ]
+  },
+  "Genjuro — для одиночной охоты и скрытого размещения кустов.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Geometer’s Bane — против замедлений и направленных снарядов.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Null Stone — против одного решающего направленного заклинания.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Savage Mace — против уклонения.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Symbol of Rage — когда нужен вампиризм и возможность пережить фокус.": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Идеальный старт": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Когда линия хорошая и саппорт помогает убивать": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Когда саппорт слабый и тебя сильно давят": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Мой билд в универсального керри для соло игры": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Покупай: Power Supply → Blood Chalice → Ghost Marchers → Energizer → Thunderclaw": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Покупай:Power Supply → Ghost Marchers → Madfred’s Brass Knuckles → Thunderclaw → Energizer": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Стакаем себе лес и максимально быстро перчатки для гпма, также против некоторых оч сильных кери в лейте бола": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Шестой слот:": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+    ]
+  },
+  "Gravekeeper กลาง: สูตรออกของจาก 333 เกมแรงค์ แพทช์ 0.13.5 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "c3b0875f-a099-4eb9-a22d-dce29063fa90"
+    ]
+  },
+  "เซอร์": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "unicode-script",
+    "guide_ids": [
+      "cdb3de98-8655-4889-b92d-8aa453aefe47"
+    ]
+  },
+  "PREDATOR VS ЧУЖОЙ": {
+    "language": "ru",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "d51c44a0-deb7-423d-a6b2-2e337b26d9cd"
+    ]
+  },
+  "Daño magico y ataque speed basado en int": {
+    "language": "es",
+    "confidence": 1.0,
+    "detection": "human-reviewed-context",
+    "guide_ids": [
+      "d6df86b5-2416-4841-b502-b1b2ec1c7f10"
+    ]
+  },
+  "ฉันชอบไกด์คนนี้มาก": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "human-review",
+    "guide_ids": [
+      "d988ee80-1d1a-4b37-a4a1-d528cd2bc46e"
+    ]
+  },
+  "อีอี": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "unicode-script",
+    "guide_ids": [
+      "d988ee80-1d1a-4b37-a4a1-d528cd2bc46e"
+    ]
+  },
+  "ออกตามถ้าไม่โง่ก็ชนะ": {
+    "language": "th",
+    "confidence": 1.0,
+    "detection": "unicode-script",
+    "guide_ids": [
+      "fb14b936-aadd-460a-9abc-5d81aef2095f"
+    ]
+  }
+}

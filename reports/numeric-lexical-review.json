@@ -1,0 +1,27 @@
+[
+  {
+    "en": "speed buy warbs b4 tema take. Anyone go stuff b4 pk is bad as Massilia (very big noob)",
+    "zh": "抢在队友之前把眼买了。先大师之杖后传送之钥的人，和 Massilia 一样菜得离谱。",
+    "reason": "原文两处聊天缩写 b4 表示 before，均译为“之前”或出装先后关系；4不是游戏数值。"
+  },
+  {
+    "en": "OLEG - 4tobi ne iskat dolgo",
+    "zh": "OLEG——省得找半天",
+    "reason": "4tobi 是俄语 чтобы 的聊天转写，表示“为了／免得”；4在这里代替字母，不是游戏数值。"
+  },
+  {
+    "en": "Essential items crucial for the herou0027s performance and synergy within the team.",
+    "zh": "发挥英雄实力、配合团队的关键装备。",
+    "reason": "原文中的u0027是损坏的撇号编码，不是游戏数值；按正常所有格语义译为英雄。"
+  },
+  {
+    "en": "Items to consider depending on the gameu0027s state and the opposing teamu0027s composition.",
+    "zh": "根据战局和敌方阵容选择的物品。",
+    "reason": "原文两处u0027是损坏的撇号编码，不是游戏数值；按正常所有格语义翻译。"
+  },
+  {
+    "en": "Hard Carry 1-5 Top-5",
+    "zh": "后期核心 1-5 前 5 名",
+    "reason": "Top-5表示前5名，连字符不是负号；原文1-5区间保持原样。"
+  }
+]

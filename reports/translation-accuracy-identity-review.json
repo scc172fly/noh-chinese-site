@@ -1,0 +1,3633 @@
+{
+  "audit": "final-identity-translation-review",
+  "generated_at_utc": "2026-11-28T04:36:49.083826+00:00",
+  "source_assignment": "/tmp/hon-accuracy-identities-classified.json",
+  "source_assignment_sha256": "0222c9aefbe37bc417d39e8239dca08133f9b3856c302835699930dfa1b20a6c",
+  "reviewed_count": 101,
+  "classification_counts": {
+    "source_custom_title": 62,
+    "identifier_brand_unit_or_name": 39
+  },
+  "decision_counts": {
+    "retain": 100,
+    "translate": 1
+  },
+  "conclusion": "101 条已逐条只读复核。确认补译 1 个普通描述性标题：100% RageBait → 100% 引战钓鱼；其余 100 条保留。没有把未解释的简称、可能的专名或跨语言音译标签强行展开。",
+  "methods": [
+    "逐条读取 101 个实际 Builder.tr 原样保留键。",
+    "按去着色码、去首尾空格及折叠空白后的源文本匹配攻略 title / description / intro / itemCategories，找到 83 个键的原始攻略语境。",
+    "复用 reports/guide-title-preserved-labels.json 与 reports/guide-short-crawler-preserved.json 的已审保留理由，并核对作者和英雄信息。",
+    "读取其余 18 个非攻略键对应原始快照的段落，确认品牌、支付方式、渲染器名、技术缩写、网址/命令与标准单位。",
+    "重点复核 Valdi 两组、sop agi、arc val drg、ArmaCorrupt 和 Muloch' 的完整分类/装备上下文。"
+  ],
+  "non_guide_retained_breakdown": {
+    "brand_or_product_payment_name": 4,
+    "player_name": 1,
+    "technical_or_program_acronym": 4,
+    "url_channel_or_command": 4,
+    "numeric_standard_units": 5
+  },
+  "focus_contexts": {
+    "ValdiValdiValdiValdiValdi": [
+      {
+        "uuid": "0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b",
+        "field": "description",
+        "heroName": "Hero_PlagueRider",
+        "guideName": "PR Fyrir Valda",
+        "authorName": "guggzo66",
+        "role": "ROLE_HARD_SUPPORT",
+        "description": "ValdiValdiValdiValdiValdi",
+        "intro": "",
+        "itemCategories": [
+          {
+            "name": "Starting Items",
+            "description": "ValdiValdi",
+            "items": [
+              "Item_BlightStones",
+              "Item_GuardianRing",
+              "Item_MinorTotem",
+              "Item_MinorTotem",
+              "Item_WardOfSight",
+              "Item_WardOfRevelation",
+              "Item_ManaBattery"
+            ],
+            "itemIds": [
+              2224,
+              2249,
+              2279,
+              2279,
+              2337,
+              2333,
+              2273
+            ]
+          },
+          {
+            "name": "Core Items",
+            "description": "Boots first svo Power supply -> Nome's -> Staff ",
+            "items": [
+              "Item_PowerSupply",
+              "Item_NomesWisdom",
+              "Item_Striders",
+              "Item_StaffOfTheMaster"
+            ],
+            "itemIds": [
+              2528,
+              2492,
+              2596,
+              2586
+            ]
+          },
+          {
+            "name": "Situational Items",
+            "description": "Post haste (upgrade fyrir boots). Tablet ef vantar mobility, Spellshards = dmg, Astrolabe (Teamheal) Headdress (Magic armour) Void Talisman = Physical immunity",
+            "items": [
+              "Item_PostHaste",
+              "Item_NullStone",
+              "Item_TabletOfCommand",
+              "Item_Astrolabe",
+              "Item_SpellShards",
+              "Item_ShamansHeaddress",
+              "Item_VoidTalisman"
+            ],
+            "itemIds": [
+              2520,
+              2497,
+              2605,
+              2374,
+              2577,
+              2557,
+              2617
+            ]
+          }
+        ]
+      }
+    ],
+    "ValdiValdi": [
+      {
+        "uuid": "0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b",
+        "field": "itemCategories.description",
+        "heroName": "Hero_PlagueRider",
+        "guideName": "PR Fyrir Valda",
+        "authorName": "guggzo66",
+        "role": "ROLE_HARD_SUPPORT",
+        "category": {
+          "name": "Starting Items",
+          "description": "ValdiValdi",
+          "items": [
+            "Item_BlightStones",
+            "Item_GuardianRing",
+            "Item_MinorTotem",
+            "Item_MinorTotem",
+            "Item_WardOfSight",
+            "Item_WardOfRevelation",
+            "Item_ManaBattery"
+          ],
+          "itemIds": [
+            2224,
+            2249,
+            2279,
+            2279,
+            2337,
+            2333,
+            2273
+          ]
+        },
+        "description": "ValdiValdiValdiValdiValdi"
+      }
+    ],
+    "sop agi": [
+      {
+        "uuid": "86d78b5e-f85b-40ce-84a8-0eb149c72d0d",
+        "field": "itemCategories.description",
+        "heroName": "Hero_Kinesis",
+        "guideName": "GøÐ earth mod",
+        "authorName": "GøÐ",
+        "role": "ROLE_MID",
+        "category": {
+          "name": "Core Items",
+          "description": "sop agi",
+          "items": [
+            "Item_GhostMarchers",
+            "Item_ObsidianBell",
+            "Item_Genjuro",
+            "Item_Dawnbringer",
+            "Item_KuldrasSheepstick",
+            "Item_FrostfieldPlate"
+          ],
+          "itemIds": [
+            2445,
+            3623,
+            2440,
+            2400,
+            2477,
+            2424
+          ]
+        },
+        "description": "GøÐ earth mod"
+      }
+    ],
+    "arc val drg": [
+      {
+        "uuid": "d4297d62-577c-4ad1-bad7-e31dbea56b52",
+        "field": "description",
+        "heroName": "Hero_Flux",
+        "guideName": "DistanciaBuild",
+        "authorName": "targu",
+        "role": "ROLE_MID",
+        "description": "alato build\narc val drg",
+        "intro": "",
+        "itemCategories": [
+          {
+            "name": "Starting Items",
+            "description": "Items to start the game with to help with early farming and sustain.",
+            "items": [
+              "Item_ManaBattery",
+              "Item_PowerSupply",
+              "Item_Marchers",
+              "Item_PortalKey"
+            ],
+            "itemIds": [
+              2273,
+              2528,
+              2276,
+              2300
+            ]
+          },
+          {
+            "name": "Core Items",
+            "description": "Essential items crucial for the hero's performance and synergy within the team.",
+            "items": [
+              "Item_Steamboots",
+              "Item_MysticVestments",
+              "Item_FrostwolfsSkull",
+              "Item_BarrierIdol",
+              "Item_StaffOfTheMaster",
+              "Item_BehemothsHeart",
+              "Item_DaemonicBreastplate"
+            ],
+            "itemIds": [
+              2590,
+              2284,
+              2427,
+              2379,
+              2586,
+              2383,
+              2395
+            ]
+          },
+          {
+            "name": "Situational Items",
+            "description": "Items to consider depending on the game's state and the opposing team's composition.",
+            "items": [
+              "Item_PsionicHood",
+              "Item_Brutalizer",
+              "Item_OblivionHammer",
+              "Item_WarsteamBoots"
+            ],
+            "itemIds": [
+              3626,
+              2388,
+              2499,
+              3629
+            ]
+          }
+        ]
+      },
+      {
+        "uuid": "9263c561-5eca-4cbe-8f35-98ddf6f2f686",
+        "field": "description",
+        "heroName": "Hero_Ellonia",
+        "guideName": "WALATO build",
+        "authorName": "targu",
+        "role": "ROLE_SOFT_SUPPORT",
+        "description": "midwars build \narc val drg ",
+        "intro": "",
+        "itemCategories": [
+          {
+            "name": "Starting Items",
+            "description": "Items to start the game with to help with early farming and sustain.",
+            "items": [
+              "Item_ManaBattery",
+              "Item_BloodChalice",
+              "Item_Striders",
+              "Item_JadeSpire",
+              "Item_SpellSunder"
+            ],
+            "itemIds": [
+              2273,
+              2384,
+              2596,
+              2476,
+              2578
+            ]
+          },
+          {
+            "name": "Core Items",
+            "description": "Essential items crucial for the hero's performance and synergy within the team.",
+            "items": [
+              "Item_PerpetualCogwheel",
+              "Item_Glowstone",
+              "Item_SpellSunder",
+              "Item_GrimoireOfPower",
+              "Item_SpellShards",
+              "Item_IconOfTheGoddess",
+              "Item_StaffOfTheMaster",
+              "Item_MastersLegacy"
+            ],
+            "itemIds": [
+              2293,
+              2247,
+              2578,
+              2450,
+              2577,
+              2469,
+              2586,
+              2488
+            ]
+          },
+          {
+            "name": "Situational Items",
+            "description": "Items to consider depending on the game's state and the opposing team's composition.",
+            "items": [
+              "Item_Glowstone",
+              "Item_MightyBlade",
+              "Item_NeophytesBook",
+              "Item_FrostfieldPlate",
+              "Item_BehemothsHeart",
+              "Item_ShrunkenHead",
+              "Item_ShamansHeaddress",
+              "Item_BarrierIdol"
+            ],
+            "itemIds": [
+              2247,
+              2278,
+              2285,
+              2424,
+              2383,
+              2564,
+              2557,
+              2379
+            ]
+          },
+          {
+            "name": "Tank",
+            "description": "",
+            "items": [
+              "Item_NullStone",
+              "Item_IconOfTheGoddess",
+              "Item_AssassinsShroud",
+              "Item_Genjuro",
+              "Item_GeometersBane",
+              "Item_Dawnbringer",
+              "Item_PsionicHood"
+            ],
+            "itemIds": [
+              2497,
+              2469,
+              2372,
+              2440,
+              2443,
+              2400,
+              3626
+            ]
+          }
+        ]
+      }
+    ],
+    "ArmaCorrupt": [
+      {
+        "uuid": "a0400e3e-2692-47bd-9c2d-78418567ad1f",
+        "field": "title",
+        "heroName": "Hero_CorruptedDisciple",
+        "guideName": "ArmaCorrupt ",
+        "authorName": "Tacq",
+        "role": "ROLE_CARRY",
+        "description": "",
+        "intro": "",
+        "itemCategories": [
+          {
+            "name": "Starting Items",
+            "description": "Items to start the game with to help with early farming and sustain.",
+            "items": [
+              "Item_WardOfSight",
+              "Item_ManaBattery",
+              "Item_Marchers",
+              "Item_DuckBoots"
+            ],
+            "itemIds": [
+              2337,
+              2273,
+              2276,
+              2237
+            ]
+          },
+          {
+            "name": "Core Items",
+            "description": "Essential items crucial for the hero's performance and synergy within the team.",
+            "items": [
+              "Item_FauxBow",
+              "Item_GhostMarchers",
+              "Item_MysticVestments",
+              "Item_Shieldbreaker",
+              "Item_ShamansHeaddress",
+              "Item_PsionicHood",
+              "Item_Wingbow"
+            ],
+            "itemIds": [
+              2414,
+              2445,
+              2284,
+              2558,
+              2557,
+              3626,
+              2623
+            ]
+          },
+          {
+            "name": "Situational Items",
+            "description": "Items to consider depending on the game's state and the opposing team's composition.",
+            "items": [
+              "Item_GeometersBane",
+              "Item_Riftshards",
+              "Item_ShrunkenHead",
+              "Item_NullStone",
+              "Item_Hypercrown",
+              "Item_PhantasmalTreads"
+            ],
+            "itemIds": [
+              2443,
+              2544,
+              2564,
+              2497,
+              2464,
+              3624
+            ]
+          }
+        ]
+      }
+    ],
+    "Muloch'": [
+      {
+        "uuid": "ef610708-5ea8-4d1f-8cc6-b31272091b3c",
+        "field": "itemCategories.name",
+        "heroName": "Hero_Pearl",
+        "guideName": "supp fast",
+        "authorName": "Wingless_Bird",
+        "role": "ROLE_HARD_SUPPORT",
+        "category": {
+          "name": "Muloch' ",
+          "description": "",
+          "items": [
+            "Item_VeiledRot",
+            "Item_ShadowMist",
+            "Item_DustOfRevelation",
+            "Item_TomeOfElements",
+            "Item_BoundEye",
+            "Item_MysticVestments",
+            "Item_BloodChalice",
+            "Item_Striders"
+          ],
+          "itemIds": [
+            2327,
+            2307,
+            2241,
+            2322,
+            2230,
+            2284,
+            2384,
+            2596
+          ]
+        },
+        "description": ""
+      },
+      {
+        "uuid": "dcac3fd8-3624-4d2b-a862-3db79ca0dd82",
+        "field": "itemCategories.name",
+        "heroName": "Hero_Empath",
+        "guideName": "Empa",
+        "authorName": "Wingless_Bird",
+        "role": "ROLE_HARD_SUPPORT",
+        "category": {
+          "name": "Muloch' ",
+          "description": "",
+          "items": [
+            "Item_VeiledRot",
+            "Item_ShadowMist",
+            "Item_DustOfRevelation",
+            "Item_BoundEye",
+            "Item_TomeOfElements",
+            "Item_PowerSupply",
+            "Item_LexTalionis",
+            "Item_RefreshingOrnament",
+            "Item_Soultrap"
+          ],
+          "itemIds": [
+            2327,
+            2307,
+            2241,
+            2230,
+            2322,
+            2528,
+            2480,
+            2541,
+            2573
+          ]
+        },
+        "description": ""
+      }
+    ]
+  },
+  "entries": [
+    {
+      "review_index": 0,
+      "en": "Kriknak",
+      "baseline_zh": "Kriknak",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟专名式标题；Pestilence 攻略未说明该名称含义，不把它强改成英雄正式译名。",
+      "source_routes": [
+        "/guides/018242a4-a0fa-4965-a4c7-a9a5ab3c94d4"
+      ],
+      "source_files": [
+        "source/guides/018242a4-a0fa-4965-a4c7-a9a5ab3c94d4.json"
+      ],
+      "authors": [
+        "ursoulismine"
+      ],
+      "heroes": [
+        "Hero_Pestilence"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Kriknak",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/018242a4-a0fa-4965-a4c7-a9a5ab3c94d4"
+        ],
+        "authors": [
+          "ursoulismine"
+        ]
+      }
+    },
+    {
+      "review_index": 1,
+      "en": "PAKKAD",
+      "baseline_zh": "PAKKAD",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 PAKKADGAMER 的名字前缀相同，保留署名式标签。",
+      "source_routes": [
+        "/guides/0247af29-d962-4c57-ac17-362946bd65f5"
+      ],
+      "source_files": [
+        "source/guides/0247af29-d962-4c57-ac17-362946bd65f5.json"
+      ],
+      "authors": [
+        "PAKKADGAMER"
+      ],
+      "heroes": [
+        "Hero_WitchSlayer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "PAKKAD",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/0247af29-d962-4c57-ac17-362946bd65f5"
+        ],
+        "authors": [
+          "PAKKADGAMER"
+        ]
+      }
+    },
+    {
+      "review_index": 2,
+      "en": "HONoob",
+      "baseline_zh": "HONoob",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "同一作者 DaFreakingNoob 在 30 篇攻略中复用的系列标签，保留名称，不拆成普通句子。",
+      "source_routes": [
+        "/guides/07580231-1c9e-4441-82fd-7618af1f54b2",
+        "/guides/0ab9366f-b718-4cd3-ba93-f8003c4381c5",
+        "/guides/20cb4d30-8928-4eef-b5c0-9523170aeea9",
+        "/guides/23e7ac65-0d46-4c5d-9196-810f359a55b8",
+        "/guides/267e3405-8508-4e94-af89-37600d2f7c1a",
+        "/guides/29d8ad02-453d-4b1d-b00b-4e8ac545e2a2",
+        "/guides/32744e82-07fd-4c5c-af02-bdbc768490d7",
+        "/guides/3f2319ce-a01b-4f6f-92ae-243d514f72f3",
+        "/guides/67cbf6a3-ed5c-4bab-948c-c9dc7146168c",
+        "/guides/6c64ba74-7e75-4876-8043-8d67cbe4cee8",
+        "/guides/7be73576-8fa2-41f7-9af5-be5532d1f1cf",
+        "/guides/7d37913a-6306-463f-a135-eb92cefa8d84",
+        "/guides/889b96f9-d6b5-4ad6-97a3-434c4c7db518",
+        "/guides/8c77fbe1-862e-40f5-8032-f4392cd7d1a4",
+        "/guides/96f5d491-2034-4cb6-b56c-627f0189d9c1",
+        "/guides/a2accd54-2418-41bf-9bac-0a953f1285ab",
+        "/guides/a7562ac7-ac21-4f54-a0e9-a3955201754e",
+        "/guides/ac2d5a10-55ce-4dac-974c-1610cd5c11e4",
+        "/guides/b7f778db-8967-4d10-9de5-4ae9e9a161bf",
+        "/guides/baa24e93-85ff-4687-ac26-f9437c76a0de",
+        "/guides/bc27c748-d31d-4876-9ee4-e98d9d1380a0",
+        "/guides/bfe10e46-ff2d-47b4-b3f1-ef703532a0c0",
+        "/guides/ca8a57ee-7d79-4d8f-85c1-5bdfd27f3aaf",
+        "/guides/d6aebd9c-cdfb-43b0-b254-8a19bfe356f7",
+        "/guides/da1bfa71-4acc-4a36-9174-1776cf7c46c5",
+        "/guides/deb5f3ee-e6b5-4b18-ac68-9183c802b19f",
+        "/guides/dfc4a9bb-ddb8-4938-819e-ee8be943802f",
+        "/guides/e696c565-e6a8-48a4-8bbe-609284713a59",
+        "/guides/e7d66d19-f623-4dfe-ab6c-2bc1d659cd1e",
+        "/guides/f78897ce-2b02-4d20-8c26-c8925233af47"
+      ],
+      "source_files": [
+        "source/guides/07580231-1c9e-4441-82fd-7618af1f54b2.json",
+        "source/guides/0ab9366f-b718-4cd3-ba93-f8003c4381c5.json",
+        "source/guides/20cb4d30-8928-4eef-b5c0-9523170aeea9.json",
+        "source/guides/23e7ac65-0d46-4c5d-9196-810f359a55b8.json",
+        "source/guides/267e3405-8508-4e94-af89-37600d2f7c1a.json",
+        "source/guides/29d8ad02-453d-4b1d-b00b-4e8ac545e2a2.json",
+        "source/guides/32744e82-07fd-4c5c-af02-bdbc768490d7.json",
+        "source/guides/3f2319ce-a01b-4f6f-92ae-243d514f72f3.json",
+        "source/guides/67cbf6a3-ed5c-4bab-948c-c9dc7146168c.json",
+        "source/guides/6c64ba74-7e75-4876-8043-8d67cbe4cee8.json",
+        "source/guides/7be73576-8fa2-41f7-9af5-be5532d1f1cf.json",
+        "source/guides/7d37913a-6306-463f-a135-eb92cefa8d84.json",
+        "source/guides/889b96f9-d6b5-4ad6-97a3-434c4c7db518.json",
+        "source/guides/8c77fbe1-862e-40f5-8032-f4392cd7d1a4.json",
+        "source/guides/96f5d491-2034-4cb6-b56c-627f0189d9c1.json",
+        "source/guides/a2accd54-2418-41bf-9bac-0a953f1285ab.json",
+        "source/guides/a7562ac7-ac21-4f54-a0e9-a3955201754e.json",
+        "source/guides/ac2d5a10-55ce-4dac-974c-1610cd5c11e4.json",
+        "source/guides/b7f778db-8967-4d10-9de5-4ae9e9a161bf.json",
+        "source/guides/baa24e93-85ff-4687-ac26-f9437c76a0de.json",
+        "source/guides/bc27c748-d31d-4876-9ee4-e98d9d1380a0.json",
+        "source/guides/bfe10e46-ff2d-47b4-b3f1-ef703532a0c0.json",
+        "source/guides/ca8a57ee-7d79-4d8f-85c1-5bdfd27f3aaf.json",
+        "source/guides/d6aebd9c-cdfb-43b0-b254-8a19bfe356f7.json",
+        "source/guides/da1bfa71-4acc-4a36-9174-1776cf7c46c5.json",
+        "source/guides/deb5f3ee-e6b5-4b18-ac68-9183c802b19f.json",
+        "source/guides/dfc4a9bb-ddb8-4938-819e-ee8be943802f.json",
+        "source/guides/e696c565-e6a8-48a4-8bbe-609284713a59.json",
+        "source/guides/e7d66d19-f623-4dfe-ab6c-2bc1d659cd1e.json",
+        "source/guides/f78897ce-2b02-4d20-8c26-c8925233af47.json"
+      ],
+      "authors": [
+        "DaFreakingNoob"
+      ],
+      "heroes": [
+        "Hero_Defiler",
+        "Hero_Devourer",
+        "Hero_Empath",
+        "Hero_Fayde",
+        "Hero_Flux",
+        "Hero_Gunblade",
+        "Hero_Jeraziah",
+        "Hero_Kraken",
+        "Hero_Madman",
+        "Hero_Monarch",
+        "Hero_MonkeyKing",
+        "Hero_Ophelia",
+        "Hero_PollywogPriest",
+        "Hero_Rhapsody",
+        "Hero_Riftwalker",
+        "Hero_Tempest",
+        "Hero_WarBeast"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "HONoob",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/f78897ce-2b02-4d20-8c26-c8925233af47",
+          "https://heroesofnewerth.com/zh-hans/guides/dfc4a9bb-ddb8-4938-819e-ee8be943802f",
+          "https://heroesofnewerth.com/zh-hans/guides/96f5d491-2034-4cb6-b56c-627f0189d9c1",
+          "https://heroesofnewerth.com/zh-hans/guides/0ab9366f-b718-4cd3-ba93-f8003c4381c5",
+          "https://heroesofnewerth.com/zh-hans/guides/d6aebd9c-cdfb-43b0-b254-8a19bfe356f7",
+          "https://heroesofnewerth.com/zh-hans/guides/6c64ba74-7e75-4876-8043-8d67cbe4cee8",
+          "https://heroesofnewerth.com/zh-hans/guides/bfe10e46-ff2d-47b4-b3f1-ef703532a0c0",
+          "https://heroesofnewerth.com/zh-hans/guides/bc27c748-d31d-4876-9ee4-e98d9d1380a0",
+          "https://heroesofnewerth.com/zh-hans/guides/e696c565-e6a8-48a4-8bbe-609284713a59",
+          "https://heroesofnewerth.com/zh-hans/guides/889b96f9-d6b5-4ad6-97a3-434c4c7db518",
+          "https://heroesofnewerth.com/zh-hans/guides/3f2319ce-a01b-4f6f-92ae-243d514f72f3",
+          "https://heroesofnewerth.com/zh-hans/guides/ca8a57ee-7d79-4d8f-85c1-5bdfd27f3aaf",
+          "https://heroesofnewerth.com/zh-hans/guides/29d8ad02-453d-4b1d-b00b-4e8ac545e2a2",
+          "https://heroesofnewerth.com/zh-hans/guides/7d37913a-6306-463f-a135-eb92cefa8d84",
+          "https://heroesofnewerth.com/zh-hans/guides/e7d66d19-f623-4dfe-ab6c-2bc1d659cd1e",
+          "https://heroesofnewerth.com/zh-hans/guides/da1bfa71-4acc-4a36-9174-1776cf7c46c5",
+          "https://heroesofnewerth.com/zh-hans/guides/b7f778db-8967-4d10-9de5-4ae9e9a161bf",
+          "https://heroesofnewerth.com/zh-hans/guides/67cbf6a3-ed5c-4bab-948c-c9dc7146168c",
+          "https://heroesofnewerth.com/zh-hans/guides/deb5f3ee-e6b5-4b18-ac68-9183c802b19f",
+          "https://heroesofnewerth.com/zh-hans/guides/ac2d5a10-55ce-4dac-974c-1610cd5c11e4",
+          "https://heroesofnewerth.com/zh-hans/guides/8c77fbe1-862e-40f5-8032-f4392cd7d1a4",
+          "https://heroesofnewerth.com/zh-hans/guides/baa24e93-85ff-4687-ac26-f9437c76a0de",
+          "https://heroesofnewerth.com/zh-hans/guides/20cb4d30-8928-4eef-b5c0-9523170aeea9",
+          "https://heroesofnewerth.com/zh-hans/guides/23e7ac65-0d46-4c5d-9196-810f359a55b8",
+          "https://heroesofnewerth.com/zh-hans/guides/07580231-1c9e-4441-82fd-7618af1f54b2",
+          "https://heroesofnewerth.com/zh-hans/guides/a2accd54-2418-41bf-9bac-0a953f1285ab",
+          "https://heroesofnewerth.com/zh-hans/guides/32744e82-07fd-4c5c-af02-bdbc768490d7",
+          "https://heroesofnewerth.com/zh-hans/guides/a7562ac7-ac21-4f54-a0e9-a3955201754e",
+          "https://heroesofnewerth.com/zh-hans/guides/267e3405-8508-4e94-af89-37600d2f7c1a",
+          "https://heroesofnewerth.com/zh-hans/guides/7be73576-8fa2-41f7-9af5-be5532d1f1cf"
+        ],
+        "authors": [
+          "DaFreakingNoob"
+        ]
+      }
+    },
+    {
+      "review_index": 3,
+      "en": "Tesamento",
+      "baseline_zh": "Tesamento",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟名称，正文为空，没有足够证据纠正拼写或选择普通词义。",
+      "source_routes": [
+        "/guides/0aeaeb69-0cea-4293-952f-d5a62e9d218a"
+      ],
+      "source_files": [
+        "source/guides/0aeaeb69-0cea-4293-952f-d5a62e9d218a.json"
+      ],
+      "authors": [
+        "ExaIllumise"
+      ],
+      "heroes": [
+        "Hero_Gladiator"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Tesamento",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/0aeaeb69-0cea-4293-952f-d5a62e9d218a"
+        ],
+        "authors": [
+          "ExaIllumise"
+        ]
+      }
+    },
+    {
+      "review_index": 4,
+      "en": "ValdiValdiValdiValdiValdi",
+      "baseline_zh": "ValdiValdiValdiValdiValdi",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "重复的 Valdi 标签，与同页标题 PR Fyrir Valda 呼应；不是机制、数值或装备指令，不作无依据展开。",
+      "source_routes": [
+        "/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b"
+      ],
+      "source_files": [
+        "source/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b.json"
+      ],
+      "authors": [
+        "guggzo66"
+      ],
+      "heroes": [
+        "Hero_PlagueRider"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 5,
+      "en": "ValdiValdi",
+      "baseline_zh": "ValdiValdi",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "与该攻略正文重复的 Valdi 标签一致，标题 PR Fyrir Valda 提供专名语境；保留。",
+      "source_routes": [
+        "/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b"
+      ],
+      "source_files": [
+        "source/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b.json"
+      ],
+      "authors": [
+        "guggzo66"
+      ],
+      "heroes": [
+        "Hero_PlagueRider"
+      ],
+      "source_fields": [
+        "itemCategories.description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 6,
+      "en": "lorkorlor",
+      "baseline_zh": "lorkorlor",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "无说明的音译式短串；同一作者另有 lorgorlor，不能从 Chronos 英雄或装备推导确定释义。",
+      "source_routes": [
+        "/guides/0ba92385-4f64-4193-866a-995445904879"
+      ],
+      "source_files": [
+        "source/guides/0ba92385-4f64-4193-866a-995445904879.json"
+      ],
+      "authors": [
+        "akitunluvdaisy"
+      ],
+      "heroes": [
+        "Hero_Chronos"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 7,
+      "en": "pogi",
+      "baseline_zh": "pogi",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "单词式正文，攻略标题 badang、装备列表为空；未确认是昵称还是外语用词，不赋予未证实的玩法含义。",
+      "source_routes": [
+        "/guides/0e89bf34-8fcb-444d-9fe8-7c4b49c5d3f6"
+      ],
+      "source_files": [
+        "source/guides/0e89bf34-8fcb-444d-9fe8-7c4b49c5d3f6.json"
+      ],
+      "authors": [
+        "mhackie0513"
+      ],
+      "heroes": [
+        "Hero_Empath"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 8,
+      "en": "2",
+      "baseline_zh": "2",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "原始装备分类编号，保留数字。",
+      "source_routes": [
+        "/guides/10ed86bc-ac0d-4747-867e-3e80fa56b135",
+        "/guides/1e0c6c67-aa87-4cc9-a8b3-c6d053d180cf",
+        "/guides/3010462c-3c77-405e-852c-36dd16ae5909",
+        "/guides/35fec998-150a-4063-8ffc-5f97887f341f",
+        "/guides/4905215a-a68d-43d3-8dd1-f3ab866706dd",
+        "/guides/6a60aae2-6161-4779-b0e4-0d18251e7698",
+        "/guides/df69e509-e096-4a76-9f77-02be453a5f70",
+        "/guides/f5b38622-d3b7-472e-8f34-ba9816195401"
+      ],
+      "source_files": [
+        "source/guides/10ed86bc-ac0d-4747-867e-3e80fa56b135.json",
+        "source/guides/1e0c6c67-aa87-4cc9-a8b3-c6d053d180cf.json",
+        "source/guides/3010462c-3c77-405e-852c-36dd16ae5909.json",
+        "source/guides/35fec998-150a-4063-8ffc-5f97887f341f.json",
+        "source/guides/4905215a-a68d-43d3-8dd1-f3ab866706dd.json",
+        "source/guides/6a60aae2-6161-4779-b0e4-0d18251e7698.json",
+        "source/guides/df69e509-e096-4a76-9f77-02be453a5f70.json",
+        "source/guides/f5b38622-d3b7-472e-8f34-ba9816195401.json"
+      ],
+      "authors": [
+        "Shalltear",
+        "Spicy_XD"
+      ],
+      "heroes": [
+        "Hero_Magebane",
+        "Hero_Maliken",
+        "Hero_MoonQueen",
+        "Hero_PuppetMaster",
+        "Hero_SandWraith",
+        "Hero_Silhouette",
+        "Hero_SoulReaper",
+        "Hero_Swiftblade"
+      ],
+      "source_fields": [
+        "itemCategories.name"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 9,
+      "en": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+      "baseline_zh": "🖤 ░▒▓█ TECHNO █▓▒░ 🖤",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "TECHNO 为该攻略作者，属于带装饰字符的签名。",
+      "source_routes": [
+        "/guides/14785a62-4be9-4c8f-81fd-ad3c7a12af35"
+      ],
+      "source_files": [
+        "source/guides/14785a62-4be9-4c8f-81fd-ad3c7a12af35.json"
+      ],
+      "authors": [
+        "TECHNO"
+      ],
+      "heroes": [
+        "Hero_Pestilence"
+      ],
+      "source_fields": [
+        "itemCategories.name"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 10,
+      "en": "EXISTANCE",
+      "baseline_zh": "EXISTANCE",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Existance 相同，仅大小写不同；不能当作 existence 的拼写错误翻译。",
+      "source_routes": [
+        "/guides/1637d5c6-7e4a-4157-ab92-0b1e5f023418"
+      ],
+      "source_files": [
+        "source/guides/1637d5c6-7e4a-4157-ab92-0b1e5f023418.json"
+      ],
+      "authors": [
+        "Existance"
+      ],
+      "heroes": [
+        "Hero_Torturer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "EXISTANCE",
+        "type": "author_name",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/1637d5c6-7e4a-4157-ab92-0b1e5f023418"
+        ],
+        "authors": [
+          "Existance"
+        ]
+      }
+    },
+    {
+      "review_index": 11,
+      "en": "alatoThunder",
+      "baseline_zh": "alatoThunder",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者自拟拼合标签；alato 在该作者其他攻略中也作为标签出现，沿用既有保留理由，不强行拆解命名。",
+      "source_routes": [
+        "/guides/16faa8d7-d47b-495a-b50b-3bfc0a9927db"
+      ],
+      "source_files": [
+        "source/guides/16faa8d7-d47b-495a-b50b-3bfc0a9927db.json"
+      ],
+      "authors": [
+        "targu"
+      ],
+      "heroes": [
+        "Hero_Thunderbringer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "alatoThunder",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/16faa8d7-d47b-495a-b50b-3bfc0a9927db"
+        ],
+        "authors": [
+          "targu"
+        ]
+      }
+    },
+    {
+      "review_index": 12,
+      "en": "jaja4",
+      "baseline_zh": "jaja4",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 jaja44 的账号拼写对应，保留账号变体。",
+      "source_routes": [
+        "/guides/186edcc1-ef96-42bf-bb90-4068d70209a0"
+      ],
+      "source_files": [
+        "source/guides/186edcc1-ef96-42bf-bb90-4068d70209a0.json"
+      ],
+      "authors": [
+        "jaja44"
+      ],
+      "heroes": [
+        "Hero_Armadon"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "jaja4",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/186edcc1-ef96-42bf-bb90-4068d70209a0"
+        ],
+        "authors": [
+          "jaja44"
+        ]
+      }
+    },
+    {
+      "review_index": 13,
+      "en": "thaiD",
+      "baseline_zh": "thaiD",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与同页正文 ThaiD 呼应的自定义标签，D 无确定展开；保留。",
+      "source_routes": [
+        "/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a"
+      ],
+      "source_files": [
+        "source/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a.json"
+      ],
+      "authors": [
+        "ReportMePlease"
+      ],
+      "heroes": [
+        "Hero_WarBeast"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "thaiD",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a"
+        ],
+        "authors": [
+          "ReportMePlease"
+        ]
+      }
+    },
+    {
+      "review_index": 14,
+      "en": "ThaiD",
+      "baseline_zh": "ThaiD",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "与同页标题 thaiD 呼应，复用此前 guide-short-crawler-preserved 的保留结论。",
+      "source_routes": [
+        "/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a"
+      ],
+      "source_files": [
+        "source/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a.json"
+      ],
+      "authors": [
+        "ReportMePlease"
+      ],
+      "heroes": [
+        "Hero_WarBeast"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 15,
+      "en": "Pond",
+      "baseline_zh": "Pond",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "同一作者 Krogale 在 7 篇不同英雄攻略中复用的标题，无水池含义证据，保留系列名。",
+      "source_routes": [
+        "/guides/1d63530d-ddf3-48d6-aa76-1126045f59f9",
+        "/guides/570f9547-11fc-4b50-9433-762ecf229952",
+        "/guides/5e473994-0bf4-422e-89cb-94989dfb35f8",
+        "/guides/83bda1a2-e57f-409c-9535-4f397aada089",
+        "/guides/83f9f9ae-6381-411f-aaa4-537e678d5cab",
+        "/guides/9fd8e235-3ecb-42b7-90e7-44ac97b89447",
+        "/guides/dec1ffa5-a349-4274-8c22-c06b74859361"
+      ],
+      "source_files": [
+        "source/guides/1d63530d-ddf3-48d6-aa76-1126045f59f9.json",
+        "source/guides/570f9547-11fc-4b50-9433-762ecf229952.json",
+        "source/guides/5e473994-0bf4-422e-89cb-94989dfb35f8.json",
+        "source/guides/83bda1a2-e57f-409c-9535-4f397aada089.json",
+        "source/guides/83f9f9ae-6381-411f-aaa4-537e678d5cab.json",
+        "source/guides/9fd8e235-3ecb-42b7-90e7-44ac97b89447.json",
+        "source/guides/dec1ffa5-a349-4274-8c22-c06b74859361.json"
+      ],
+      "authors": [
+        "Krogale"
+      ],
+      "heroes": [
+        "Hero_Andromeda",
+        "Hero_Blacksmith",
+        "Hero_PlagueRider",
+        "Hero_PollywogPriest",
+        "Hero_Revenant",
+        "Hero_Torturer",
+        "Hero_VoodooJester"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Pond",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/1d63530d-ddf3-48d6-aa76-1126045f59f9",
+          "https://heroesofnewerth.com/zh-hans/guides/dec1ffa5-a349-4274-8c22-c06b74859361",
+          "https://heroesofnewerth.com/zh-hans/guides/9fd8e235-3ecb-42b7-90e7-44ac97b89447",
+          "https://heroesofnewerth.com/zh-hans/guides/570f9547-11fc-4b50-9433-762ecf229952",
+          "https://heroesofnewerth.com/zh-hans/guides/83f9f9ae-6381-411f-aaa4-537e678d5cab",
+          "https://heroesofnewerth.com/zh-hans/guides/5e473994-0bf4-422e-89cb-94989dfb35f8",
+          "https://heroesofnewerth.com/zh-hans/guides/83bda1a2-e57f-409c-9535-4f397aada089"
+        ],
+        "authors": [
+          "Krogale"
+        ]
+      }
+    },
+    {
+      "review_index": 16,
+      "en": "Peh Jah Nam ja Tak",
+      "baseline_zh": "Peh Jah Nam ja Tak",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "此前已记录为未验证的外语音译标签；攻略没有提供足以确认整句含义的解释。",
+      "source_routes": [
+        "/guides/2032d572-6dd7-4d44-b8b4-3fa13ed9f75e"
+      ],
+      "source_files": [
+        "source/guides/2032d572-6dd7-4d44-b8b4-3fa13ed9f75e.json"
+      ],
+      "authors": [
+        "buugame007"
+      ],
+      "heroes": [
+        "Hero_KingKlout"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Peh Jah Nam ja Tak",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/2032d572-6dd7-4d44-b8b4-3fa13ed9f75e"
+        ],
+        "authors": [
+          "buugame007"
+        ],
+        "meaning_unverified": true
+      }
+    },
+    {
+      "review_index": 17,
+      "en": "BBB",
+      "baseline_zh": "BBB",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "同一作者的两篇 Ophelia 攻略复用，没有给出缩写全称。",
+      "source_routes": [
+        "/guides/21561ea8-4f3c-4f53-9869-6ff0a663e2a9",
+        "/guides/4cc4a532-f8ce-4c92-9388-ac40a35c90f7"
+      ],
+      "source_files": [
+        "source/guides/21561ea8-4f3c-4f53-9869-6ff0a663e2a9.json",
+        "source/guides/4cc4a532-f8ce-4c92-9388-ac40a35c90f7.json"
+      ],
+      "authors": [
+        "øæ"
+      ],
+      "heroes": [
+        "Hero_Ophelia"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "BBB",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/4cc4a532-f8ce-4c92-9388-ac40a35c90f7",
+          "https://heroesofnewerth.com/zh-hans/guides/21561ea8-4f3c-4f53-9869-6ff0a663e2a9"
+        ],
+        "authors": [
+          "øæ"
+        ]
+      }
+    },
+    {
+      "review_index": 18,
+      "en": "ww.tiktok.com/@thefrenchguyz",
+      "baseline_zh": "ww.tiktok.com/@thefrenchguyz",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "网址/社交账号标记，保留原拼写；ww. 的可能源拼写问题不作为翻译错误擅改。",
+      "source_routes": [
+        "/guides/24aedbb3-58dd-4034-b8e2-b95820d683ae"
+      ],
+      "source_files": [
+        "source/guides/24aedbb3-58dd-4034-b8e2-b95820d683ae.json"
+      ],
+      "authors": [
+        "REBORNED"
+      ],
+      "heroes": [
+        "Hero_Ophelia"
+      ],
+      "source_fields": [
+        "itemCategories.description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 19,
+      "en": "Hugoslavia",
+      "baseline_zh": "Hugoslavia",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 hugoslavia 相同，仅大小写不同。",
+      "source_routes": [
+        "/guides/287c962f-7049-4629-907b-beee775934d6"
+      ],
+      "source_files": [
+        "source/guides/287c962f-7049-4629-907b-beee775934d6.json"
+      ],
+      "authors": [
+        "hugoslavia"
+      ],
+      "heroes": [
+        "Hero_Pandamonium"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Hugoslavia",
+        "type": "author_name",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/287c962f-7049-4629-907b-beee775934d6"
+        ],
+        "authors": [
+          "hugoslavia"
+        ]
+      }
+    },
+    {
+      "review_index": 20,
+      "en": "spicyxd",
+      "baseline_zh": "spicyxd",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "对应作者 Spicy_XD 的去下划线写法，在多篇攻略复用，保留署名。",
+      "source_routes": [
+        "/guides/2b733248-c9c7-4e32-b07b-97f33343373f",
+        "/guides/3010462c-3c77-405e-852c-36dd16ae5909",
+        "/guides/50e8de25-a068-414d-93d8-e03a95472b4c",
+        "/guides/5ceb23cf-c193-47f3-a703-8d1564fb9c0a",
+        "/guides/acb86996-cb34-48e4-9a0f-de527b7866f8",
+        "/guides/c112b870-755b-4b1d-ae8e-5e51ee6596e5",
+        "/guides/c381bceb-786f-488b-83f1-5329d9440551",
+        "/guides/dc21eeb2-68d3-4812-86e0-937854c66023"
+      ],
+      "source_files": [
+        "source/guides/2b733248-c9c7-4e32-b07b-97f33343373f.json",
+        "source/guides/3010462c-3c77-405e-852c-36dd16ae5909.json",
+        "source/guides/50e8de25-a068-414d-93d8-e03a95472b4c.json",
+        "source/guides/5ceb23cf-c193-47f3-a703-8d1564fb9c0a.json",
+        "source/guides/acb86996-cb34-48e4-9a0f-de527b7866f8.json",
+        "source/guides/c112b870-755b-4b1d-ae8e-5e51ee6596e5.json",
+        "source/guides/c381bceb-786f-488b-83f1-5329d9440551.json",
+        "source/guides/dc21eeb2-68d3-4812-86e0-937854c66023.json"
+      ],
+      "authors": [
+        "Spicy_XD"
+      ],
+      "heroes": [
+        "Hero_CorruptedDisciple",
+        "Hero_Deadwood",
+        "Hero_FlintBeastwood",
+        "Hero_Gladiator",
+        "Hero_Magebane",
+        "Hero_Magmus",
+        "Hero_Pharaoh",
+        "Hero_Rampage"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "spicyxd",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/c112b870-755b-4b1d-ae8e-5e51ee6596e5",
+          "https://heroesofnewerth.com/zh-hans/guides/acb86996-cb34-48e4-9a0f-de527b7866f8",
+          "https://heroesofnewerth.com/zh-hans/guides/c381bceb-786f-488b-83f1-5329d9440551",
+          "https://heroesofnewerth.com/zh-hans/guides/3010462c-3c77-405e-852c-36dd16ae5909",
+          "https://heroesofnewerth.com/zh-hans/guides/50e8de25-a068-414d-93d8-e03a95472b4c",
+          "https://heroesofnewerth.com/zh-hans/guides/5ceb23cf-c193-47f3-a703-8d1564fb9c0a",
+          "https://heroesofnewerth.com/zh-hans/guides/2b733248-c9c7-4e32-b07b-97f33343373f",
+          "https://heroesofnewerth.com/zh-hans/guides/dc21eeb2-68d3-4812-86e0-937854c66023"
+        ],
+        "authors": [
+          "Spicy_XD"
+        ]
+      }
+    },
+    {
+      "review_index": 21,
+      "en": "babb babble bab ba ba babb bable babels bublibibbum",
+      "baseline_zh": "babb babble bab ba ba babb bable babels bublibibbum",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Bubbles 攻略的拟声/绕口串，未形成可靠可译的指令，保留作者表达。",
+      "source_routes": [
+        "/guides/2db4d180-dcb1-425d-999e-404bedead5f0"
+      ],
+      "source_files": [
+        "source/guides/2db4d180-dcb1-425d-999e-404bedead5f0.json"
+      ],
+      "authors": [
+        "Rudik"
+      ],
+      "heroes": [
+        "Hero_Bubbles"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 22,
+      "en": "asd",
+      "baseline_zh": "asd",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "无意义键盘占位串，非漏译句子。",
+      "source_routes": [
+        "/guides/303cac51-e0a1-4c89-83e3-6edbb422cd63"
+      ],
+      "source_files": [
+        "source/guides/303cac51-e0a1-4c89-83e3-6edbb422cd63.json"
+      ],
+      "authors": [
+        "flamesut"
+      ],
+      "heroes": [
+        "Hero_Gemini"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 23,
+      "en": "888",
+      "baseline_zh": "888",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "来自作者 Noah888 的数字标题，保留编号/账号标签。",
+      "source_routes": [
+        "/guides/36c76fcc-283f-4c6c-b79a-9e12a7f39d80",
+        "/guides/5ea1cc74-ce58-4ac5-b07f-716558adc4d6",
+        "/guides/7db59310-fca9-46ab-9634-dd923bc7c4f4"
+      ],
+      "source_files": [
+        "source/guides/36c76fcc-283f-4c6c-b79a-9e12a7f39d80.json",
+        "source/guides/5ea1cc74-ce58-4ac5-b07f-716558adc4d6.json",
+        "source/guides/7db59310-fca9-46ab-9634-dd923bc7c4f4.json"
+      ],
+      "authors": [
+        "Noah888"
+      ],
+      "heroes": [
+        "Hero_Bombardier",
+        "Hero_Defiler",
+        "Hero_Soulstealer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 24,
+      "en": "NNNNNNNNNN",
+      "baseline_zh": "NNNNNNNNNN",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "重复字母占位，不自行补充语义。",
+      "source_routes": [
+        "/guides/39a25ac8-57d2-4ae7-88fd-76082eced9a5"
+      ],
+      "source_files": [
+        "source/guides/39a25ac8-57d2-4ae7-88fd-76082eced9a5.json"
+      ],
+      "authors": [
+        "PandaS"
+      ],
+      "heroes": [
+        "Hero_Midas"
+      ],
+      "source_fields": [
+        "itemCategories.description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 25,
+      "en": "Donzii",
+      "baseline_zh": "Donzii",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟名称，正文仅 Just for me，无可确认的普通词义。",
+      "source_routes": [
+        "/guides/3be72729-857c-472b-89ca-14a4883f84e2"
+      ],
+      "source_files": [
+        "source/guides/3be72729-857c-472b-89ca-14a4883f84e2.json"
+      ],
+      "authors": [
+        "marek1311"
+      ],
+      "heroes": [
+        "Hero_VoodooJester"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Donzii",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/3be72729-857c-472b-89ca-14a4883f84e2"
+        ],
+        "authors": [
+          "marek1311"
+        ]
+      }
+    },
+    {
+      "review_index": 26,
+      "en": "insanbronarch1",
+      "baseline_zh": "insanbronarch1",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者 Insanebro 的拼合式系列标题；保留完整标识及编号，避免猜测拼写修正。",
+      "source_routes": [
+        "/guides/437323ad-49c8-491c-8a39-6eb23d1f59ba"
+      ],
+      "source_files": [
+        "source/guides/437323ad-49c8-491c-8a39-6eb23d1f59ba.json"
+      ],
+      "authors": [
+        "Insanebro"
+      ],
+      "heroes": [
+        "Hero_Monarch"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "insanbronarch1",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/437323ad-49c8-491c-8a39-6eb23d1f59ba"
+        ],
+        "authors": [
+          "Insanebro"
+        ]
+      }
+    },
+    {
+      "review_index": 27,
+      "en": "d2jsp",
+      "baseline_zh": "d2jsp",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "与作者 Wii_RacerD2jsp 名字中的标识对应，保留名称。",
+      "source_routes": [
+        "/guides/43b9811f-3201-4ad1-90fa-7597642b9251"
+      ],
+      "source_files": [
+        "source/guides/43b9811f-3201-4ad1-90fa-7597642b9251.json"
+      ],
+      "authors": [
+        "Wii_RacerD2jsp"
+      ],
+      "heroes": [
+        "Hero_VoodooJester"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 28,
+      "en": "Yanimba",
+      "baseline_zh": "Yanimba",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 yanimba11 的账号前缀相同，在多篇攻略复用。",
+      "source_routes": [
+        "/guides/447f951c-6e80-4a7c-acf7-57b57b1816dd",
+        "/guides/62b7ae97-8c17-495c-b89d-a3823e9cdf2f",
+        "/guides/71e4262f-0d85-4b8b-9488-a5b27cb9d5cb",
+        "/guides/7c5d6372-21c4-4c61-aae9-68b70a5ed16a",
+        "/guides/88c2de4a-f4c5-41f8-b11e-50b18b6a133e"
+      ],
+      "source_files": [
+        "source/guides/447f951c-6e80-4a7c-acf7-57b57b1816dd.json",
+        "source/guides/62b7ae97-8c17-495c-b89d-a3823e9cdf2f.json",
+        "source/guides/71e4262f-0d85-4b8b-9488-a5b27cb9d5cb.json",
+        "source/guides/7c5d6372-21c4-4c61-aae9-68b70a5ed16a.json",
+        "source/guides/88c2de4a-f4c5-41f8-b11e-50b18b6a133e.json"
+      ],
+      "authors": [
+        "yanimba11"
+      ],
+      "heroes": [
+        "Hero_CorruptedDisciple",
+        "Hero_DarkLady",
+        "Hero_MoonQueen",
+        "Hero_Predator",
+        "Hero_Swiftblade"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Yanimba",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/71e4262f-0d85-4b8b-9488-a5b27cb9d5cb",
+          "https://heroesofnewerth.com/zh-hans/guides/62b7ae97-8c17-495c-b89d-a3823e9cdf2f",
+          "https://heroesofnewerth.com/zh-hans/guides/7c5d6372-21c4-4c61-aae9-68b70a5ed16a",
+          "https://heroesofnewerth.com/zh-hans/guides/447f951c-6e80-4a7c-acf7-57b57b1816dd",
+          "https://heroesofnewerth.com/zh-hans/guides/88c2de4a-f4c5-41f8-b11e-50b18b6a133e"
+        ],
+        "authors": [
+          "yanimba11"
+        ]
+      }
+    },
+    {
+      "review_index": 29,
+      "en": "KNT",
+      "baseline_zh": "KNT",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "同一作者两篇不同英雄攻略的缩写标签，未给出全称。",
+      "source_routes": [
+        "/guides/45c31202-aa78-43da-9bb4-c7ae37541664",
+        "/guides/680540d4-2585-4ef5-aa19-e2bb148155d2"
+      ],
+      "source_files": [
+        "source/guides/45c31202-aa78-43da-9bb4-c7ae37541664.json",
+        "source/guides/680540d4-2585-4ef5-aa19-e2bb148155d2.json"
+      ],
+      "authors": [
+        "Iuissuarez"
+      ],
+      "heroes": [
+        "Hero_Flux",
+        "Hero_Myrmidon"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "KNT",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/680540d4-2585-4ef5-aa19-e2bb148155d2",
+          "https://heroesofnewerth.com/zh-hans/guides/45c31202-aa78-43da-9bb4-c7ae37541664"
+        ],
+        "authors": [
+          "Iuissuarez"
+        ]
+      }
+    },
+    {
+      "review_index": 30,
+      "en": "Q8Riew",
+      "baseline_zh": "Q8Riew",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "跨 9 篇攻略复用的字母数字标签，无普通句子结构，保留。",
+      "source_routes": [
+        "/guides/4ac47f49-2a9a-4170-89fb-8fa050592660",
+        "/guides/8411b3d8-b0d5-46da-a4bd-101918208046",
+        "/guides/86f88faf-efa0-4d65-be16-e69778fe7c25",
+        "/guides/ac448d34-0684-4d6c-a082-192ac8f113a4",
+        "/guides/b797d628-afec-4f2b-8b14-76e53f9fea1b",
+        "/guides/e2a3ea43-3c5a-47ed-bf7b-bc9b702e2ab0",
+        "/guides/e2d4f660-89af-443e-adfd-f05145ca8d0f",
+        "/guides/e625b674-c990-401d-ac97-f2a7d2d56ac7",
+        "/guides/ed43cfaf-93d0-430c-95c6-02380671cd02"
+      ],
+      "source_files": [
+        "source/guides/4ac47f49-2a9a-4170-89fb-8fa050592660.json",
+        "source/guides/8411b3d8-b0d5-46da-a4bd-101918208046.json",
+        "source/guides/86f88faf-efa0-4d65-be16-e69778fe7c25.json",
+        "source/guides/ac448d34-0684-4d6c-a082-192ac8f113a4.json",
+        "source/guides/b797d628-afec-4f2b-8b14-76e53f9fea1b.json",
+        "source/guides/e2a3ea43-3c5a-47ed-bf7b-bc9b702e2ab0.json",
+        "source/guides/e2d4f660-89af-443e-adfd-f05145ca8d0f.json",
+        "source/guides/e625b674-c990-401d-ac97-f2a7d2d56ac7.json",
+        "source/guides/ed43cfaf-93d0-430c-95c6-02380671cd02.json"
+      ],
+      "authors": [
+        "Alu_card"
+      ],
+      "heroes": [
+        "Hero_DarkLady",
+        "Hero_Madman",
+        "Hero_Nomad",
+        "Hero_Pandamonium",
+        "Hero_Parasite",
+        "Hero_PollywogPriest",
+        "Hero_Predator",
+        "Hero_SoulReaper"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Q8Riew",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/4ac47f49-2a9a-4170-89fb-8fa050592660",
+          "https://heroesofnewerth.com/zh-hans/guides/e625b674-c990-401d-ac97-f2a7d2d56ac7",
+          "https://heroesofnewerth.com/zh-hans/guides/e2d4f660-89af-443e-adfd-f05145ca8d0f",
+          "https://heroesofnewerth.com/zh-hans/guides/ac448d34-0684-4d6c-a082-192ac8f113a4",
+          "https://heroesofnewerth.com/zh-hans/guides/b797d628-afec-4f2b-8b14-76e53f9fea1b",
+          "https://heroesofnewerth.com/zh-hans/guides/e2a3ea43-3c5a-47ed-bf7b-bc9b702e2ab0",
+          "https://heroesofnewerth.com/zh-hans/guides/86f88faf-efa0-4d65-be16-e69778fe7c25",
+          "https://heroesofnewerth.com/zh-hans/guides/8411b3d8-b0d5-46da-a4bd-101918208046",
+          "https://heroesofnewerth.com/zh-hans/guides/ed43cfaf-93d0-430c-95c6-02380671cd02"
+        ],
+        "authors": [
+          "Alu_card"
+        ]
+      }
+    },
+    {
+      "review_index": 31,
+      "en": "8888",
+      "baseline_zh": "8888",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "来自作者 Noah888 的数字标题，保留编号/账号标签。",
+      "source_routes": [
+        "/guides/5217c4b6-0af5-465a-8012-b30b642ea380"
+      ],
+      "source_files": [
+        "source/guides/5217c4b6-0af5-465a-8012-b30b642ea380.json"
+      ],
+      "authors": [
+        "Noah888"
+      ],
+      "heroes": [
+        "Hero_Torturer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 32,
+      "en": "colic",
+      "baseline_zh": "colic",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Colic 同名，不按普通医学词义翻译。",
+      "source_routes": [
+        "/guides/52a473bf-cc72-41da-8eea-fa5178c10b9d",
+        "/guides/58bba4ef-7ac7-426d-9dcd-deb502791de7",
+        "/guides/c25772cd-a1bf-4ebb-9b97-39bf442adc71",
+        "/guides/c729d967-9575-402c-aaf0-cfa93a64a712"
+      ],
+      "source_files": [
+        "source/guides/52a473bf-cc72-41da-8eea-fa5178c10b9d.json",
+        "source/guides/58bba4ef-7ac7-426d-9dcd-deb502791de7.json",
+        "source/guides/c25772cd-a1bf-4ebb-9b97-39bf442adc71.json",
+        "source/guides/c729d967-9575-402c-aaf0-cfa93a64a712.json"
+      ],
+      "authors": [
+        "Colic"
+      ],
+      "heroes": [
+        "Hero_Bushwack",
+        "Hero_Geomancer",
+        "Hero_Kinesis",
+        "Hero_Lodestone"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "colic",
+        "type": "author_name",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/c729d967-9575-402c-aaf0-cfa93a64a712",
+          "https://heroesofnewerth.com/zh-hans/guides/c25772cd-a1bf-4ebb-9b97-39bf442adc71",
+          "https://heroesofnewerth.com/zh-hans/guides/52a473bf-cc72-41da-8eea-fa5178c10b9d",
+          "https://heroesofnewerth.com/zh-hans/guides/58bba4ef-7ac7-426d-9dcd-deb502791de7"
+        ],
+        "authors": [
+          "Colic"
+        ]
+      }
+    },
+    {
+      "review_index": 33,
+      "en": "PlagueZ",
+      "baseline_zh": "PlagueZ",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "未解释的拼合式自定义名称，沿用标题审校的保留结论。",
+      "source_routes": [
+        "/guides/564628ff-2d66-47fd-8814-8c3a7bb2b935"
+      ],
+      "source_files": [
+        "source/guides/564628ff-2d66-47fd-8814-8c3a7bb2b935.json"
+      ],
+      "authors": [
+        "Gaspazim"
+      ],
+      "heroes": [
+        "Hero_PlagueRider"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "PlagueZ",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/564628ff-2d66-47fd-8814-8c3a7bb2b935"
+        ],
+        "authors": [
+          "Gaspazim"
+        ]
+      }
+    },
+    {
+      "review_index": 34,
+      "en": "AleshaDance1",
+      "baseline_zh": "AleshaDance1",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者 AleshaDance 加编号 1，保留署名与编号。",
+      "source_routes": [
+        "/guides/5bdbc5fc-4e0c-4825-9b38-62e898e82f52"
+      ],
+      "source_files": [
+        "source/guides/5bdbc5fc-4e0c-4825-9b38-62e898e82f52.json"
+      ],
+      "authors": [
+        "AleshaDance"
+      ],
+      "heroes": [
+        "Hero_Deadwood"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "AleshaDance1",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/5bdbc5fc-4e0c-4825-9b38-62e898e82f52"
+        ],
+        "authors": [
+          "AleshaDance"
+        ]
+      }
+    },
+    {
+      "review_index": 35,
+      "en": "Lavenol",
+      "baseline_zh": "Lavenol",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Ravenor 攻略中未解释的单词式称呼；无法确认拼写或词义，不改成新的英雄名。",
+      "source_routes": [
+        "/guides/5bdfc18a-a55d-4476-bba8-2c2a2de4859f"
+      ],
+      "source_files": [
+        "source/guides/5bdfc18a-a55d-4476-bba8-2c2a2de4859f.json"
+      ],
+      "authors": [
+        "Tool"
+      ],
+      "heroes": [
+        "Hero_Ravenor"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 36,
+      "en": "DeadVoop_01",
+      "baseline_zh": "DeadVoop_01",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者的自定义方案标识，含序号；与其 LordSellFy_01 命名方式相同，不擅自修正拼写。",
+      "source_routes": [
+        "/guides/5cac9e3b-936f-4631-8c4a-1294f6890899"
+      ],
+      "source_files": [
+        "source/guides/5cac9e3b-936f-4631-8c4a-1294f6890899.json"
+      ],
+      "authors": [
+        "KawSanSAkMa"
+      ],
+      "heroes": [
+        "Hero_Deadwood"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "DeadVoop_01",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/5cac9e3b-936f-4631-8c4a-1294f6890899"
+        ],
+        "authors": [
+          "KawSanSAkMa"
+        ]
+      }
+    },
+    {
+      "review_index": 37,
+      "en": "kiki",
+      "baseline_zh": "kiki",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "一处对应作者 kikikiki，另在 Shalltear 攻略作简短标签；没有可确认的玩法义。",
+      "source_routes": [
+        "/guides/60ef90a7-65c5-4677-841c-314ff450dae0",
+        "/guides/df69e509-e096-4a76-9f77-02be453a5f70"
+      ],
+      "source_files": [
+        "source/guides/60ef90a7-65c5-4677-841c-314ff450dae0.json",
+        "source/guides/df69e509-e096-4a76-9f77-02be453a5f70.json"
+      ],
+      "authors": [
+        "Shalltear",
+        "kikikiki"
+      ],
+      "heroes": [
+        "Hero_MoonQueen",
+        "Hero_PuppetMaster"
+      ],
+      "source_fields": [
+        "description",
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "kiki",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/60ef90a7-65c5-4677-841c-314ff450dae0"
+        ],
+        "authors": [
+          "kikikiki"
+        ]
+      }
+    },
+    {
+      "review_index": 38,
+      "en": "/// SAMOGON \\\\\\",
+      "baseline_zh": "/// SAMOGON \\\\\\",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "源作者为 Samogon，属于着色及斜杠装饰的署名。",
+      "source_routes": [
+        "/guides/62661f8e-797a-4b7a-b3e3-57a65d3cede1"
+      ],
+      "source_files": [
+        "source/guides/62661f8e-797a-4b7a-b3e3-57a65d3cede1.json"
+      ],
+      "authors": [
+        "Samogon"
+      ],
+      "heroes": [
+        "Hero_Maliken"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 39,
+      "en": "insanbrompage2",
+      "baseline_zh": "insanbrompage2",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者 Insanebro 的拼合式 Rampage 方案标识，保留完整拼写和编号。",
+      "source_routes": [
+        "/guides/641d94ee-2fa3-4c94-aaea-bc7e7fbb7bc5"
+      ],
+      "source_files": [
+        "source/guides/641d94ee-2fa3-4c94-aaea-bc7e7fbb7bc5.json"
+      ],
+      "authors": [
+        "Insanebro"
+      ],
+      "heroes": [
+        "Hero_Rampage"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "insanbrompage2",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/641d94ee-2fa3-4c94-aaea-bc7e7fbb7bc5"
+        ],
+        "authors": [
+          "Insanebro"
+        ]
+      }
+    },
+    {
+      "review_index": 40,
+      "en": "mypriv",
+      "baseline_zh": "mypriv",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "原始自用方案标签，虽可能为英文缩写，但来源未给出展开，沿用此前保留结论。",
+      "source_routes": [
+        "/guides/654e5e82-c4f9-40f9-92d2-df0e68bef122",
+        "/guides/b15a8a96-0877-4c89-af4d-f230750f5f44"
+      ],
+      "source_files": [
+        "source/guides/654e5e82-c4f9-40f9-92d2-df0e68bef122.json",
+        "source/guides/b15a8a96-0877-4c89-af4d-f230750f5f44.json"
+      ],
+      "authors": [
+        "traumsp1eler"
+      ],
+      "heroes": [
+        "Hero_Behemoth",
+        "Hero_Predator"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "mypriv",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/654e5e82-c4f9-40f9-92d2-df0e68bef122",
+          "https://heroesofnewerth.com/zh-hans/guides/b15a8a96-0877-4c89-af4d-f230750f5f44"
+        ],
+        "authors": [
+          "traumsp1eler"
+        ]
+      }
+    },
+    {
+      "review_index": 41,
+      "en": "GosuPhantary",
+      "baseline_zh": "GosuPhantary",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 GosuStromoZ 呼应的自拟拼合名，未定义完整含义。",
+      "source_routes": [
+        "/guides/67fd519a-092c-4638-a5b5-f477ce2e4e03"
+      ],
+      "source_files": [
+        "source/guides/67fd519a-092c-4638-a5b5-f477ce2e4e03.json"
+      ],
+      "authors": [
+        "GosuStromoZ"
+      ],
+      "heroes": [
+        "Hero_Cthulhuphant"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "GosuPhantary",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/67fd519a-092c-4638-a5b5-f477ce2e4e03"
+        ],
+        "authors": [
+          "GosuStromoZ"
+        ]
+      }
+    },
+    {
+      "review_index": 42,
+      "en": "Ting",
+      "baseline_zh": "Ting",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Demented Shaman 的补给分类标签；没有语言或释义说明，不能仅凭物品列表断言其是普通词还是名称。",
+      "source_routes": [
+        "/guides/6a23f4c8-1362-48fa-8dc9-38f0544ffc5a"
+      ],
+      "source_files": [
+        "source/guides/6a23f4c8-1362-48fa-8dc9-38f0544ffc5a.json"
+      ],
+      "authors": [
+        "Zirtel"
+      ],
+      "heroes": [
+        "Hero_DementedShaman"
+      ],
+      "source_fields": [
+        "itemCategories.name"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 43,
+      "en": "ParAL",
+      "baseline_zh": "ParAL",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自定义标题，无说明；不足以把 AL 拆解成英雄简称或别的缩写。",
+      "source_routes": [
+        "/guides/6e7c7990-55e3-4bf2-876b-bbd3b943b4c1"
+      ],
+      "source_files": [
+        "source/guides/6e7c7990-55e3-4bf2-876b-bbd3b943b4c1.json"
+      ],
+      "authors": [
+        "yopa11"
+      ],
+      "heroes": [
+        "Hero_Aluna"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "ParAL",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/6e7c7990-55e3-4bf2-876b-bbd3b943b4c1"
+        ],
+        "authors": [
+          "yopa11"
+        ]
+      }
+    },
+    {
+      "review_index": 44,
+      "en": "ULTRAPULTRA",
+      "baseline_zh": "ULTRAPULTRA",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者自造的押韵式标签，没有可核实的固定词义。",
+      "source_routes": [
+        "/guides/77a15567-84bb-411e-bdda-a3e30c4fb8cd"
+      ],
+      "source_files": [
+        "source/guides/77a15567-84bb-411e-bdda-a3e30c4fb8cd.json"
+      ],
+      "authors": [
+        "Pestilence"
+      ],
+      "heroes": [
+        "Hero_Pestilence"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "ULTRAPULTRA",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/77a15567-84bb-411e-bdda-a3e30c4fb8cd"
+        ],
+        "authors": [
+          "Pestilence"
+        ]
+      }
+    },
+    {
+      "review_index": 45,
+      "en": "BubTonick",
+      "baseline_zh": "BubTonick",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Ricktonick 及 Bubbles 相呼应的拼合式名称，保留整体标识。",
+      "source_routes": [
+        "/guides/77b5263d-0b16-4316-bb28-5964a8ed6552"
+      ],
+      "source_files": [
+        "source/guides/77b5263d-0b16-4316-bb28-5964a8ed6552.json"
+      ],
+      "authors": [
+        "Ricktonick"
+      ],
+      "heroes": [
+        "Hero_Bubbles"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "BubTonick",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/77b5263d-0b16-4316-bb28-5964a8ed6552"
+        ],
+        "authors": [
+          "Ricktonick"
+        ]
+      }
+    },
+    {
+      "review_index": 46,
+      "en": "hab",
+      "baseline_zh": "hab",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "未解释的短标题，实际英雄 Magmus；不误猜为 hag 等其他英雄简称。",
+      "source_routes": [
+        "/guides/7a22741f-8ce4-4949-bf65-0f12804ec545"
+      ],
+      "source_files": [
+        "source/guides/7a22741f-8ce4-4949-bf65-0f12804ec545.json"
+      ],
+      "authors": [
+        "balla0013"
+      ],
+      "heroes": [
+        "Hero_Magmus"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "hab",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/7a22741f-8ce4-4949-bf65-0f12804ec545"
+        ],
+        "authors": [
+          "balla0013"
+        ]
+      }
+    },
+    {
+      "review_index": 47,
+      "en": "100% RageBait",
+      "baseline_zh": "100% RageBait",
+      "classification": "source_custom_title",
+      "decision": "translate",
+      "reason": "带百分比修饰的普通描述式标题，作者为 Master0ogway，并非 RageBait；源未把它作为署名或品牌。可翻译为“100% 引战钓鱼”，保留挑衅语气和数字。",
+      "source_routes": [
+        "/guides/7b0185d4-598c-48e0-80f8-c2e49c9eeb75"
+      ],
+      "source_files": [
+        "source/guides/7b0185d4-598c-48e0-80f8-c2e49c9eeb75.json"
+      ],
+      "authors": [
+        "Master0ogway"
+      ],
+      "heroes": [
+        "Hero_NightHound"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": null,
+      "proposed_zh": "100% 引战钓鱼",
+      "full_guide_context": [
+        {
+          "uuid": "7b0185d4-598c-48e0-80f8-c2e49c9eeb75",
+          "field": "title",
+          "heroName": "Hero_NightHound",
+          "guideName": "100% RageBait",
+          "authorName": "Master0ogway",
+          "role": "ROLE_CARRY",
+          "description": "",
+          "intro": "",
+          "itemCategories": [
+            {
+              "name": "Starting Items",
+              "description": "Items to start the game with to help with early farming and sustain.",
+              "items": [
+                "Item_LoggersHatchet",
+                "Item_IronBuckler",
+                "Item_DuckBoots",
+                "Item_WardOfSight",
+                "Item_BlightStones"
+              ],
+              "itemIds": [
+                2266,
+                2264,
+                2237,
+                2337,
+                2224
+              ]
+            },
+            {
+              "name": "Core Items",
+              "description": "Essential items crucial for the hero's performance and synergy within the team.",
+              "items": [
+                "Item_Steamboots",
+                "Item_NullfireBlade",
+                "Item_StaffOfTheMaster",
+                "Item_ShrunkenHead",
+                "Item_Wingbow",
+                "Item_WarsteamBoots",
+                "Item_NullStone"
+              ],
+              "itemIds": [
+                2590,
+                2495,
+                2586,
+                2564,
+                2623,
+                3629,
+                2497
+              ]
+            },
+            {
+              "name": "Situational Items",
+              "description": "Items to consider depending on the game's state and the opposing team's composition.",
+              "items": [],
+              "itemIds": []
+            },
+            {
+              "name": "New Section",
+              "description": "",
+              "items": [],
+              "itemIds": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "review_index": 48,
+      "en": "Loveyou_Morethan 3000",
+      "baseline_zh": "Loveyou_Morethan 3000",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Loveyou3000 呼应，包含账号式下划线；保留署名变体。",
+      "source_routes": [
+        "/guides/7cdfb70f-4850-4ca7-bc9d-38d80156d283"
+      ],
+      "source_files": [
+        "source/guides/7cdfb70f-4850-4ca7-bc9d-38d80156d283.json"
+      ],
+      "authors": [
+        "Loveyou3000"
+      ],
+      "heroes": [
+        "Hero_Andromeda"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Loveyou_Morethan 3000",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/7cdfb70f-4850-4ca7-bc9d-38d80156d283"
+        ],
+        "authors": [
+          "Loveyou3000"
+        ]
+      }
+    },
+    {
+      "review_index": 49,
+      "en": "POngfat",
+      "baseline_zh": "POngfat",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "正文明确写 By POngfat，属于署名。",
+      "source_routes": [
+        "/guides/80c82af5-6427-485e-ac28-a1b669d3d548"
+      ],
+      "source_files": [
+        "source/guides/80c82af5-6427-485e-ac28-a1b669d3d548.json"
+      ],
+      "authors": [
+        "multiagent"
+      ],
+      "heroes": [
+        "Hero_ForsakenArcher"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "POngfat",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/80c82af5-6427-485e-ac28-a1b669d3d548"
+        ],
+        "authors": [
+          "multiagent"
+        ]
+      }
+    },
+    {
+      "review_index": 50,
+      "en": "herrtorta",
+      "baseline_zh": "herrtorta",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "未解释的自拟名称，不能根据英雄 Torturer 猜造普通词组译名。",
+      "source_routes": [
+        "/guides/82cea706-d131-442e-86e3-8aabad5708fe"
+      ],
+      "source_files": [
+        "source/guides/82cea706-d131-442e-86e3-8aabad5708fe.json"
+      ],
+      "authors": [
+        "Kattpappa"
+      ],
+      "heroes": [
+        "Hero_Torturer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "herrtorta",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/82cea706-d131-442e-86e3-8aabad5708fe"
+        ],
+        "authors": [
+          "Kattpappa"
+        ]
+      }
+    },
+    {
+      "review_index": 51,
+      "en": "pirreskomp",
+      "baseline_zh": "pirreskomp",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "未验证的外语式自拟标题，无正文说明，保留。",
+      "source_routes": [
+        "/guides/84f5b16c-ee55-4866-8ccd-c3c540351168"
+      ],
+      "source_files": [
+        "source/guides/84f5b16c-ee55-4866-8ccd-c3c540351168.json"
+      ],
+      "authors": [
+        "Svetsarn"
+      ],
+      "heroes": [
+        "Hero_Glacius"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "pirreskomp",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/84f5b16c-ee55-4866-8ccd-c3c540351168"
+        ],
+        "authors": [
+          "Svetsarn"
+        ]
+      }
+    },
+    {
+      "review_index": 52,
+      "en": "winguT",
+      "baseline_zh": "winguT",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "标题与正文 win guT 的写法呼应，但属于作者拼合式标签；沿用已审定的标题保留策略。",
+      "source_routes": [
+        "/guides/85ea1a86-8ccb-43ef-97bc-bd947f962c59"
+      ],
+      "source_files": [
+        "source/guides/85ea1a86-8ccb-43ef-97bc-bd947f962c59.json"
+      ],
+      "authors": [
+        "_qwertyuiop"
+      ],
+      "heroes": [
+        "Hero_Zephyr"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "winguT",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/85ea1a86-8ccb-43ef-97bc-bd947f962c59"
+        ],
+        "authors": [
+          "_qwertyuiop"
+        ]
+      }
+    },
+    {
+      "review_index": 53,
+      "en": "sop agi",
+      "baseline_zh": "sop agi",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Kinesis 核心装备分类内的短说明，sop 未得到展开；列表含 Ghost Marchers、Obsidian Bell、Genjuro、Dawnbringer、Sheepstick、Frostfield Plate，不足以确定整句含义。",
+      "source_routes": [
+        "/guides/86d78b5e-f85b-40ce-84a8-0eb149c72d0d"
+      ],
+      "source_files": [
+        "source/guides/86d78b5e-f85b-40ce-84a8-0eb149c72d0d.json"
+      ],
+      "authors": [
+        "GøÐ"
+      ],
+      "heroes": [
+        "Hero_Kinesis"
+      ],
+      "source_fields": [
+        "itemCategories.description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 54,
+      "en": "Mind",
+      "baseline_zh": "Mind",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "对应作者 mindhostage 的账号前缀，不译成普通名词“心智”。",
+      "source_routes": [
+        "/guides/893fbad3-c356-4793-ba65-5e53ca7c98a1"
+      ],
+      "source_files": [
+        "source/guides/893fbad3-c356-4793-ba65-5e53ca7c98a1.json"
+      ],
+      "authors": [
+        "mindhostage"
+      ],
+      "heroes": [
+        "Hero_MasterOfArms"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Mind",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/893fbad3-c356-4793-ba65-5e53ca7c98a1"
+        ],
+        "authors": [
+          "mindhostage"
+        ]
+      }
+    },
+    {
+      "review_index": 55,
+      "en": "Gustav",
+      "baseline_zh": "Gustav",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "对应作者 GustavNoren 的名字前缀。",
+      "source_routes": [
+        "/guides/8d7dc621-ae5d-4a10-a9b3-064bf55a8f00"
+      ],
+      "source_files": [
+        "source/guides/8d7dc621-ae5d-4a10-a9b3-064bf55a8f00.json"
+      ],
+      "authors": [
+        "GustavNoren"
+      ],
+      "heroes": [
+        "Hero_Rhapsody"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Gustav",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/8d7dc621-ae5d-4a10-a9b3-064bf55a8f00"
+        ],
+        "authors": [
+          "GustavNoren"
+        ]
+      }
+    },
+    {
+      "review_index": 56,
+      "en": "----",
+      "baseline_zh": "----",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "分隔/占位符，无需语言翻译。",
+      "source_routes": [
+        "/guides/8fbc2e73-6db7-4ab9-ba85-68aaa4c41be1"
+      ],
+      "source_files": [
+        "source/guides/8fbc2e73-6db7-4ab9-ba85-68aaa4c41be1.json"
+      ],
+      "authors": [
+        "Kitavagod"
+      ],
+      "heroes": [
+        "Hero_Chronos"
+      ],
+      "source_fields": [
+        "description",
+        "title"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 57,
+      "en": "arc val drg",
+      "baseline_zh": "arc val drg",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "同一作者 targu 在 Flux 与 Ellonia 攻略中重复的短串；未指明人名、英雄或装备全称，不猜展开。",
+      "source_routes": [
+        "/guides/9263c561-5eca-4cbe-8f35-98ddf6f2f686",
+        "/guides/d4297d62-577c-4ad1-bad7-e31dbea56b52"
+      ],
+      "source_files": [
+        "source/guides/9263c561-5eca-4cbe-8f35-98ddf6f2f686.json",
+        "source/guides/d4297d62-577c-4ad1-bad7-e31dbea56b52.json"
+      ],
+      "authors": [
+        "targu"
+      ],
+      "heroes": [
+        "Hero_Ellonia",
+        "Hero_Flux"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 58,
+      "en": "Hellbing",
+      "baseline_zh": "Hellbing",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟的 Hellbringer 攻略标题，缺少说明；保持既有名称，不把可能的玩笑拼写改成正式技能或英雄名。",
+      "source_routes": [
+        "/guides/99572f6c-d5e5-4c84-8a6b-4d9391623b79"
+      ],
+      "source_files": [
+        "source/guides/99572f6c-d5e5-4c84-8a6b-4d9391623b79.json"
+      ],
+      "authors": [
+        "herobirne9"
+      ],
+      "heroes": [
+        "Hero_Hellbringer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Hellbing",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/99572f6c-d5e5-4c84-8a6b-4d9391623b79"
+        ],
+        "authors": [
+          "herobirne9"
+        ]
+      }
+    },
+    {
+      "review_index": 59,
+      "en": "BullNymph",
+      "baseline_zh": "BullNymph",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Bullmamma 及 Nymphora 呼应的系列拼合名，保留整体标签。",
+      "source_routes": [
+        "/guides/9ebf9170-0442-4ecb-b23a-9a2b16a14406"
+      ],
+      "source_files": [
+        "source/guides/9ebf9170-0442-4ecb-b23a-9a2b16a14406.json"
+      ],
+      "authors": [
+        "Bullmamma"
+      ],
+      "heroes": [
+        "Hero_Nymphora"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "BullNymph",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/9ebf9170-0442-4ecb-b23a-9a2b16a14406"
+        ],
+        "authors": [
+          "Bullmamma"
+        ]
+      }
+    },
+    {
+      "review_index": 60,
+      "en": "ArmaCorrupt",
+      "baseline_zh": "ArmaCorrupt",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "实际英雄为 Corrupted Disciple，并非 Armadon；正文为空且装备没有 Corrupted Sword，不将 Arma/Corrupt 强解为英雄组合或腐化之剑出装。",
+      "source_routes": [
+        "/guides/a0400e3e-2692-47bd-9c2d-78418567ad1f"
+      ],
+      "source_files": [
+        "source/guides/a0400e3e-2692-47bd-9c2d-78418567ad1f.json"
+      ],
+      "authors": [
+        "Tacq"
+      ],
+      "heroes": [
+        "Hero_CorruptedDisciple"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "ArmaCorrupt",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/a0400e3e-2692-47bd-9c2d-78418567ad1f"
+        ],
+        "authors": [
+          "Tacq"
+        ]
+      }
+    },
+    {
+      "review_index": 61,
+      "en": "BullNympho",
+      "baseline_zh": "BullNympho",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与同作者 Bullmamma 的 BullNymph 系列相同，保留名称，不附加未证实的普通词义。",
+      "source_routes": [
+        "/guides/a0cf33a3-1075-4232-a9b2-a28faa54800f"
+      ],
+      "source_files": [
+        "source/guides/a0cf33a3-1075-4232-a9b2-a28faa54800f.json"
+      ],
+      "authors": [
+        "Bullmamma"
+      ],
+      "heroes": [
+        "Hero_Nymphora"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "BullNympho",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/a0cf33a3-1075-4232-a9b2-a28faa54800f"
+        ],
+        "authors": [
+          "Bullmamma"
+        ]
+      }
+    },
+    {
+      "review_index": 62,
+      "en": "MGS",
+      "baseline_zh": "MGS",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 MicroGods 的署名形式呼应，原文未给出另一全称，不擅自展开。",
+      "source_routes": [
+        "/guides/ad3dd9f0-fef3-441b-964b-ed277ce04ec8"
+      ],
+      "source_files": [
+        "source/guides/ad3dd9f0-fef3-441b-964b-ed277ce04ec8.json"
+      ],
+      "authors": [
+        "MicroGods"
+      ],
+      "heroes": [
+        "Hero_VoodooJester"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "MGS",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/ad3dd9f0-fef3-441b-964b-ed277ce04ec8"
+        ],
+        "authors": [
+          "MicroGods"
+        ]
+      }
+    },
+    {
+      "review_index": 63,
+      "en": "insanebrompage1",
+      "baseline_zh": "insanebrompage1",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者 Insanebro 的 Rampage 方案标识，和 insanbrompage2 成系列，保留完整拼写与编号。",
+      "source_routes": [
+        "/guides/af331528-8bb2-4374-bd00-d1f1a535b561"
+      ],
+      "source_files": [
+        "source/guides/af331528-8bb2-4374-bd00-d1f1a535b561.json"
+      ],
+      "authors": [
+        "Insanebro"
+      ],
+      "heroes": [
+        "Hero_Rampage"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "insanebrompage1",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/af331528-8bb2-4374-bd00-d1f1a535b561"
+        ],
+        "authors": [
+          "Insanebro"
+        ]
+      }
+    },
+    {
+      "review_index": 64,
+      "en": "LordSellFy_01",
+      "baseline_zh": "LordSellFy_01",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者自拟方案标识，含序号，与 DeadVoop_01 命名一致；不纠正未证实的拼写。",
+      "source_routes": [
+        "/guides/b6f1d11f-00ac-463c-81da-8aaae8cbb521"
+      ],
+      "source_files": [
+        "source/guides/b6f1d11f-00ac-463c-81da-8aaae8cbb521.json"
+      ],
+      "authors": [
+        "KawSanSAkMa"
+      ],
+      "heroes": [
+        "Hero_LordSalforis"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "LordSellFy_01",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/b6f1d11f-00ac-463c-81da-8aaae8cbb521"
+        ],
+        "authors": [
+          "KawSanSAkMa"
+        ]
+      }
+    },
+    {
+      "review_index": 65,
+      "en": "Kups Wasupp",
+      "baseline_zh": "Kups Wasupp",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "同作者在 Magmus/Myrmidon 攻略复用的称呼式标题，Kups 未定义，不强造翻译。",
+      "source_routes": [
+        "/guides/b9f230bd-2d02-484c-ae54-37fdab2680ba",
+        "/guides/fe7d3fcf-f0fa-48e5-bd49-881f61534e4d"
+      ],
+      "source_files": [
+        "source/guides/b9f230bd-2d02-484c-ae54-37fdab2680ba.json",
+        "source/guides/fe7d3fcf-f0fa-48e5-bd49-881f61534e4d.json"
+      ],
+      "authors": [
+        "NewPlayer2025"
+      ],
+      "heroes": [
+        "Hero_Magmus",
+        "Hero_Myrmidon"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Kups Wasupp",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/fe7d3fcf-f0fa-48e5-bd49-881f61534e4d",
+          "https://heroesofnewerth.com/zh-hans/guides/b9f230bd-2d02-484c-ae54-37fdab2680ba"
+        ],
+        "authors": [
+          "NewPlayer2025"
+        ]
+      }
+    },
+    {
+      "review_index": 66,
+      "en": "Dfs123",
+      "baseline_zh": "Dfs123",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 DFS123 相同，仅大小写不同。",
+      "source_routes": [
+        "/guides/bec9f229-b166-481b-8743-d2bc685a898d"
+      ],
+      "source_files": [
+        "source/guides/bec9f229-b166-481b-8743-d2bc685a898d.json"
+      ],
+      "authors": [
+        "DFS123"
+      ],
+      "heroes": [
+        "Hero_Midas"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Dfs123",
+        "type": "author_name",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/bec9f229-b166-481b-8743-d2bc685a898d"
+        ],
+        "authors": [
+          "DFS123"
+        ]
+      }
+    },
+    {
+      "review_index": 67,
+      "en": "VindGuard",
+      "baseline_zh": "VindGuard",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "作者自拟拼合名，未解释为特定机制或装备方案；沿用标题保留结论。",
+      "source_routes": [
+        "/guides/c3adab4e-6970-481a-878c-37a5acc3b143"
+      ],
+      "source_files": [
+        "source/guides/c3adab4e-6970-481a-878c-37a5acc3b143.json"
+      ],
+      "authors": [
+        "Gaspazim"
+      ],
+      "heroes": [
+        "Hero_Vindicator"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "VindGuard",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/c3adab4e-6970-481a-878c-37a5acc3b143"
+        ],
+        "authors": [
+          "Gaspazim"
+        ]
+      }
+    },
+    {
+      "review_index": 68,
+      "en": "Haggardo",
+      "baseline_zh": "Haggardo",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟的 Wretched Hag 名称，不把可能的双关当作正式英雄名或一般词组。",
+      "source_routes": [
+        "/guides/cbad287b-24f9-438d-98b0-b41527436956"
+      ],
+      "source_files": [
+        "source/guides/cbad287b-24f9-438d-98b0-b41527436956.json"
+      ],
+      "authors": [
+        "404jdnotfound"
+      ],
+      "heroes": [
+        "Hero_WretchedHag"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Haggardo",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/cbad287b-24f9-438d-98b0-b41527436956"
+        ],
+        "authors": [
+          "404jdnotfound"
+        ]
+      }
+    },
+    {
+      "review_index": 69,
+      "en": "arya",
+      "baseline_zh": "arya",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "专名式短标题，未给出其他含义；保留。",
+      "source_routes": [
+        "/guides/d72550be-4a3e-49cc-997c-5a368da3a736"
+      ],
+      "source_files": [
+        "source/guides/d72550be-4a3e-49cc-997c-5a368da3a736.json"
+      ],
+      "authors": [
+        "MadJoke"
+      ],
+      "heroes": [
+        "Hero_Arachna"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "arya",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/d72550be-4a3e-49cc-997c-5a368da3a736"
+        ],
+        "authors": [
+          "MadJoke"
+        ]
+      }
+    },
+    {
+      "review_index": 70,
+      "en": "อีอี",
+      "baseline_zh": "อีอี",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "此前已标记含义未验证的泰文自定义标题，正文没有解释，不擅自音译或赋义。",
+      "source_routes": [
+        "/guides/d988ee80-1d1a-4b37-a4a1-d528cd2bc46e"
+      ],
+      "source_files": [
+        "source/guides/d988ee80-1d1a-4b37-a4a1-d528cd2bc46e.json"
+      ],
+      "authors": [
+        "XTAR118876"
+      ],
+      "heroes": [
+        "Hero_Kinesis"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "อีอี",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/d988ee80-1d1a-4b37-a4a1-d528cd2bc46e"
+        ],
+        "authors": [
+          "XTAR118876"
+        ],
+        "meaning_unverified": true
+      }
+    },
+    {
+      "review_index": 71,
+      "en": "RENZOOOOOOOOOOOO",
+      "baseline_zh": "RENZOOOOOOOOOOOO",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 RenzoRealeza 的名字前缀相同，是拉长拼写的署名。",
+      "source_routes": [
+        "/guides/dac930a0-cb1a-4a78-b551-d7c5887eb801"
+      ],
+      "source_files": [
+        "source/guides/dac930a0-cb1a-4a78-b551-d7c5887eb801.json"
+      ],
+      "authors": [
+        "RenzoRealeza"
+      ],
+      "heroes": [
+        "Hero_EmeraldWarden"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "RENZOOOOOOOOOOOO",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/dac930a0-cb1a-4a78-b551-d7c5887eb801"
+        ],
+        "authors": [
+          "RenzoRealeza"
+        ]
+      }
+    },
+    {
+      "review_index": 72,
+      "en": "Muloch'",
+      "baseline_zh": "Muloch'",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Wingless_Bird 在 Pearl 与 Empath 两篇攻略复用的分类名，内容为视野、补给和功能小件；拼写/语言未由源说明证实，不把疑似外语转写直接确定为“杂项”。",
+      "source_routes": [
+        "/guides/dcac3fd8-3624-4d2b-a862-3db79ca0dd82",
+        "/guides/ef610708-5ea8-4d1f-8cc6-b31272091b3c"
+      ],
+      "source_files": [
+        "source/guides/dcac3fd8-3624-4d2b-a862-3db79ca0dd82.json",
+        "source/guides/ef610708-5ea8-4d1f-8cc6-b31272091b3c.json"
+      ],
+      "authors": [
+        "Wingless_Bird"
+      ],
+      "heroes": [
+        "Hero_Empath",
+        "Hero_Pearl"
+      ],
+      "source_fields": [
+        "itemCategories.name"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 73,
+      "en": "Mikey",
+      "baseline_zh": "Mikey",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "专名式标题，无正文释义，保留人名/昵称形式。",
+      "source_routes": [
+        "/guides/e1fd12d8-2d52-438d-86e1-fe7fef8fb995"
+      ],
+      "source_files": [
+        "source/guides/e1fd12d8-2d52-438d-86e1-fe7fef8fb995.json"
+      ],
+      "authors": [
+        "Friday13th"
+      ],
+      "heroes": [
+        "Hero_LordSalforis"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Mikey",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/e1fd12d8-2d52-438d-86e1-fe7fef8fb995"
+        ],
+        "authors": [
+          "Friday13th"
+        ]
+      }
+    },
+    {
+      "review_index": 74,
+      "en": "hagras",
+      "baseline_zh": "hagras",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Hagras 同名，仅大小写不同。",
+      "source_routes": [
+        "/guides/e5a667a8-5afe-45a3-a774-6a35fe3fcd47"
+      ],
+      "source_files": [
+        "source/guides/e5a667a8-5afe-45a3-a774-6a35fe3fcd47.json"
+      ],
+      "authors": [
+        "Hagras"
+      ],
+      "heroes": [
+        "Hero_Nomad"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "hagras",
+        "type": "author_name",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/e5a667a8-5afe-45a3-a774-6a35fe3fcd47"
+        ],
+        "authors": [
+          "Hagras"
+        ]
+      }
+    },
+    {
+      "review_index": 75,
+      "en": "OTide",
+      "baseline_zh": "OTide",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "自拟的 Riptide 攻略名，前缀 O 没有解释，保留整体标识。",
+      "source_routes": [
+        "/guides/e8de853d-a0dc-4fe2-b87c-57cbefb05276"
+      ],
+      "source_files": [
+        "source/guides/e8de853d-a0dc-4fe2-b87c-57cbefb05276.json"
+      ],
+      "authors": [
+        "Imlicht"
+      ],
+      "heroes": [
+        "Hero_Riptide"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "OTide",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/e8de853d-a0dc-4fe2-b87c-57cbefb05276"
+        ],
+        "authors": [
+          "Imlicht"
+        ]
+      }
+    },
+    {
+      "review_index": 76,
+      "en": "Kor 4 Dai Bor",
+      "baseline_zh": "Kor 4 Dai Bor",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "此前列为未验证的外语音译标题，正文为空，不猜整句含义。",
+      "source_routes": [
+        "/guides/eb88ed33-a02f-4e94-a300-8ffebe8a1e13"
+      ],
+      "source_files": [
+        "source/guides/eb88ed33-a02f-4e94-a300-8ffebe8a1e13.json"
+      ],
+      "authors": [
+        "konpheetalayyy"
+      ],
+      "heroes": [
+        "Hero_DrunkenMaster"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "Kor 4 Dai Bor",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/eb88ed33-a02f-4e94-a300-8ffebe8a1e13"
+        ],
+        "authors": [
+          "konpheetalayyy"
+        ],
+        "meaning_unverified": true
+      }
+    },
+    {
+      "review_index": 77,
+      "en": "itskerpaal",
+      "baseline_zh": "itskerpaal",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "包含作者 Kerpaal 的自定义账号式标题，保留署名。",
+      "source_routes": [
+        "/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1"
+      ],
+      "source_files": [
+        "source/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1.json"
+      ],
+      "authors": [
+        "Kerpaal"
+      ],
+      "heroes": [
+        "Hero_SirBenzington"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "itskerpaal",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1"
+        ],
+        "authors": [
+          "Kerpaal"
+        ]
+      }
+    },
+    {
+      "review_index": 78,
+      "en": "asdf",
+      "baseline_zh": "asdf",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "键盘占位串，非有语义的漏译句子。",
+      "source_routes": [
+        "/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1"
+      ],
+      "source_files": [
+        "source/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1.json"
+      ],
+      "authors": [
+        "Kerpaal"
+      ],
+      "heroes": [
+        "Hero_SirBenzington"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 79,
+      "en": "BullEmp",
+      "baseline_zh": "BullEmp",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 Bullmamma 及 Empath 相呼应的系列拼合名。",
+      "source_routes": [
+        "/guides/f0c581bc-2153-4763-86b3-464ab23899ab"
+      ],
+      "source_files": [
+        "source/guides/f0c581bc-2153-4763-86b3-464ab23899ab.json"
+      ],
+      "authors": [
+        "Bullmamma"
+      ],
+      "heroes": [
+        "Hero_Empath"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "BullEmp",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/f0c581bc-2153-4763-86b3-464ab23899ab"
+        ],
+        "authors": [
+          "Bullmamma"
+        ]
+      }
+    },
+    {
+      "review_index": 80,
+      "en": "lorgorlor",
+      "baseline_zh": "lorgorlor",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "与同一作者另一攻略的 lorkorlor 呼应，未提供可验证含义，保留。",
+      "source_routes": [
+        "/guides/f2ca9ec1-e8fc-4ba0-aea2-67b0c0f25b0e"
+      ],
+      "source_files": [
+        "source/guides/f2ca9ec1-e8fc-4ba0-aea2-67b0c0f25b0e.json"
+      ],
+      "authors": [
+        "akitunluvdaisy"
+      ],
+      "heroes": [
+        "Hero_Slither"
+      ],
+      "source_fields": [
+        "description"
+      ],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 81,
+      "en": "fullsend",
+      "baseline_zh": "fullsend",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "对应作者 FULL_SEND 的去下划线写法，不应当作普通口号翻译。",
+      "source_routes": [
+        "/guides/f4ebc526-3711-4c1b-a8f1-872e69a9530a"
+      ],
+      "source_files": [
+        "source/guides/f4ebc526-3711-4c1b-a8f1-872e69a9530a.json"
+      ],
+      "authors": [
+        "FULL_SEND"
+      ],
+      "heroes": [
+        "Hero_Jeraziah"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "fullsend",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/f4ebc526-3711-4c1b-a8f1-872e69a9530a"
+        ],
+        "authors": [
+          "FULL_SEND"
+        ]
+      }
+    },
+    {
+      "review_index": 82,
+      "en": "AlphaThunder",
+      "baseline_zh": "AlphaThunder",
+      "classification": "source_custom_title",
+      "decision": "retain",
+      "reason": "与作者 AlphaKevin 及 Thunderbringer 呼应的自定义名称；保留署名式拼合标签。",
+      "source_routes": [
+        "/guides/ff7bb00f-213c-4306-9252-3aa6874c18ed"
+      ],
+      "source_files": [
+        "source/guides/ff7bb00f-213c-4306-9252-3aa6874c18ed.json"
+      ],
+      "authors": [
+        "AlphaKevin"
+      ],
+      "heroes": [
+        "Hero_Thunderbringer"
+      ],
+      "source_fields": [
+        "title"
+      ],
+      "prior_preservation_record": {
+        "title": "AlphaThunder",
+        "type": "opaque_custom_label",
+        "source_urls": [
+          "https://heroesofnewerth.com/zh-hans/guides/ff7bb00f-213c-4306-9252-3aa6874c18ed"
+        ],
+        "authors": [
+          "AlphaKevin"
+        ]
+      }
+    },
+    {
+      "review_index": 83,
+      "en": "Heroes of Newerth: Reborn",
+      "baseline_zh": "Heroes of Newerth: Reborn",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "原文引号中的游戏品牌/正式英文名称，可保留。",
+      "source_routes": [
+        "/more-information"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 84,
+      "en": "8 GB",
+      "baseline_zh": "8 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "存储容量单位与数值，保留标准单位。",
+      "source_routes": [
+        "/more-information"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 85,
+      "en": "50 GB",
+      "baseline_zh": "50 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "存储容量单位与数值，保留标准单位。",
+      "source_routes": [
+        "/more-information"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 86,
+      "en": "VPN",
+      "baseline_zh": "VPN",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "原文已中文说明网络连接语境，VPN 为通用技术缩写，可保留。",
+      "source_routes": [
+        "/patch-notes/0.10.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 87,
+      "en": "scRGB",
+      "baseline_zh": "scRGB",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "HDR 模式的标准技术标识，须保留准确拼写。",
+      "source_routes": [
+        "/patch-notes/0.11.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 88,
+      "en": "#one-account-faq",
+      "baseline_zh": "#one-account-faq",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "Discord 频道标识，应保留以便定位。",
+      "source_routes": [
+        "/patch-notes/0.12.0"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 89,
+      "en": "heroesofnewerth.com/player/<name>",
+      "baseline_zh": "heroesofnewerth.com/player/<name>",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "玩家资料页 URL 模板，应保留域名、路径及占位符。",
+      "source_routes": [
+        "/patch-notes/0.12.0"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 90,
+      "en": "VRZO",
+      "baseline_zh": "VRZO",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "源明确为泰语播报员/语音包名称，保留名称。",
+      "source_routes": [
+        "/patch-notes/0.12.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 91,
+      "en": "780-830 FPS",
+      "baseline_zh": "780-830 FPS",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "帧率数值与通用单位，保留。",
+      "source_routes": [
+        "/patch-notes/0.12.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 92,
+      "en": "heroesofnewerth.com/redeem",
+      "baseline_zh": "heroesofnewerth.com/redeem",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "兑换页网址，应保留原路径。",
+      "source_routes": [
+        "/patch-notes/0.12.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 93,
+      "en": "Köykäne",
+      "baseline_zh": "Köykäne",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "源明确作为含特殊字符的玩家名字示例，不能翻译或改写。",
+      "source_routes": [
+        "/patch-notes/0.12.2"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 94,
+      "en": "/colors",
+      "baseline_zh": "/colors",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "聊天指令，须保留可输入的准确命令。",
+      "source_routes": [
+        "/patch-notes/0.12.3"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 95,
+      "en": "Origami",
+      "baseline_zh": "Origami",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "源明确为官方自研渲染器名称，不译成普通名词“折纸”。",
+      "source_routes": [
+        "/patch-notes/0.12.4"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 96,
+      "en": "Boleto",
+      "baseline_zh": "Boleto",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "源为南美洲支付方式名称，保留识别名称。",
+      "source_routes": [
+        "/patch-notes/0.12.5"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 97,
+      "en": "1.7 GB",
+      "baseline_zh": "1.7 GB",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "内存容量数值和标准单位，保留。",
+      "source_routes": [
+        "/patch-notes/0.12.6"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 98,
+      "en": "900 MB",
+      "baseline_zh": "900 MB",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "补丁大小数值和标准单位，保留。",
+      "source_routes": [
+        "/patch-notes/0.12.6"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 99,
+      "en": "SSAA",
+      "baseline_zh": "SSAA",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "抗锯齿技术/选项缩写，周边已有中文解释，保留标识。",
+      "source_routes": [
+        "/patch-notes/0.13.0"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    },
+    {
+      "review_index": 100,
+      "en": "SBT",
+      "baseline_zh": "SBT",
+      "classification": "identifier_brand_unit_or_name",
+      "decision": "retain",
+      "reason": "测试员项目缩写，周边已说明为测试员，保留官方标识。",
+      "source_routes": [
+        "/sbt"
+      ],
+      "source_files": [],
+      "authors": [],
+      "heroes": [],
+      "source_fields": [],
+      "prior_preservation_record": null
+    }
+  ],
+  "changes_performed": "仅新写本报告；未编辑现有内容文件、构建脚本或重新运行构建。根层负责合入已确认的 1 条补译。"
+}

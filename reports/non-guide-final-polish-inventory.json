@@ -1,0 +1,242 @@
+{
+  "reviewed_scope_count": 146,
+  "exact_overrides": 173,
+  "extra_observed_patch_leaves": [
+    {
+      "en": "Tommy TwoGun 带着两把枪来到了城里。",
+      "zh": "双枪汤米带着两把枪来到了城里。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "新皮肤：Tommy TwoGun，身穿细条纹西装、双手各持一把汤普森冲锋枪的 Flint Beastwood。",
+      "zh": "新皮肤：双枪汤米，身穿细条纹西装、双手各持一把汤普森冲锋枪的弗林特·兽木。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "首个 Portal Key 特效：在一阵枪火中闪烁离开，落在一圈扑克筹码上。",
+      "zh": "首个传送之钥特效：在一阵枪火中闪烁离开，落在一圈扑克筹码上。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Tommy TwoGun Bundle 以 1,750 Jade 将以上全部收入囊中。",
+      "zh": "双枪汤米礼包以 1,750 翡翠币将以上全部收入囊中。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "新皮肤：Tommy TwoGun",
+      "zh": "新皮肤：双枪汤米",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Tommy TwoGun Set",
+      "zh": "购买双枪汤米皮肤套装",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Classic + Burgundy + Grey",
+      "zh": "经典款 + 酒红款 + 灰色款",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Flint 放下步枪，换上细条纹西装和软呢帽，叼着雪茄，双手各持一把汤普森冲锋枪。每次攻击都会弹出黄铜弹壳。",
+      "zh": "弗林特放下步枪，换上细条纹西装和软呢帽，叼着雪茄，双手各持一把汤普森冲锋枪。每次攻击都会弹出黄铜弹壳。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Explosive Flare 会炸出一团扑克筹码和纸牌花色，Money Shot 则在准星中央用黑桃标记目标。他还拥有专属语音、嘲讽和技能图标。",
+      "zh": "爆炸信号弹会炸出一团扑克筹码和纸牌花色，致命一枪则在准星中央用黑桃标记目标。他还拥有专属语音、嘲讽和技能图标。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Tommy TwoGun 有三套西装：Classic、Burgundy 和 Grey。通过 Tommy TwoGun Set 以 1,000 Jade 一次拥有全部三套，每次选择 Flint 时都能随意切换。",
+      "zh": "双枪汤米有三套西装：经典款、酒红款和灰色款。通过双枪汤米皮肤套装以 1,000 翡翠币一次拥有全部三套，每次选择弗林特时都能随意切换。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Explosive Flare",
+      "zh": "爆炸信号弹",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Hollowpoint Shells",
+      "zh": "空尖弹",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Money Shot",
+      "zh": "致命一枪",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "全新 Portal Key 特效",
+      "zh": "全新传送之钥特效",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Portal Key 特效",
+      "zh": "购买传送之钥特效",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Portal Key 迎来首个专属特效。闪烁离开时，原地会爆发一连串枪口火光，空弹壳在地上弹跳。落地时，你会在金线螺旋中降落到一圈扑克筹码上。",
+      "zh": "传送之钥迎来首个专属特效。闪烁离开时，原地会爆发一连串枪口火光，空弹壳在地上弹跳。落地时，你会在金线螺旋中降落到一圈扑克筹码上。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "来自 Tommy 酒店里屋的个人资料套装，包含头像框、背景和入场特效。无论谁在哪里打开你的个人资料卡，它都会为其增色，每件也都可以单独购买和装备。",
+      "zh": "来自汤米酒店里屋的个人资料套装，包含头像框、背景和入场特效。无论谁在哪里打开你的个人资料卡，它都会为其增色，每件也都可以单独购买和装备。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Made Man",
+      "zh": "购买黑帮成员",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 The Back Room",
+      "zh": "购买后屋",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Chicago Typewriter",
+      "zh": "购买芝加哥打字机",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "三件一起购买 Speakeasy Profile Bundle 只需 800 Jade，比单独购买便宜 100。",
+      "zh": "三件一起购买地下酒吧个人资料套装只需 800 翡翠币，比单独购买便宜 100。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Speakeasy Profile Bundle",
+      "zh": "购买地下酒吧个人资料套装",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Tommy 带来的一切，一次购齐。包含全部三套西装的 Tommy TwoGun Set、他的 Portal Key 特效和 Speakeasy Profile Bundle 单独购买共需 2,300 Jade，合买只需 1,750。",
+      "zh": "汤米带来的一切，一次购齐。包含全部三套西装的双枪汤米皮肤套装、他的传送之钥特效和地下酒吧个人资料套装单独购买共需 2,300 翡翠币，合买只需 1,750。",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Tommy TwoGun Set",
+      "zh": "双枪汤米皮肤套装",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "3 款 Flint Beastwood 皮肤",
+      "zh": "3 款弗林特·兽木皮肤",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "Portal Key 特效",
+      "zh": "传送之钥特效",
+      "route": "/patch-notes/0.13.5"
+    },
+    {
+      "en": "购买 Tommy TwoGun Bundle",
+      "zh": "购买双枪汤米礼包",
+      "route": "/patch-notes/0.13.5"
+    }
+  ],
+  "source_route": "/patch-notes/0.13.5",
+  "preserved_source_labels": [
+    "VPN",
+    "PD",
+    "DR",
+    "AL",
+    "AR",
+    "BM",
+    "CH",
+    "DW",
+    "DS",
+    "EL",
+    "FA",
+    "GA",
+    "KF",
+    "KN",
+    "LS",
+    "MQ",
+    "NH",
+    "NM",
+    "PB",
+    "PS",
+    "PH",
+    "PR",
+    "PP",
+    "PY",
+    "RM",
+    "RV",
+    "RH",
+    "RW",
+    "SC",
+    "SB",
+    "SL",
+    "TB",
+    "TR",
+    "TU",
+    "SU",
+    "ML",
+    "DF",
+    "DM",
+    "MG",
+    "MD",
+    "MN",
+    "MX",
+    "SR",
+    "HG",
+    "TC",
+    "HC",
+    "PT",
+    "DG",
+    "PZ",
+    "WB",
+    "WS",
+    "WR",
+    "DL",
+    "CP",
+    "EM",
+    "KR",
+    "VN",
+    "AB",
+    "EN",
+    "HS",
+    "MY",
+    "VRZO",
+    "BO",
+    "TE",
+    "MI",
+    "DE",
+    "SW",
+    "PE",
+    "KK",
+    "VI",
+    "FB",
+    "SO",
+    "SS",
+    "ST",
+    "KI",
+    "RA",
+    "MA",
+    "NO",
+    "NB",
+    "LO",
+    "GJ",
+    "CB",
+    "BE",
+    "EW",
+    "TA",
+    "Origami",
+    "AC",
+    "JE",
+    "GL",
+    "SSAA"
+  ],
+  "numeric_mismatches": 0,
+  "notes": [
+    "大写两字母标签为姓名颜色预览图标，按源DOM保留，不展开猜测。",
+    "VPN、VRZO、SSAA 为技术或品牌缩写；Origami 为页面明确标注的自研渲染器名称。",
+    "Jade 按项目既定词表译为翡翠币；原始千分位数值保持。",
+    "The Back Room 在原文为个人资料背景，不是聊天气泡。",
+    "Made Man 依黑帮主题译为黑帮成员；Burgundy 依西装色款译为酒红色。"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-11-28T02:50:54.459348+00:00",
+  "summary": {
+    "source_pages": 4014,
+    "observed_urls": 1864,
+    "unique_resources": 1296,
+    "downloaded": 1296,
+    "failed": 0,
+    "deferred": 0,
+    "bytes": 121662366
+  },
+  "canonical_sha256_checks": 1296,
+  "integrity_failures": [],
+  "css_unresolved_local": [],
+  "css_external_urls": [],
+  "fonts": 47,
+  "local_bytes": 121661069,
+  "notes": [
+    "SHA-256 checks use downloaded original stylesheet bytes; localized CSS is separately checked for resolvable local dependencies.",
+    "Source snapshot count includes unused previously fetched metadata shells; active build routes are tracked by reports/crawl-manifest.json."
+  ]
+}

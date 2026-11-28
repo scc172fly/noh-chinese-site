@@ -1,0 +1,15 @@
+[
+  {
+    "topic": "混合伤害与魔法/物理免疫",
+    "status": "原站详情之间矛盾，未自行裁定游戏规则",
+    "source_a": {
+      "url": "https://heroesofnewerth.com/learnatorium/mechanics/effect-type",
+      "statement": "Mixed damage is blocked by both Magic Immunity and Physical Immunity."
+    },
+    "source_b": {
+      "url": "https://heroesofnewerth.com/learnatorium/mechanics/superior-magic",
+      "statement": "Mixed Damage is actually typed both Superior Magic and Superior Physical, meaning it bypasses both Magic Immunity and Physical Immunity, but is reduced by both Armor and Magic Armor."
+    },
+    "action": "分别保留各原文含义；effect-type 的中文译文用“原文此处说明”标识该说法；需用对应版本游戏验证后再统一。"
+  }
+]

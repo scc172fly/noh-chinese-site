@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-11-28T02:51:35.773169+00:00",
+  "rendered_public_guides": 2591,
+  "manual_long_paragraphs": 439,
+  "manual_long_source_words": 16347,
+  "effective_translation_mismatches": [],
+  "remaining_long_paragraphs": {},
+  "numeric_raw_differences": [
+    {
+      "en": "Having Geomancer + Behemoth, youshouldnt die in a combo stun, therefore Shrunken Head can maybe be skipped. Restoration Orb is very strong 4th-5th item. Sell Barbed Armor last.",
+      "zh": "己方有地卜师和比蒙巨兽时，你不该在连续眩晕中被击杀，因此可能可以省去萎缩之首。刷新之石很适合作为第 4 至第 5 件装备，最后再卖掉荆棘护甲。",
+      "source": [
+        "4",
+        "-5"
+      ],
+      "target": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "en": "TRY GET STUFF from friendly tema. Spam your fkin W and Q. U can win fights b4 they fkin start dickhead. AOE BURGE KEEPS PPL IN ULT OR SETS IT UP.",
+      "zh": "尽量让友好的队友给你大师之杖。不断使用 W 和 Q，你甚至能在开打前就决定胜负，笨蛋。范围驱散能把人留在终极技能里，或帮助创造开大的机会。",
+      "source": [
+        "4"
+      ],
+      "target": []
+    },
+    {
+      "en": "U dont need ult early. tunt first, charg 2 ez to mek it stop. Do the fkin math. Get boots u need mobility. Potl key if u help tema, if not get Helm of African American Legion",
+      "zh": "前期不需要终极技能，优先升嘲讽，冲锋太容易被打断。自己算算收益。你需要机动性，所以先买鞋；想帮助队友就出传送之钥，否则就买黑色军团头盔。",
+      "source": [
+        "2"
+      ],
+      "target": []
+    }
+  ],
+  "numeric_lexical_review_file": "reports/guide-numeric-lexical-review.json",
+  "literal_mismatches": [],
+  "notes": [
+    "Standard hero-role introductory paragraphs are translated separately in overrides-guide-intros.json.",
+    "User-generated prose is translated as source-author commentary; the explicit discriminatory statement is described neutrally and attributed to the original author."
+  ]
+}

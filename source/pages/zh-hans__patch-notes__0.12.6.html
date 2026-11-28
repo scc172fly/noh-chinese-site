@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.12.6 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.12.6 版本更新，2026年8月29日：Succubus 回归，Chipper 传说皮肤上线，客户端的加载与更新也终于恢复应有水准。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.12.6 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.12.6 版本更新，2026年8月29日：Succubus 回归，Chipper 传说皮肤上线，客户端的加载与更新也终于恢复应有水准。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-12-6/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.12.6 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-08-29" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.6" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.6" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.12.6" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.12.6" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.12.6 版本更新日志","description":"Heroes of Newerth 0.12.6 版本更新，2026年8月29日：Succubus 回归，Chipper 传说皮肤上线，客户端的加载与更新也终于恢复应有水准。","datePublished":"2026-08-29","dateModified":"2026-08-29","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-12-6/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.6","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.6","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.12.6"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/patch-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/succubus-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/succubus-ability-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/succubus-ability-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/succubus-ability-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/succubus-ability-4.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2586/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/warforged-chipper-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/jade-fc.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-4.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/headmistress-icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/532/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/391/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-6/jade-rack.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.6" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.6" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.6" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.6" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.6" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.6" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.6" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.6" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.6" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.6" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.6" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.6" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.6" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.6" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.6" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.6" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.6" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.6" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.6" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.6" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.6" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.6" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.6" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.6" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.6" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.6" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.6" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.6" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.6" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.6" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.6" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.6" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.6" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.6" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.6" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.6" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.6" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.6" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.6" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.6" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.6" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.6" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.6" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.6" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.6" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.6" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.6" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.6" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.6" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.6" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.6" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.6" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.6" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.6" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #f4f4f4;
+            font-weight: 700;
+            font-size: 0.9rem;
+          }
+
+          .highlights-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+          }
+          .highlights-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.55rem;
+            margin-bottom: 0.6rem;
+          }
+          .highlights-list li:last-child { margin-bottom: 0; }
+          .hl-star,
+          .jump {
+            flex: 0 0 auto;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 1.55em;
+          }
+          .hl-star {
+            color: #f0ad4e;
+            font-weight: 700;
+            line-height: 1;
+          }
+          .hl-body { flex: 1; min-width: 0; }
+          .jump { text-decoration: none; color: #f0ad4e; }
+          .jump-dot {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            box-sizing: border-box;
+            border-radius: 50%;
+            background: rgba(240, 173, 78, 0.1);
+            border: 1px solid rgba(240, 173, 78, 0.4);
+            transition: background-color 0.15s ease, color 0.15s ease,
+              border-color 0.15s ease;
+          }
+          .jump:hover .jump-dot {
+            color: #15171a;
+            background: #f0ad4e;
+            border-color: #f0ad4e;
+          }
+          .jump svg { width: 11px; height: 11px; display: block; }
+          .jump:focus-visible { outline: none; }
+          .jump:focus-visible .jump-dot {
+            outline: 2px solid #f0ad4e;
+            outline-offset: 2px;
+          }
+          .patch-note-div { scroll-margin-top: 80px; }
+          .feature-lead { font-size: 1.08rem; line-height: 1.6; }
+          .num { color: #f0ad4e; font-weight: 700; }
+          .epic-text { color: #cf9bff; font-weight: 700; }
+          .legendary-text { color: #ff9d4d; font-weight: 700; }
+
+          .balance-hero {
+            padding: 0.85rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+          }
+          .balance-hero:first-child { border-top: none; padding-top: 0.35rem; }
+          .balance-hero-head {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.45rem;
+          }
+          .hero-balance-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .balance-hero-name {
+            margin: 0;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+          }
+          .balance-hero-changes { padding-left: calc(46px + 0.75rem); }
+          .balance-change-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            padding: 0.18rem 0;
+          }
+          .balance-bullet {
+            flex: 0 0 auto;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #f0ad4e;
+            margin-top: 0.6rem;
+          }
+          .balance-change-text { flex: 1; min-width: 0; }
+          .change-lead { font-weight: 700; color: #f0ad4e; }
+          .fix-pill {
+            font-size: 0.68rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.12rem 0.45rem;
+            border-radius: 4px;
+            font-weight: 700;
+          }
+          .fix-pill-gameplay {
+            background: rgba(67, 205, 44, 0.16);
+            border: 1px solid rgba(67, 205, 44, 0.5);
+            color: #6fd85f;
+          }
+          .fix-pill-visual {
+            background: rgba(87, 166, 255, 0.16);
+            border: 1px solid rgba(87, 166, 255, 0.5);
+            color: #7bb8ff;
+          }
+          .fix-pill-audio {
+            background: rgba(255, 152, 0, 0.16);
+            border: 1px solid rgba(255, 152, 0, 0.5);
+            color: #ffb44d;
+          }
+          @media (max-width: 480px) {
+            .balance-hero-changes { padding-left: 0; }
+          }
+
+          .header-art-slot { max-width: 840px; margin: 0 auto 1.5rem; }
+          .art-slot {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            text-align: center;
+            padding: 1rem;
+            border: 1px dashed rgba(255, 255, 255, 0.28);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            color: #8b9198;
+            font-size: 0.8rem;
+            width: 100%;
+          }
+          .art-slot .art-slot-label { font-weight: 700; color: #c7ccd1; }
+          .art-slot .art-slot-file {
+            font-family: monospace;
+            font-size: 0.72rem;
+            word-break: break-all;
+          }
+          .art-slot .art-slot-note { font-size: 0.72rem; font-style: italic; }
+
+          .fix-subsection {
+            margin-top: 1.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+          }
+          .fix-subsection:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+          .fix-subsection > h3 { font-size: 1.1rem; color: #6fd85f; margin: 0 0 0.65rem; }
+
+          .hero-icon-lg {
+            width: 64px;
+            height: 64px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .staff-icon {
+            width: 1.1em;
+            height: 1.1em;
+            object-fit: contain;
+            display: inline-block;
+            vertical-align: -0.18em;
+            margin: 0 0.28em;
+          }
+          .lore-quote {
+            margin: 1rem 0 0;
+            padding-left: 1rem;
+            border-left: 3px solid rgba(255, 255, 255, 0.18);
+            font-style: italic;
+            color: #b9bec3;
+          }
+
+          .stat-table {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 0 1.5rem;
+            margin: 0;
+          }
+          .stat-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.4rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+          }
+          .stat-row-label {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #8b9198;
+          }
+          .stat-row-value { font-weight: 700; color: #f4f4f4; }
+
+          .spell-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 10px;
+            padding: 1rem 1.1rem;
+            margin-top: 1rem;
+          }
+          .spell-card-head {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            margin-bottom: 0.75rem;
+          }
+          .spell-card-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .spell-card-name {
+            margin: 0 0 0.4rem;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            flex-wrap: wrap;
+          }
+          .slot-pill {
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            border-radius: 999px;
+            padding: 0.1rem 0.5rem;
+            color: #57a6ff;
+            background: rgba(87, 166, 255, 0.14);
+            border: 1px solid #57a6ff;
+          }
+          .spell-card-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.5rem;
+          }
+          .spell-stat {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.35rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 5px;
+            padding: 0.12rem 0.45rem;
+            white-space: nowrap;
+          }
+          .spell-stat-label {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #8b9198;
+          }
+          .spell-stat-value { font-size: 0.82rem; font-weight: 700; color: #e8e8e8; }
+          .spell-card-body p { margin-bottom: 0.6rem; }
+          .spell-card-body p:last-child { margin-bottom: 0; }
+          .staff-block {
+            margin-top: 0.75rem;
+            padding: 0.6rem 0.8rem;
+            border-left: 3px solid #43cd2c;
+            background: rgba(67, 205, 44, 0.07);
+            border-radius: 0 6px 6px 0;
+          }
+          .rework-block {
+            margin-top: 0.75rem;
+            padding: 0.6rem 0.8rem;
+            border-left: 3px solid #f0ad4e;
+            background: rgba(240, 173, 78, 0.07);
+            border-radius: 0 6px 6px 0;
+            font-size: 0.94rem;
+            color: #cfd4d9;
+          }
+
+          .clip-stage { position: relative; width: 100%; }
+          .clip-stage video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #000;
+          }
+          .clip-progress {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.14);
+            border-radius: 0 0 10px 10px;
+            overflow: hidden;
+          }
+          .clip-progress-fill {
+            height: 100%;
+            width: 0;
+            background: #ff7e22;
+          }
+
+          .hero-stage { margin-top: 1.25rem; }
+          .hero-stage-row {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+            flex-wrap: wrap;
+          }
+          .hero-stage-video { flex: 0 0 340px; max-width: 340px; }
+          .hero-stage-side { flex: 1 1 340px; min-width: 0; }
+          .hero-stage-side .plain-list { margin-top: 0; }
+          @media (max-width: 760px) {
+            .hero-stage-video { flex-basis: 100%; max-width: 100%; }
+          }
+
+          .jade-price {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #d6dade;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+          }
+          .jade-icon {
+            width: 1.1em;
+            height: 1.1em;
+            object-fit: contain;
+            display: inline-block;
+          }
+
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 1.25rem 0 0.5rem;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.9rem;
+            margin-top: 1.25rem;
+          }
+          @media (max-width: 560px) {
+            .ability-grid { grid-template-columns: 1fr; }
+          }
+          .attacks-clip {
+            width: 100%;
+            max-width: calc(50% - 0.45rem);
+            margin: 0.9rem auto 0;
+          }
+          .attacks-clip figcaption {
+            margin-top: 0.45rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            text-align: center;
+          }
+          @media (max-width: 560px) {
+            .attacks-clip { max-width: 100%; }
+          }
+          .ability-grid figure { margin: 0; }
+          .ability-grid .clip-stage,
+          .ability-grid .art-slot {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+          }
+          .ability-grid video { aspect-ratio: 1 / 1; }
+          .ability-grid figcaption {
+            margin-top: 0.45rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            text-align: center;
+          }
+          .ability-grid figcaption img {
+            width: 26px;
+            height: 26px;
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+          }
+
+          .tier-pill {
+            display: inline-block;
+            margin-left: 0.6rem;
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            padding: 0.16rem 0.5rem;
+            border-radius: 4px;
+            vertical-align: 0.22em;
+          }
+          .legendary-product-name {
+            background: linear-gradient(90deg, #ff7e22, #ffd08a, #ff7e22);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 800;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          @keyframes legendaryGlow { to { background-position: 200% center; } }
+
+          .shot-single {
+            width: 100%;
+            max-width: 760px;
+            margin: 1.25rem auto 0;
+          }
+          .shot-single img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+          }
+          .shot-single figcaption {
+            margin-top: 0.45rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            text-align: center;
+          }
+
+          .plain-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0.85rem 0 0;
+          }
+          .plain-list li {
+            position: relative;
+            padding: 0.24rem 0 0.24rem 1.15rem;
+          }
+          .plain-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.83rem;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #f0ad4e;
+          }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-12-6/patch-icon.webp" alt="版本 0.12.6" class="patch-header-img box-shadow mb-4"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">0.12.6 版本更新说明</h1><h5 class="fst-italic">Succubus 回归、Legendary 级 Chipper 登场，客户端的加载与更新终于回到应有的水准</h5><h6>2026 年 8 月 29 日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>重点内容</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="callout"><ul class="highlights-list"><li><a class="jump" href="#succubus" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>Succubus 加入英雄阵容。</strong> Hellbourne 的恶魔回归了，Smitten 也从单体减益重做为区域控制技能。</span></li><li><a class="jump" href="#avatars" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>两款全新皮肤。</strong> <span class="legendary-text">Warforged Chipper</span> （Legendary 级）以及 <span class="epic-text">Headmistress</span> （Succubus 的 Epic 级皮肤）。</span></li><li><a class="jump" href="#store" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>客户端内的 Jade 商城已重建，</strong> 采用与官网相同的分档货架布局，并且首次支持在客户端内使用 Xsolla 结账。</span></li><li><a class="jump" href="#performance" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>游戏加载速度大幅提升。</strong> 着色器现在会在游戏发布前预先编译，而不是在你的电脑上编译，首次加载地图时也不再重复做两遍工作。</span></li><li><a class="jump" href="#performance" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>客户端内存占用大幅降低。</strong> 仅商城美术资源一项，就占了游戏在主菜单时约 1.7 GB 的内存。</span></li><li><a class="jump" href="#patching" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>更新只写入有变动的内容。</strong> 需要先进行一次约 900 MB 的较大更新来完成准备；此后，小补丁就会重新变小。</span></li><li><a class="jump" href="#servers" aria-label="跳转到该章节"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>开局前崩掉的对局更少了。</strong> 此前约有一半此类对局，都是因为倒计时结束时还有一名玩家没加载完。现在他们会获得更多时间。</span></li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="succubus"><div class="patch-note-header"><h2>新英雄：Succubus</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-6/succubus-icon.webp" alt="Succubus" class="hero-icon-lg me-3"/><div><h3 class="mb-0">Succubus</h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Hellbourne · Intelligence · 远程 · Support / Offlane</div></div></div><p class="lore-quote">每当 Succubus 出没，便有许多 Legion 士兵在独自守夜时消失无踪，皆是被她那魅惑的呼唤所引诱。这个恶魔因窃取的生命而丰盈，从不给屈服于她诱惑之人带来真正的欢愉，但即便如此，她的名字依然带着一种令人恐惧的魅力。</p><p class="feature-lead">她拥有一系列控制与减益技能，能在团战中同时削弱多名敌人。对线时，Heartache 能打出巨额伤害，并为自己回复完全等量的生命值。</p><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：Succubus 英雄展示"><img src="https://i.ytimg.com/vi_webp/zLQ6GdNpvzI/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="stat-table"><div class="stat-row"><span class="stat-row-label">主属性</span><span class="stat-row-value">Intelligence</span></div><div class="stat-row"><span class="stat-row-label">属性</span><span class="stat-row-value">20 / 20 / 20</span></div><div class="stat-row"><span class="stat-row-label">成长</span><span class="stat-row-value">+2.1 全属性</span></div><div class="stat-row"><span class="stat-row-label">移动速度</span><span class="stat-row-value">305</span></div><div class="stat-row"><span class="stat-row-label">转身速率</span><span class="stat-row-value">720</span></div><div class="stat-row"><span class="stat-row-label">攻击距离</span><span class="stat-row-value">500</span></div><div class="stat-row"><span class="stat-row-label">攻击力</span><span class="stat-row-value">33 - 39</span></div><div class="stat-row"><span class="stat-row-label">基础攻击间隔</span><span class="stat-row-value">1.7 秒</span></div><div class="stat-row"><span class="stat-row-label">护甲</span><span class="stat-row-value">0.8</span></div><div class="stat-row"><span class="stat-row-label">魔法护甲</span><span class="stat-row-value">5</span></div><div class="stat-row"><span class="stat-row-label">视野范围</span><span class="stat-row-value">1800 / 800</span></div><div class="stat-row"><span class="stat-row-label">难度</span><span class="stat-row-value">3.5 / 5</span></div></div><div class="spell-card"><div class="spell-card-head"><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-1.webp" alt="Smitten" class="spell-card-icon"/><div><h4 class="spell-card-name">Smitten<span class="slot-pill">Q</span></h4><div class="spell-card-stats"><span class="spell-stat"><span class="spell-stat-label">施法距离</span><span class="spell-stat-value">900</span></span><span class="spell-stat"><span class="spell-stat-label">作用半径</span><span class="spell-stat-value">400</span></span><span class="spell-stat"><span class="spell-stat-label">法力消耗</span><span class="spell-stat-value">95 / 105 / 115 / 125</span></span><span class="spell-stat"><span class="spell-stat-label">冷却时间</span><span class="spell-stat-value">18 秒</span></span></div></div></div><div class="spell-card-body"><p>以你的美貌征服半径 <span class="num">400</span> 范围内的敌方单位，使其造成的所有伤害降低 <span class="num">20 / 25 / 30 / 35%</span> ，持续 <span class="num">6.25 / 6.5 / 6.75 / 7 秒</span></p><div class="rework-block"><strong>基于原版重做。</strong> Smitten 原本是施法距离 1000 的单体减益技能，使一名英雄的伤害降低 26 / 34 / 42 / 50%，持续 10 / 12 / 14 / 16 秒。现在它变为区域效果：持续时间更短、效果更弱，但会作用于范围内的所有人。</div></div></div><div class="spell-card"><div class="spell-card-head"><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-2.webp" alt="Heartache" class="spell-card-icon"/><div><h4 class="spell-card-name">Heartache<span class="slot-pill">W</span></h4><div class="spell-card-stats"><span class="spell-stat"><span class="spell-stat-label">施法距离</span><span class="spell-stat-value">625</span></span><span class="spell-stat"><span class="spell-stat-label">法力消耗</span><span class="spell-stat-value">90 / 110 / 130 / 150</span></span><span class="spell-stat"><span class="spell-stat-label">冷却时间</span><span class="spell-stat-value">15 / 14 / 13 / 12 秒</span></span></div></div></div><div class="spell-card-body"><p>击碎一名敌方单位的心，造成<span class="num">75 / 150 / 225 / 300 点真实伤害</span> ，并为自己回复等量的生命值。</p></div></div><div class="spell-card"><div class="spell-card-head"><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-3.webp" alt="Mesmerize" class="spell-card-icon"/><div><h4 class="spell-card-name">Mesmerize<span class="slot-pill">E</span></h4><div class="spell-card-stats"><span class="spell-stat"><span class="spell-stat-label">施法距离</span><span class="spell-stat-value">530 / 570 / 610 / 650</span></span><span class="spell-stat"><span class="spell-stat-label">法力消耗</span><span class="spell-stat-value">130</span></span><span class="spell-stat"><span class="spell-stat-label">冷却时间</span><span class="spell-stat-value">15 秒</span></span></div></div></div><div class="spell-card-body"><p>催眠一个单位，使其<span class="num">沉睡 3 / 4 / 5 / 6 秒</span> ；若目标为敌人，还会使其<span class="num">每秒损失 30 点生命值</span> 。目标在沉睡的第 1 秒内处于无敌状态。</p><p>直接伤害会解除沉睡。若目标受到攻击，沉睡效果会转移到攻击者身上，持续 <span class="num">3 秒</span></p><p>Mesmerize 可以对自愿的友军施放，你也可以随时为自己驱散该效果。</p></div></div><div class="spell-card"><div class="spell-card-head"><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-4.webp" alt="Cursed Embrace" class="spell-card-icon"/><div><h4 class="spell-card-name">Cursed Embrace<span class="slot-pill">R</span></h4><div class="spell-card-stats"><span class="spell-stat"><span class="spell-stat-label">施法距离</span><span class="spell-stat-value">625</span></span><span class="spell-stat"><span class="spell-stat-label">引导距离</span><span class="spell-stat-value">725</span></span><span class="spell-stat"><span class="spell-stat-label">法力消耗</span><span class="spell-stat-value">150 / 250 / 350</span></span><span class="spell-stat"><span class="spell-stat-label">冷却时间</span><span class="spell-stat-value">100 / 85 / 70 秒</span></span></div></div></div><div class="spell-card-body"><p>对一名敌方单位持续引导以吸取其精华，最长 <span class="num">5 秒</span> ，期间使其眩晕并造成<span class="num">每秒 100 / 160 / 220 点魔法伤害</span> 。同时每秒吸取<span class="num">目标最大法力值的 5%</span>并转移给你。</p><div class="staff-block"><img src="https://gamestorage.juvio.com/items/2586/icon.webp" alt="Staff of the Master" class="staff-icon"/><strong>Staff of the Master - Cursed Grip:</strong> 不再需要引导，持续时间提升至 <span class="num">6 秒</span> ，冷却时间缩短至 <span class="num">85 / 70 / 55 秒</span> 。获得 <span class="num">1200</span> 的最大牵引距离；若你被眩晕或沉默，目标将被释放。</div></div></div></div></div></div></div><div class="patch-note-div w-100" id="avatars"><div class="patch-note-header"><h2>新皮肤</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-6/warforged-chipper-icon.webp" alt="Warforged Chipper" class="hero-icon-lg me-3"/><div><h3 class="mb-0" style="color:inherit"><span class="legendary-product-name">Warforged Chipper</span><span class="tier-pill" style="background:#ff7e2222;border:1px solid #ff7e22;color:#ff7e22">Legendary</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>1000</span></h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">The Chipper<!-- --> · 不可在市场交易</div></div></div><p class="feature-lead">Warforged Chipper 是一个全新的设计，它之所以诞生，是因为你们的呼声。chiprel 的木质框架不复存在：这一台由铆接的黄铜与青铜打造，穹顶状的机身架在活塞腿上，炮管向前伸出，矗立在满是废弃炮弹与燃烧攻城残骸的战场之中。它携带的每一件武器都为此重新打造。</p><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：皮肤展示：Warforged Chipper"><img src="https://i.ytimg.com/vi_webp/L4Srtd4iVv0/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="hero-stage-side"><ul class="plain-list"><li><strong>Rocket Barrage<!-- --> (<!-- -->Q<!-- -->):</strong> <!-- -->全新的火箭，拥有专属的尾迹与爆炸效果。</li><li><strong>Tar Toss<!-- --> (<!-- -->W<!-- -->):</strong> <!-- -->重做的投掷物与油池，投掷时还会拖出全新尾迹。</li><li><strong>Focus Buffer<!-- --> (<!-- -->E<!-- -->):</strong> <!-- -->全新的护盾模型，以及覆盖其上的特效。</li><li><strong>Sawblade Showdown<!-- --> (<!-- -->R<!-- -->):</strong> <!-- -->全面更换的锯刃，从手臂上的锯子到插在地面上的锯片，无一例外。</li><li>全新的模型与贴图，配有定制动画和专属技能图标。</li><li>完整的语音包：选中、个性台词、移动、攻击、法力不足、冷却中以及嘲讽语音。</li><li>专属的商城展示台、身体与行走特效，以及定制墓碑。</li></ul></div></div></div><div class="ability-grid"><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-1.webp" alt="Rocket Barrage"/>Rocket Barrage</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-2.webp" alt="Tar Toss"/>Tar Toss</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-3.webp" alt="Focus Buffer"/>Focus Buffer</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/warforged-chipper-ability-4.webp" alt="Sawblade Showdown"/>Sawblade Showdown</figcaption></figure></div><figure class="attacks-clip"><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/warforged-chipper-attacks.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>普通攻击</figcaption></figure></div><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-6/headmistress-icon.webp" alt="Headmistress" class="hero-icon-lg me-3"/><div><h3 class="mb-0" style="color:inherit"><span class="epic-text">Headmistress</span><span class="tier-pill" style="background:#b34cff22;border:1px solid #b34cff;color:#b34cff">Epic</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>600</span></h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Succubus<!-- --> · 不可在市场交易</div></div></div><p class="feature-lead">对纪律有着独到见解的 Succubus。这位恶魔登上讲台，整套技能也用粉笔、墨水和纸张重新演绎。</p><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/headmistress.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="hero-stage-side"><ul class="plain-list"><li><strong>Smitten<!-- --> (<!-- -->Q<!-- -->):</strong> <!-- -->全新的施法效果，以及每个被波及者身上的全新印记。</li><li><strong>Heartache<!-- --> (<!-- -->W<!-- -->):</strong> <!-- -->全新的命中效果，目标身上还有专属的显形效果。</li><li><strong>Mesmerize<!-- --> (<!-- -->E<!-- -->):</strong> <!-- -->为沉睡效果及其转移的瞬间打造了全新表现。</li><li><strong>Cursed Embrace<!-- --> (<!-- -->R<!-- -->):</strong> <!-- -->全新的禁锢与吸取效果，并带有专属的 Staff of the Master 版本。</li><li>全新的模型与贴图，配有定制动画和重做的攻击弹道。</li><li>完整的语音包：选中、个性台词、移动、攻击、法力不足、冷却中以及嘲讽语音。</li><li>专属的商城展示台，以及定制的死亡与墓碑效果。</li></ul></div></div></div><div class="ability-grid"><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/headmistress-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-1.webp" alt="Smitten"/>Smitten</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/headmistress-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-2.webp" alt="Heartache"/>Heartache</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/headmistress-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-3.webp" alt="Mesmerize"/>Mesmerize</figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-6/headmistress-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-6/succubus-ability-4.webp" alt="Cursed Embrace"/>Cursed Embrace</figcaption></figure></div></div></div></div></div></div><div class="patch-note-div w-100" id="hero-fixes"><div class="patch-note-header"><h2>英雄修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/532/icon.webp" alt="The Chipper" class="hero-balance-icon"/><h4 class="balance-hero-name">The Chipper<span class="fix-pill fix-pill-visual">视觉</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Rocket Barrage 重新拥有施法动画.</span> <!-- -->此前该技能根本没有指定任何动画，所以 Chipper 开火时纹丝不动。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">调整了模型和特效的缩放比例，让他的特效正确贴合在机甲上。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/391/icon.webp" alt="Karnak (Amun-Ra)" class="hero-balance-icon"/><h4 class="balance-hero-name">Karnak (Amun-Ra)<span class="fix-pill fix-pill-visual">视觉</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">头顶挂点骨骼在他所有动画中的朝向都不正确，导致挂在他头顶上方的所有东西位置都不对。现已在所有动画片段中修复。</span></div></div></div><div class="fix-subsection"><h3>幻象</h3><p>在本身就是蓝色或紫色的皮肤上（例如 Twin Solstice），幻象很难与真身区分开来。现在所有英雄的幻象都能正确显示。</p></div></div></div></div></div><div class="patch-note-div w-100" id="audio"><div class="patch-note-header"><h2>音效</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>Legion 泉水重新有声音了。</strong> 它的治疗音效和待机音效很久以前就丢失了，从那以后一直悄无声息。现在两者都已恢复。</li><li>修复了以下内容的多处音效问题： <strong>Master of Arms</strong>, <strong>Ward of Sight</strong> (Halloween 与 Owl Totem), <strong>8-Bit Teleportation Stone</strong>, <strong>Gunblade</strong> 以及嘲讽动作 <strong>Christmas Present</strong> 和 <strong>Firecracker</strong></li><li>修复了 <strong>Kane</strong> 被游戏播报员播报为 &quot;an Enemy Hero&quot; 的问题。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="rendering"><div class="patch-note-header"><h2>水面、天空与渲染</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>水面泡沫的光照恢复正常。</strong> 泡沫材质从诞生那天起，就一直用拼错的属性名去调用法线贴图，引擎因此悄悄丢弃了它，并用无效数据计算泡沫的光照。现在河流和湖泊的泡沫会正确响应方向光并带有镜面反射，不再显得平淡单调。</li><li><strong>天空现在可以在两个方向上流动。</strong> 天空的扭曲层一直从一个通道中解码水平分量，而该通道在 98% 的纹理范围内都是满饱和的，因此整个扭曲效果只有垂直方向。现在两个轴向都已正常工作。</li><li><strong>模型面板</strong>不再在使用 alpha 测试的美术素材周围显示亮边。</li><li>模型中错误的动画片段引用不再导致整个模型被替换为占位模型。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="store"><div class="patch-note-header"><h2>商店与 Jade</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">客户端内的 Jade 商店已重做，采用与官网相同的分档货架，两边终于保持一致。共有五档：$5、$20、$50、$100 和 $250，每一档都有自己的热度色调，从底部的冷铁色一路过渡到顶部的品红色。</p><figure class="shot-single"><img src="/hon-content/media/img/patch-0-12-6/jade-rack.webp" alt="重做后的客户端内 Jade 商店"/><figcaption>客户端内的 Jade 商店</figcaption></figure><ul class="plain-list"><li><strong>Xsolla 支付现已可在客户端内使用。</strong> 以前从来都用不了：客户端向服务器请求嵌入式支付，随后却尝试打开一个服务器根本不会发送的支付链接，结果只能提示无法发起支付。</li><li><strong>银行卡支付不再提供面板无法使用的支付方式。</strong> 支付表单之前会列出 Klarna、iDEAL、Amazon Pay 和 Cash App，而这些方式都需要跳转到完整页面，游戏内面板无法完成跳转。现在只会显示可以在面板内直接完成的支付方式。</li><li><strong>现在可以在支付表单中输入内容了。</strong> 之前按键输入没有被传递到支付服务商的页面框架中。</li><li>现在无论以何种方式离开商店，你的 Jade 余额都会刷新，而不仅限于在商店内发起购买之后。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="performance"><div class="patch-note-header"><h2>性能与内存</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>着色器在游戏发布前就已构建完成</h3><p>游戏中的每一个视觉效果，都必须先针对你的显卡构建好才能绘制。此前，游戏会在你的电脑上、在首次需要某个效果时才进行这项工作，这就是为什么每次启动后的第一局加载那么久，而且之后还可能卡顿一段时间，直到构建追上进度。</p><p>现在这项工作会提前完成并随游戏一起发布，在你点击开始之前就已全部就绪。加载速度因此大幅提升。</p></div><div class="fix-subsection"><h3>客户端内存占用大幅降低</h3><p>以前一进入主菜单，游戏就会下载商店中的所有图片，并在本次会话剩余时间里一直保留。在游戏占用的内存中，约有 <span class="num">1.7 GB</span> 都花在了这里，无论你有没有打开过商店。</p><p>现在商店图片只会在真正显示在屏幕上时才加载，占用控制在设定的额度之内，并在你离开后释放。图片格式也比以前更小。</p></div><div class="fix-subsection"><h3>每次启动后的第一局</h3><ul class="plain-list"><li><strong>地图之前会被加载两次。</strong> 游戏会先完整加载地图，在连接过程中将其丢弃，然后再重新加载一遍。</li><li><strong>首次加载地图时会丢弃已完成的工作。</strong> 一个错误的默认值导致游戏在启动时已完成的准备工作被丢弃并重做，每次会话开始时都会因此浪费约 <span class="num">1.8 秒</span> 。</li><li>更多加载工作会在你还停留在菜单时提前完成，而不是在你需要的那一刻集中进行。</li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="patching"><div class="patch-note-header"><h2>更新</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>更新只写入有改动的内容</h3><p>以前打补丁时，改写的游戏内容远远超出了实际需要。修改靠前位置的一个文件，就可能需要重写其后的几乎所有内容，连没有改动的文件也不例外。这就是为什么有些补丁几秒钟就下载完了，硬盘却在之后很长时间里依然忙个不停。</p><p>现在补丁只会写入真正有改动的部分。小补丁又变回小补丁了。</p><p>为此需要一次较大的更新。本次补丁大小约为 <span class="num">900 MB</span> ，因为游戏文件需要先整理一次顺序，新机制才能接管。在此之后，补丁大小将恢复为其实际内容的大小。</p></div><div class="fix-subsection"><h3>美术资源不再重复压缩</h3><p>纹理、音效等文件本身就是压缩过的。游戏却还要在此基础上再压缩一次，这几乎省不了多少空间，反而每次加载都要多花时间，因为每个文件都得先再解压一遍才能使用。</p><p>现在这些文件按原样存储，游戏可以直接从文件中读取。加载更快，过程中占用的内存更少，也为今后的补丁中将纹理直接交给显卡铺平了道路。</p></div></div></div></div></div><div class="patch-note-div w-100" id="servers"><div class="patch-note-header"><h2>服务器与对局稳定性</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>加载较慢的玩家将获得更多时间。</strong> 在开始前就被取消的对局中，大约一半是因为倒计时结束时还有一名玩家没加载完。现在，明显仍在加载进度中的玩家会获得额外时间，最多一分钟。真正掉线的玩家则不会获得额外时间，因此有玩家卡住的对局仍会按原定时间结束。</li><li>修复了大厅错误会直接导致你断开连接而未被正确处理的问题。</li></ul></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.12.6","pages":[457],"inline":{"gamedata:entities":{"heroes":{"Hero_AmunRa":{"id":391,"name":"Hero_AmunRa","translatedName":"Amun-Ra","iconUrl":"https://gamestorage.juvio.com/heroes/391/icon.webp","primaryAttribute":0,"raw":{}},"Hero_Chipper":{"id":532,"name":"Hero_Chipper","translatedName":"The Chipper","iconUrl":"https://gamestorage.juvio.com/heroes/532/icon.webp","primaryAttribute":2,"raw":{}}},"abilities":{},"items":{}},"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

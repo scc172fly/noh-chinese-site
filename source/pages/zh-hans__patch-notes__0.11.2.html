@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.11.2 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.11.2 版本更新，2026年6月12日：实验性 HDR、更智能的单位选择、Alpha Myrmidon 动态皮肤、World Cup Collection，以及多语言官网。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.11.2 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.11.2 版本更新，2026年6月12日：实验性 HDR、更智能的单位选择、Alpha Myrmidon 动态皮肤、World Cup Collection，以及多语言官网。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-11-2/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.11.2 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-06-12" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.2" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.2" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.11.2" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.11.2" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.11.2 版本更新日志","description":"Heroes of Newerth 0.11.2 版本更新，2026年6月12日：实验性 HDR、更智能的单位选择、Alpha Myrmidon 动态皮肤、World Cup Collection，以及多语言官网。","datePublished":"2026-06-12","dateModified":"2026-06-12","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-11-2/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.11.2","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.11.2","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.11.2"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/patch-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/hdr-showcase-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/hdr-showcase-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/hdr-showcase-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/smart-unit-selection-friendly.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/smart-unit-selection-enemy.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/smart-cursor-before.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/smart-cursor-after.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/hero-selection-before.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/hero-selection-after.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/1653/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/2087/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/wolf-commander.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/regeneration-powerup.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-base-lv6.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-base-lv11.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ult-lv6.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ult-lv11.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/myrmidon-item-elder-parasite.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2409/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2276/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2374/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2605/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2564/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2476/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2384/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/worldcup-teleport.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/worldcup-announcer.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-2/website-translation.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.11.2" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.11.2" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.11.2" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.11.2" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.11.2" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.11.2" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.11.2" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.11.2" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.11.2" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.11.2" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.11.2" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.11.2" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.11.2" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.11.2" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.11.2" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.11.2" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.11.2" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.11.2" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.11.2" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.11.2" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.11.2" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.11.2" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.11.2" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.11.2" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.11.2" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.11.2" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.11.2" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.11.2" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.11.2" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.11.2" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.11.2" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.11.2" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.11.2" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.11.2" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.11.2" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.11.2" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.11.2" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.11.2" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.11.2" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.11.2" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.11.2" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.11.2" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.11.2" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.11.2" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.11.2" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.11.2" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.11.2" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.11.2" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.11.2" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.11.2" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.11.2" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.11.2" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.11.2" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.11.2" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #f4f4f4;
+            font-weight: 700;
+          }
+          .unit-fix-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-top: 1rem;
+          }
+          .unit-fix-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .unit-fix-head {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.15rem;
+          }
+          .unit-fix-tag {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #9aa0a6;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 999px;
+            padding: 0.1rem 0.55rem;
+          }
+          .option-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1rem 1.15rem;
+            margin-top: 1rem;
+          }
+          .option-card h4 {
+            margin-bottom: 0.25rem;
+          }
+          .option-meta {
+            font-size: 0.8rem;
+            color: #5efe57;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+          }
+          .option-tip {
+            border-left: 3px solid rgba(94, 254, 87, 0.5);
+            padding-left: 0.85rem;
+            color: #c9c9c9;
+            font-style: italic;
+            margin: 0.6rem 0 0.85rem;
+          }
+          .case-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+          }
+          .case-table th,
+          .case-table td {
+            text-align: left;
+            padding: 0.5rem 0.65rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            vertical-align: top;
+          }
+          .case-table th {
+            color: #aaa;
+            font-weight: 600;
+          }
+          .case-before { color: #ff8b84; }
+          .case-after { color: #7ee787; }
+          .sus-image-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1rem 0 0;
+          }
+          .sus-image-pair figure {
+            margin: 0;
+          }
+          .sus-image-pair img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            display: block;
+          }
+          .sus-image-pair figcaption {
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            color: #aaa;
+            text-align: center;
+          }
+          @media (max-width: 768px) {
+            .sus-image-pair { grid-template-columns: 1fr; }
+          }
+          .ba-block {
+            margin-top: 1.1rem;
+          }
+          .ba-block .sus-image-pair {
+            margin-top: 0.5rem;
+          }
+          .ba-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #e6e6e6;
+          }
+          .ba-tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            border-radius: 999px;
+            padding: 0.08rem 0.5rem;
+            margin-right: 0.4rem;
+          }
+          .ba-before {
+            color: #ff8b84;
+            background: rgba(255, 139, 132, 0.12);
+            border: 1px solid rgba(255, 139, 132, 0.5);
+          }
+          .ba-after {
+            color: #7ee787;
+            background: rgba(126, 231, 135, 0.12);
+            border: 1px solid rgba(126, 231, 135, 0.5);
+          }
+          .hdr-gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin: 1rem 0 0.5rem;
+          }
+          .hdr-gallery img {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            display: block;
+          }
+          @media (max-width: 768px) {
+            .hdr-gallery { grid-template-columns: 1fr; }
+          }
+          .gallery-caption {
+            font-size: 0.82rem;
+            color: #9aa0a6;
+            font-style: italic;
+            text-align: center;
+            margin: 0;
+          }
+          .experimental-pill {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #ffcf5e;
+            background: rgba(255, 207, 94, 0.12);
+            border: 1px solid rgba(255, 207, 94, 0.55);
+            border-radius: 999px;
+            padding: 0.12rem 0.6rem;
+            vertical-align: middle;
+            margin-left: 0.6rem;
+          }
+          .hdr-controls {
+            list-style: none;
+            padding: 0;
+            margin: 0.5rem 0 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 0.4rem 1.25rem;
+          }
+          .hdr-controls li {
+            font-size: 0.88rem;
+            padding-left: 0.9rem;
+            position: relative;
+          }
+          .hdr-controls li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.55em;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #5ea0ff;
+          }
+          .hdr-controls li strong { color: #cfe0ff; }
+          .translation-section {
+            display: flex;
+            align-items: center;
+            gap: 1.75rem;
+          }
+          .translation-section .translation-shot {
+            width: 300px;
+            max-width: 40%;
+            flex-shrink: 0;
+          }
+          .translation-section .translation-shot img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+            display: block;
+          }
+          @media (max-width: 768px) {
+            .translation-section {
+              flex-direction: column;
+              align-items: stretch;
+            }
+            .translation-section .translation-shot {
+              width: 100%;
+              max-width: 320px;
+              margin: 0 auto;
+            }
+          }
+          .cosmetic-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.25rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1.15rem 1.25rem;
+            margin-top: 1rem;
+          }
+          .dpp-showcase {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1.25rem;
+            margin-top: 1rem;
+          }
+          .dpp-showcase .dpp-video {
+            width: 260px;
+            max-width: 42%;
+            aspect-ratio: 512 / 732;
+            flex-shrink: 0;
+            border-radius: 10px;
+            border: 2px solid #ff7e22;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.55);
+            background: #000;
+            display: block;
+          }
+          @media (max-width: 768px) {
+            .dpp-showcase {
+              flex-direction: column;
+              align-items: stretch;
+            }
+            .dpp-showcase .dpp-video {
+              width: 100%;
+              max-width: 280px;
+              margin: 0 auto;
+            }
+          }
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-top: 1rem;
+          }
+          .ability-grid figure {
+            margin: 0;
+          }
+          .ability-grid video {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 126, 34, 0.6);
+            background: #000;
+            display: block;
+          }
+          .ability-grid figcaption {
+            margin-top: 0.35rem;
+            font-size: 0.78rem;
+            color: #aaa;
+            text-align: center;
+          }
+          @media (max-width: 480px) {
+            .ability-grid { grid-template-columns: 1fr; }
+          }
+          .item-tryon {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 0.85rem;
+            padding: 1.15rem;
+            background:
+              radial-gradient(120% 80% at 0% 0%, rgba(255, 126, 34, 0.10), transparent 60%),
+              rgba(255, 255, 255, 0.035);
+            border: 1px solid rgba(255, 126, 34, 0.28);
+            border-radius: 14px;
+          }
+          .item-tryon-preview {
+            position: relative;
+            width: 340px;
+            max-width: 50%;
+            flex-shrink: 0;
+          }
+          .item-tryon-preview img {
+            width: 100%;
+            aspect-ratio: 776 / 1164;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 126, 34, 0.55);
+            box-shadow: 0 8px 26px rgba(0, 0, 0, 0.6);
+            background: #0c0c0e;
+            display: block;
+          }
+          .item-tryon-controls {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+          }
+          .tryon-eyebrow {
+            font-size: 0.68rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #9aa0a6;
+            margin: 0 0 0.45rem;
+          }
+          .tryon-active {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            padding-bottom: 0.9rem;
+            margin-bottom: 0.9rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+          }
+          .tryon-active img,
+          .tryon-active .item-icon-fallback {
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 126, 34, 0.6);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .tryon-active-name {
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.15;
+          }
+          .tryon-active-sub {
+            font-size: 0.78rem;
+            color: #9aa0a6;
+          }
+          .item-tiles {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+            gap: 0.5rem;
+          }
+          .item-tile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.5rem 0.3rem;
+            border-radius: 9px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+          }
+          .item-tile:hover {
+            background: rgba(255, 126, 34, 0.12);
+            border-color: rgba(255, 126, 34, 0.5);
+            transform: translateY(-2px);
+          }
+          .item-tile.is-active {
+            background: rgba(255, 126, 34, 0.16);
+            border-color: #ff7e22;
+            box-shadow: 0 0 12px rgba(255, 126, 34, 0.45);
+          }
+          .item-tile img,
+          .item-tile .item-icon-fallback {
+            width: 42px;
+            height: 42px;
+            border-radius: 6px;
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .item-tile span {
+            font-size: 0.66rem;
+            line-height: 1.12;
+            text-align: center;
+            color: #c5c9ce;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          }
+          .item-tile.is-active span { color: #fff; }
+          @media (max-width: 640px) {
+            .item-tryon { flex-direction: column; padding: 1rem; }
+            .item-tryon-preview { width: 100%; max-width: 320px; margin: 0 auto; }
+            .item-tiles { grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); }
+          }
+          .myr-spotlight {
+            margin-top: 1.25rem;
+          }
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin-top: 0.6rem;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+          .forms-subhead {
+            margin: 1.5rem 0 0;
+            font-size: 1rem;
+            color: #ffd06b;
+          }
+          .evo-matrix {
+            display: grid;
+            grid-template-columns: 1fr 76px 1fr;
+            grid-template-rows: auto 52px auto;
+            gap: 0.5rem;
+            align-items: center;
+            margin-top: 0.85rem;
+          }
+          .evo-cell figure { margin: 0; }
+          .evo-cell img {
+            width: 100%;
+            aspect-ratio: 848 / 1187;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 126, 34, 0.55);
+            display: block;
+          }
+          .evo-cell figcaption {
+            margin-top: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            font-size: 0.82rem;
+          }
+          .evo-cell .form-level {
+            font-weight: 700;
+            font-size: 0.7rem;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            color: #ffd06b;
+            background: rgba(255, 208, 107, 0.12);
+            border: 1px solid rgba(255, 208, 107, 0.45);
+            border-radius: 999px;
+            padding: 0.08rem 0.55rem;
+          }
+          .evo-cell .form-kind {
+            font-weight: 700;
+            letter-spacing: 0.02em;
+          }
+          .evo-cell .form-kind.is-base {
+            color: #d7dbe0;
+          }
+          .evo-cell .form-kind.is-ultimate {
+            background: linear-gradient(90deg, #ff5e57, #ffd06b, #5efe57, #3aa6ff, #b34cff, #ff5e57);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          .evo-arrow {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.2rem;
+            color: #ff9d4d;
+            align-self: stretch;
+          }
+          .evo-arrow i { font-size: 1.35rem; line-height: 1; }
+          .evo-arrow span {
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #9aa0a6;
+            text-align: center;
+            line-height: 1.15;
+          }
+          .evo-arrow.is-horizontal { margin-bottom: 1.6rem; }
+          .evo-center {
+            align-self: stretch;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          .evo-center span {
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #ff7e22;
+            border: 1px solid rgba(255, 126, 34, 0.5);
+            border-radius: 999px;
+            padding: 0.1rem 0.5rem;
+            text-align: center;
+            white-space: nowrap;
+          }
+          @media (max-width: 600px) {
+            .evo-matrix { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; }
+            .evo-arrow, .evo-center { display: none; }
+          }
+          .cosmetic-icon {
+            width: 88px;
+            height: 88px;
+            border-radius: 8px;
+            border: 2px solid #ff7e22;
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1rem;
+          }
+          @media (max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+          }
+          .product-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1rem 1.1rem;
+          }
+          .product-card img {
+            width: 72px;
+            height: 72px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .product-card h4 {
+            margin: 0 0 0.35rem;
+            font-size: 1.05rem;
+          }
+          .product-card p {
+            margin: 0;
+            font-size: 0.9rem;
+          }
+          .wc-subhead {
+            margin: 1.75rem 0 0;
+            font-size: 1.1rem;
+            color: #ffd06b;
+          }
+          .product-card.is-stacked {
+            flex-direction: column;
+          }
+          .tp-preview-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 0.85rem;
+            width: 100%;
+          }
+          .tp-preview-pair figure {
+            margin: 0;
+          }
+          .tp-preview-pair video {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            border-radius: 10px;
+            border: 2px solid #ff7e22;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+            background: #000;
+            display: block;
+          }
+          .tp-preview-pair figcaption {
+            margin-top: 0.4rem;
+            font-size: 0.82rem;
+            color: #aaa;
+            text-align: center;
+          }
+          @media (max-width: 768px) {
+            .tp-preview-pair { grid-template-columns: 1fr; }
+          }
+          .announcer-player {
+            position: relative;
+            width: 100%;
+            max-width: 480px;
+            margin: 1rem auto 0;
+          }
+          .announcer-video {
+            width: 100%;
+            aspect-ratio: 390 / 208;
+            border-radius: 10px;
+            border: 2px solid #ff7e22;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+            background: #000;
+            display: block;
+          }
+          .announcer-mute {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.15s ease;
+          }
+          .announcer-mute:hover { background: rgba(255, 126, 34, 0.85); }
+          .announcer-buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.6rem;
+            max-width: 480px;
+            margin: 0.85rem auto 0;
+          }
+          .announcer-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            padding: 0.45rem 0.5rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #ffd9b0;
+            background: rgba(255, 126, 34, 0.1);
+            border: 1px solid rgba(255, 126, 34, 0.45);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+          }
+          .announcer-btn:hover {
+            background: rgba(255, 126, 34, 0.22);
+            border-color: #ff7e22;
+            color: #fff;
+            transform: translateY(-1px);
+          }
+          .announcer-btn.is-active {
+            background: linear-gradient(135deg, #ff7e22, #ffb347);
+            border-color: #ff7e22;
+            color: #1a1205;
+            box-shadow: 0 3px 10px rgba(255, 126, 34, 0.4);
+          }
+          .announcer-btn i { font-size: 0.9rem; }
+          @media (max-width: 600px) {
+            .announcer-buttons { grid-template-columns: repeat(2, 1fr); }
+          }
+          .legendary-product-name {
+            background: linear-gradient(90deg, #ff7e22, #ffd06b, #ff7e22);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          @keyframes legendaryGlow {
+            to { background-position: 200% center; }
+          }
+          .tier-pill {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 999px;
+            padding: 0.12rem 0.6rem;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+          }
+          .rainbow-text {
+            background: linear-gradient(90deg, #ff5e57, #ffd06b, #5efe57, #3aa6ff, #b34cff, #ff5e57);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-11-2/patch-icon.webp" alt="0.11.2 版本补丁图标" class="patch-header-img box-shadow mb-4" style="max-width:650px;aspect-ratio:auto"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">0.11.2 版本更新说明</h1><h5 class="fst-italic">实验性 HDR、更智能的目标选择，以及 Alpha Myrmidon 皮肤</h5><h6>2026 年 6 月 12 日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>HDR 显示支持<span class="experimental-pill">实验性</span></h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p>Heroes of Newerth 现在可以在支持 HDR 的显示器上输出真正的 <strong>High Dynamic Range</strong> 信号。渲染器以 float16 绘制场景，并针对你的显示器进行色调映射，因此明亮的高光（技能特效、爆炸、阳光照耀的地形）能保持冲击力，而不会被截断成一片死白。新增的 <strong>HDR</strong> 设置分区位于 <strong>Options → Graphics</strong></p><p style="color:#ffcf5e;font-style:italic">这是 HDR 渲染管线的首个实验性版本。该功能默认关闭，且需要先在 Windows 中开启 HDR。如果画面看起来不对劲，你可以随时切换输出模式或将其关闭；关闭 HDR 后，游戏的渲染效果与之前完全一致。</p><div class="hdr-gallery"><img src="/hon-content/media/img/patch-0-11-2/hdr-showcase-1.webp" alt="游戏内 HDR 团战画面"/><img src="/hon-content/media/img/patch-0-11-2/hdr-showcase-2.webp" alt="游戏内 HDR 技能高光"/><img src="/hon-content/media/img/patch-0-11-2/hdr-showcase-3.webp" alt="游戏内 HDR 夜间遭遇战"/></div><p class="gallery-caption">技能特效、火焰和夜间地形的高光更亮，色彩更丰富。（游戏内截图；在 HDR 显示器上观看动态画面效果最佳。）</p><div class="option-card"><h4>快速上手</h4><ul class="mb-0"><li>在 Windows 显示设置中开启 <strong>HDR</strong> 。如果显示器支持，还请切换为 <strong>10 位或 12 位色深</strong>，以获得最佳效果。</li><li>在游戏中打开 <strong>Options → Graphics → HDR</strong> ，然后开启 <strong>HDR Output</strong></li><li>将 <strong>Peak Brightness</strong> 设为显示器标称的峰值尼特值，并调整 <strong>Paper White</strong> 直到 HUD 看起来舒适为止。</li><li>选择 <strong>HDR Mode</strong>：在兼容的显示器上， <strong>HDR10 (PQ)</strong> 效果最佳；只有在颜色看起来不对时，才切换到 <strong>scRGB</strong> （兼容性最好的选项）。</li></ul></div><div class="option-card"><h4>调校选项</h4><p class="mb-1" style="font-size:0.88rem;color:#aaa">HDR 面板提供完整的调色和色调映射流程，让你随心调出想要的画面风格：</p><ul class="hdr-controls"><li><strong>HDR Mode</strong> ：scRGB 或 HDR10 (PQ)</li><li><strong>Paper White / Peak Brightness</strong> （尼特）</li><li><strong>Tonemapping</strong> - Filmic / Clamp / Reinhard</li><li><strong>Exposure</strong></li><li><strong>Contrast</strong> 和 <strong>Saturation</strong></li><li><strong>Highlight Boost</strong> 和 <strong>Rolloff</strong></li><li><strong>Black Point</strong> 和 <strong>Colour Vividness</strong></li><li>开关： <strong>Tonemap UI</strong></li></ul></div><div class="option-card"><h4>标准显示器（SDR）上的 Scene Grading</h4><div class="option-meta">Options → Graphics → HDR · 默认关闭</div><p>没有 HDR 显示器？新的 <strong>Scene Grading (SDR)</strong> 开关可以在标准显示器上运行同一套对比度、饱和度、黑位和色调映射流程，无需 HDR 硬件也能让游戏画面更有冲击力、色彩更丰富。</p><p class="option-tip mb-0" style="border-left-color:rgba(255, 207, 94, 0.6);color:#ffcf5e">注意：SDR Scene Grading 是一个创作工具，而不是一键预设；默认数值不一定适合所有显示器。你可能需要花点时间调整 Contrast、Saturation 和 Black Point，才能调出满意的效果。</p></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>游戏玩法与操作</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h3>Smart Unit Selection</h3><p>本次更新同时带来两项相关的目标选择改进。</p><div class="option-card"><h4>1. 点击穿透无效目标 <span style="font-size:0.8rem;color:#9aa0a6">（始终开启）</span></h4><p>技能、物品和攻击点击现在会<em>穿透</em>该操作无法合法选为目标的任何单位。挡在你目标前面的单位不再阻挡点击；检测会穿过它到达有效目标，或到达其后方的地面。只有在确实没有有效目标时，才会显示“无效目标”（Red X）光标。</p><p class="mb-0">此外还带来了一系列更智能的目标选择行为：按技能区分的目标优先级、神符/装置的悬停优先级、会忽略自身英雄的地面目标施法，以及瞄准无法攻击的对象时自动转为攻击移动的攻击指令。</p><table class="case-table"><thead><tr><th style="width:46%">情形</th><th>之前</th><th>现在</th></tr></thead><tbody><tr><td>对站在 3–4 个己方单位后面的敌人使用吸取</td><td class="case-before">被阻挡</td><td class="case-after">命中敌人</td></tr><tr><td>为站在敌方英雄身后的队友施加护盾</td><td class="case-before">锁定敌人（Red X）</td><td class="case-after">选中队友</td></tr><tr><td>对自己脚下使用地面目标物品</td><td class="case-before">“无效单位”</td><td class="case-after">以地面为目标</td></tr><tr><td>在自身英雄所站位置进行攻击点击</td><td class="case-before">指令被丢弃</td><td class="case-after">攻击移动 / 攻击下方的单位</td></tr><tr><td>屏幕上两个单位重叠</td><td class="case-before">前面那个（离镜头最近）</td><td class="case-after">光标所指的那个</td></tr></tbody></table><div class="sus-image-pair"><figure><img src="/hon-content/media/img/patch-0-11-2/smart-unit-selection-friendly.webp" alt="穿过敌方单位施放友方技能"/><figcaption>施放友方技能：施法会穿透到你的队友身上，而不是锁定挡在上面的敌人。</figcaption></figure><figure><img src="/hon-content/media/img/patch-0-11-2/smart-unit-selection-enemy.webp" alt="穿过己方单位施放攻击技能"/><figcaption>施放攻击技能：施法能命中你己方单位身后的敌人。</figcaption></figure></div></div><div class="option-card"><h4>2. “Smart Unit Selection” 选项</h4><div class="option-meta">Options → Control · 默认开启</div><p class="option-tip">选中离光标最近的单位，而不是离镜头最近的单位，并让单位更容易被点中，尤其是在单位脚下附近。</p><p class="mb-0">启用后，悬停会选中<strong>屏幕上</strong>离光标最近的有效单位，而不是离<strong>镜头</strong>最近的单位；同时会围绕光标下方的地面点收集候选单位，因此选择不再被单位脚下的地形截断。它会正确忽略尸体和其他不可选中的单位，确保高亮始终与你实际能点击的对象一致。该开关只控制离光标最近的选择方式，点击穿透始终开启。</p><div class="ba-block"><div class="ba-title">悬停选中离光标最近的单位</div><div class="sus-image-pair"><figure><img src="/hon-content/media/img/patch-0-11-2/smart-cursor-before.webp" alt="启用 Smart Unit Selection 之前的光标选择"/><figcaption><span class="ba-tag ba-before">之前</span> 吸附到离镜头最近的单位</figcaption></figure><figure><img src="/hon-content/media/img/patch-0-11-2/smart-cursor-after.webp" alt="启用 Smart Unit Selection 之后的光标选择"/><figcaption><span class="ba-tag ba-after">之后</span> 选中光标下方的单位</figcaption></figure></div></div><div class="ba-block"><div class="ba-title">单位脚下附近更容易点中</div><div class="sus-image-pair"><figure><img src="/hon-content/media/img/patch-0-11-2/hero-selection-before.webp" alt="启用 Smart Unit Selection 之前的英雄选择"/><figcaption><span class="ba-tag ba-before">之前</span> 英雄脚下的地形挡住了点击</figcaption></figure><figure><img src="/hon-content/media/img/patch-0-11-2/hero-selection-after.webp" alt="启用 Smart Unit Selection 之后的英雄选择"/><figcaption><span class="ba-tag ba-after">之后</span> 能稳定选中英雄</figcaption></figure></div></div></div><h3 class="mt-4">后台运行时禁用输入</h3><div class="option-card"><div class="option-meta">Options → Controls → Camera · 默认开启</div><p class="option-tip">启用后，游戏在后台运行时光标仍可移动，但会禁用屏幕边缘镜头平移，悬停在 UI 元素上也不会高亮或播放音效。</p><p class="mb-0">新增的复选框位于 <em>Screen Edge Scroll</em> 正下方。开启时（默认），处于后台的客户端将不再响应鼠标：不会在屏幕边缘平移镜头，不会高亮 HUD/菜单按钮，其他窗口获得焦点时也不会播放悬停音效。光标仍可自由移动，因此点击回到游戏窗口的操作与之前完全一致。关闭此选项即可恢复旧的行为。</p></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>英雄与单位修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="unit-fix-row"><img src="https://gamestorage.juvio.com/heroes/1653/icon.webp" alt="Puppet Master" class="unit-fix-icon"/><div><div class="unit-fix-head"><span class="fw-bold">Puppet Master</span><span class="unit-fix-tag">Freakshow 皮肤</span></div><p class="mb-0">恢复了<!-- --> <strong>Puppeteer&#x27;s Hold<!-- --> (Q)</strong> <!-- -->在 <strong>Freakshow</strong> 皮肤上的专属木偶丝线光束。该特效此前失去了关联，回退成了英雄原版的丝线；现在会重新播放正确的 Freakshow 光束，施法音效和道具特效也都已恢复。</p></div></div><div class="unit-fix-row"><img src="https://gamestorage.juvio.com/heroes/2087/icon.webp" alt="Valkyrie" class="unit-fix-icon"/><div><div class="unit-fix-head"><span class="fw-bold">Valkyrie</span><span class="unit-fix-tag">Azrael 皮肤</span></div><p class="mb-0">修复了 <strong>Valkyrie&#x27;s Prism (R)</strong> 在 <strong>Azrael</strong> <!-- -->皮肤上的特效，现在可在使用顶点色的模型上正确渲染。此前该特效在这些模型上无法正常显示。</p></div></div><div class="unit-fix-row"><img src="/hon-content/media/img/patch-0-11-2/wolf-commander.webp" alt="Wolf Commander" class="unit-fix-icon"/><div><div class="unit-fix-head"><span class="fw-bold">Wolf Commander</span><span class="unit-fix-tag">中立</span></div><p class="mb-0">修复了 Wolf Commander 野怪营地首领损坏的普通攻击动画。它约有一半的挥击引用了重制时丢失的动画，导致攻击动作明显异常；现在每次挥击都能流畅播放，同时保留了原有的多样化音效。</p></div></div><div class="unit-fix-row"><img src="/hon-content/media/img/patch-0-11-2/regeneration-powerup.webp" alt="Regeneration Powerup" class="unit-fix-icon"/><div><div class="unit-fix-head"><span class="fw-bold">Regeneration Powerup</span><span class="unit-fix-tag">神符</span></div><p class="mb-0">Regeneration 神符不会再让受影响的英雄笼罩在过亮、过曝的绿色中。光环现在使用更柔和、混合正确的色调。</p></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>全新外观内容</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="dpp-showcase"><video class="dpp-video" src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon.webm" autoPlay="" loop="" muted="" playsInline="" poster="https://gamestorage.juvio.com/heroes/1417/icon.webp"></video><div><h3 class="mb-1"><span class="legendary-product-name">Alpha Myrmidon</span><span class="tier-pill"><span class="rainbow-text">动态皮肤</span></span></h3><p>专为 <strong>Myrmidon</strong> 打造的全新掠食者造型。这款会进化的皮肤会随着这位顶级猎手的力量成长而变形，在 6 级和 11 级时形态进阶，并随着大招的不同状态再次变化。附带专属商店展台和定制技能特效。</p><p class="mb-0">不只是换色： <strong>五款独特头像图标</strong> ，分别为基础形态的初始、6 级和 11 级头像，以及两款大招形态头像，此外还有<!-- --> <strong>全新技能图标</strong>和<strong>全新音效</strong></p><div class="ability-grid"><figure><video src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>Weed Field (Q)</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>Magic Carp (W)</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>Wave Form (E)</figcaption></figure></div></div></div><div class="myr-spotlight"><h4 class="forms-subhead" style="margin-top:0">皮肤展示</h4><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：Alpha Myrmidon 展示视频"><img src="https://i.ytimg.com/vi_webp/DQRtYPXB0CA/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div></div><h4 class="forms-subhead">进化一览</h4><p class="mb-0" style="font-size:0.9rem;color:#aaa">Alpha Myrmidon 的基础模型会在 6 级和 11 级时进化，而 Forced Evolution 则让每个阶段都拥有专属的大招变身形态。</p><div class="evo-matrix"><div class="evo-cell"><figure><img src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-base-lv6.webp" alt="Alpha Myrmidon 6 级基础形态"/><figcaption><span class="form-level">6 级</span><span class="form-kind is-base">基础</span></figcaption></figure></div><div class="evo-arrow is-horizontal"><i class="bi bi-arrow-right" aria-hidden="true"></i><span>升级</span></div><div class="evo-cell"><figure><img src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-base-lv11.webp" alt="Alpha Myrmidon 11 级基础形态"/><figcaption><span class="form-level">11 级</span><span class="form-kind is-base">基础</span></figcaption></figure></div><div class="evo-arrow is-vertical"><i class="bi bi-arrow-down" aria-hidden="true"></i></div><div class="evo-center"><span>Forced Evolution (R)</span></div><div class="evo-arrow is-vertical"><i class="bi bi-arrow-down" aria-hidden="true"></i></div><div class="evo-cell"><figure><img src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ult-lv6.webp" alt="Alpha Myrmidon 6 级大招形态"/><figcaption><span class="form-level">6 级</span><span class="form-kind is-ultimate">大招</span></figcaption></figure></div><div class="evo-arrow is-horizontal"><i class="bi bi-arrow-right" aria-hidden="true"></i><span>升级</span></div><div class="evo-cell"><figure><img src="/hon-content/media/img/patch-0-11-2/alpha-myrmidon-ult-lv11.webp" alt="Alpha Myrmidon 11 级大招形态"/><figcaption><span class="form-level">11 级</span><span class="form-kind is-ultimate">大招</span></figcaption></figure></div></div><h4 class="forms-subhead">试穿他的装备</h4><p class="mb-0" style="font-size:0.9rem;color:#aaa">Alpha Myrmidon 会随你的出装而变化：选择一件物品，看看它如何改变他的外观。</p><div class="item-tryon"><div class="item-tryon-preview"><img src="/hon-content/media/img/patch-0-11-2/myrmidon-item-elder-parasite.webp" alt="Alpha Myrmidon 装备 Elder Parasite"/></div><div class="item-tryon-controls"><p class="tryon-eyebrow">已装备</p><div class="tryon-active"><img src="https://gamestorage.juvio.com/items/2409/icon.webp" alt=""/><div><div class="tryon-active-name">Elder Parasite</div><div class="tryon-active-sub">在下方选择物品以切换他的外观</div></div></div><div class="item-tiles"><button type="button" class="item-tile is-active" title="Elder Parasite"><img src="https://gamestorage.juvio.com/items/2409/icon.webp" alt=""/><span>Elder Parasite</span></button><button type="button" class="item-tile" title="Marchers"><img src="https://gamestorage.juvio.com/items/2276/icon.webp" alt=""/><span>Marchers</span></button><button type="button" class="item-tile" title="Astrolabe"><img src="https://gamestorage.juvio.com/items/2374/icon.webp" alt=""/><span>Astrolabe</span></button><button type="button" class="item-tile" title="Tablet of Command"><img src="https://gamestorage.juvio.com/items/2605/icon.webp" alt=""/><span>Tablet of Command</span></button><button type="button" class="item-tile" title="Shrunken Head"><img src="https://gamestorage.juvio.com/items/2564/icon.webp" alt=""/><span>Shrunken Head</span></button><button type="button" class="item-tile" title="Jade Spire"><img src="https://gamestorage.juvio.com/items/2476/icon.webp" alt=""/><span>Jade Spire</span></button><button type="button" class="item-tile" title="Blood Chalice"><img src="https://gamestorage.juvio.com/items/2384/icon.webp" alt=""/><span>Blood Chalice</span></button></div></div></div><h3 class="wc-subhead">World Cup Collection</h3><p class="mb-0" style="font-size:0.9rem;color:#aaa">用两款足球主题外观开启新赛季。</p><div class="product-card is-stacked"><div class="d-flex align-items-start" style="gap:1rem"><img src="/hon-content/media/img/patch-0-11-2/worldcup-teleport.webp" alt="World Cup 传送特效"/><div><h4>World Cup Teleport</h4><p>乘着拖曳彗尾的比赛用球回城，伴随气喇叭的鸣响和激昂的球场颂歌闪亮登场。</p></div></div><div class="tp-preview-pair"><figure><video src="/hon-content/media/img/patch-0-11-2/worldcup-tp-source.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>传送离开</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-2/worldcup-tp-target.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>抵达目的地</figcaption></figure></div></div><div class="product-card is-stacked mt-3"><div class="d-flex align-items-start" style="gap:1rem"><img src="/hon-content/media/img/patch-0-11-2/worldcup-announcer.webp" alt="World Cup Announcer"/><div><h4>World Cup Announcer</h4><p>完整的球场解说播报：观众的欢呼咆哮、踢球与哨声音效，还有为你的反补和阵亡准备的红/黄牌，像杯赛决赛一样播报每一次连杀。</p></div></div><div class="announcer-player"><video class="announcer-video" src="/hon-content/media/img/patch-0-11-2/worldcup-victory.webm" playsInline="" preload="metadata"></video><button type="button" class="announcer-mute" aria-label="静音" title="静音"><i class="bi bi-volume-up-fill" aria-hidden="true"></i></button></div><div class="announcer-buttons"><button type="button" class="announcer-btn is-active"><i class="bi bi-play-fill" aria-hidden="true"></i>胜利</button><button type="button" class="announcer-btn"><i class="bi bi-play-fill" aria-hidden="true"></i>Annihilation</button><button type="button" class="announcer-btn"><i class="bi bi-play-fill" aria-hidden="true"></i>失败</button><button type="button" class="announcer-btn"><i class="bi bi-play-fill" aria-hidden="true"></i>Immortal</button></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>官网现已支持泰语</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="translation-section"><div class="translation-shot"><img src="/hon-content/media/img/patch-0-11-2/website-translation.webp" alt="heroesofnewerth.com 已完整翻译为泰语"/></div><div><p><strong>heroesofnewerth.com 现已推出泰语版。</strong> 网站界面现在可以用泰语浏览，让我们的泰国社区使用起来更加方便。</p><p class="mb-0">通过网站<strong>右上角的语言切换器</strong>（<!-- --> <i class="bi bi-globe" aria-hidden="true"></i> 地球图标菜单），可随时在<!-- --> <strong>English</strong> 和 <strong>泰语</strong> 之间切换，你的选择会在下次访问时被记住。</p></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>稳定性与崩溃修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p>大范围修复了崩溃和 use-after-free 问题，主要涉及 UI、粒子、音效和 Direct3D 渲染器系统：</p><ul><li>修复了当所有者在帧中途被销毁时， <strong>widget trigger</strong> 和 <strong>粒子发射器</strong> 上悬空的所有者指针导致的崩溃。</li><li>修复了移除仍持有独占（captured）控件的共享界面时发生的崩溃。</li><li>修复了 <strong>list/scroll widget</strong> 在其条目仍在释放或清除时被销毁所导致的崩溃。</li><li>修复了 UI 事件处理器销毁其正在派发事件的界面时引发的连锁崩溃。</li><li>修复了渲染器中的竞态条件和重入崩溃，涉及 <strong>shader graph linking</strong>, <strong>D3D11 texture slot</strong> 和 <strong>材质加载</strong> ，并修复了皮肤/材质预缓存中的线程安全崩溃。</li><li>额外加固了以下系统的崩溃防护： <strong>sound manager</strong>, <strong>logging</strong> 和 <strong>console</strong></li></ul><p class="mb-0" style="color:#9aa0a6;font-style:italic">这些均为内部稳定性修复，不涉及玩法改动。在涉及快速生成与销毁、UI 销毁以及资源流式加载的边缘情况下，游戏的崩溃应该会更少。</p></div></div><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>修复了玩家同步时对局中途服务器卡顿的问题</h4><p class="mb-2">服务器会保留一段简短的世界快照历史，以便只向每位玩家发送自其上次确认的更新以来发生变化的内容。现在该历史记录按服务器实际 tickrate 下的时长来确定大小，而非固定帧数；其所需内存也会预先分配，而不是在对局中途扩容。过去，这种扩容会在有玩家加载进入或重连时，导致服务器突然卡顿数百毫秒（对局内所有人都会遇到延迟尖峰）。</p><p class="mb-2">落后超出历史窗口的玩家现在会直接收到一份全新的完整快照用于重新同步，而不必冒着不同步和断线的风险。</p><p class="mb-0">这同时修复了 “<strong>Invalid previous frame number: X (current: Y)</strong>” 错误，该错误可能会把你踢出正在进行的对局。它正是上述的不同步问题：服务器发送的更新基于玩家已不再持有的快照。有了重新同步的兜底机制，该错误应不会再出现。</p></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.11.2","pages":[187],"inline":{"gamedata:entities":{"heroes":{"Hero_Myrmidon":{"id":1417,"name":"Hero_Myrmidon","translatedName":"Myrmidon","iconUrl":"https://gamestorage.juvio.com/heroes/1417/icon.webp","primaryAttribute":2,"raw":{}},"Hero_PuppetMaster":{"id":1653,"name":"Hero_PuppetMaster","translatedName":"Puppet Master","iconUrl":"https://gamestorage.juvio.com/heroes/1653/icon.webp","primaryAttribute":2,"raw":{}},"Hero_Valkyrie":{"id":2087,"name":"Hero_Valkyrie","translatedName":"Valkyrie","iconUrl":"https://gamestorage.juvio.com/heroes/2087/icon.webp","primaryAttribute":1,"raw":{}}},"abilities":{"Ability_PuppetMaster1":{"id":1633,"name":"Ability_PuppetMaster1","translatedName":"Puppeteer's Hold","iconUrl":"https://gamestorage.juvio.com/abilities/1633/icon.webp","raw":{}}},"items":{"Item_Astrolabe":{"id":2374,"name":"Item_Astrolabe","translatedName":"Astrolabe","iconUrl":"https://gamestorage.juvio.com/items/2374/icon.webp","raw":{}},"Item_BloodChalice":{"id":2384,"name":"Item_BloodChalice","translatedName":"Blood Chalice","iconUrl":"https://gamestorage.juvio.com/items/2384/icon.webp","raw":{}},"Item_ElderParasite":{"id":2409,"name":"Item_ElderParasite","translatedName":"Elder Parasite","iconUrl":"https://gamestorage.juvio.com/items/2409/icon.webp","raw":{}},"Item_JadeSpire":{"id":2476,"name":"Item_JadeSpire","translatedName":"Jade Spire","iconUrl":"https://gamestorage.juvio.com/items/2476/icon.webp","raw":{}},"Item_Marchers":{"id":2276,"name":"Item_Marchers","translatedName":"Marchers","iconUrl":"https://gamestorage.juvio.com/items/2276/icon.webp","raw":{}},"Item_ShrunkenHead":{"id":2564,"name":"Item_ShrunkenHead","translatedName":"Shrunken Head","iconUrl":"https://gamestorage.juvio.com/items/2564/icon.webp","raw":{}},"Item_TabletOfCommand":{"id":2605,"name":"Item_TabletOfCommand","translatedName":"Tablet of Command","iconUrl":"https://gamestorage.juvio.com/items/2605/icon.webp","raw":{}}}},"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

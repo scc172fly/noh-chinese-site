@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.11.5 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.11.5 版本更新，2026年7月3日：Dark Lady 加入 Hellbourne 阵营，Vampira 传说皮肤上线，观战体验全面提升。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.11.5 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.11.5 版本更新，2026年7月3日：Dark Lady 加入 Hellbourne 阵营，Vampira 传说皮肤上线，观战体验全面提升。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-11-5/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.11.5 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-07-03" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-5/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.5" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.5" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.11.5" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.11.5" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.11.5 版本更新日志","description":"Heroes of Newerth 0.11.5 版本更新，2026年7月3日：Dark Lady 加入 Hellbourne 阵营，Vampira 传说皮肤上线，观战体验全面提升。","datePublished":"2026-07-03","dateModified":"2026-07-03","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-11-5/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.11.5","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.11.5","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.11.5"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-11-5/patch-icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/3994/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/abilities/3982/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/abilities/3985/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/abilities/3987/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2586/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/abilities/3992/icon.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.11.5" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.11.5" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.11.5" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.11.5" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.11.5" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.11.5" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.11.5" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.11.5" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.11.5" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.11.5" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.11.5" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.11.5" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.11.5" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.11.5" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.11.5" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.11.5" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.11.5" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.11.5" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.11.5" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.11.5" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.11.5" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.11.5" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.11.5" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.11.5" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.11.5" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.11.5" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.11.5" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.11.5" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.11.5" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.11.5" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.11.5" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.11.5" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.11.5" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.11.5" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.11.5" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.11.5" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.11.5" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.11.5" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.11.5" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.11.5" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.11.5" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.11.5" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.11.5" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.11.5" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.11.5" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.11.5" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.11.5" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.11.5" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.11.5" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.11.5" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.11.5" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.11.5" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.11.5" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.11.5" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #f4f4f4;
+            font-weight: 700;
+          }
+          .staff-icon {
+            height: 1.4em;
+            width: auto;
+            vertical-align: middle;
+            margin: 0 3px;
+            border-radius: 3px;
+          }
+          .highlights-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+          }
+          .highlights-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.55rem;
+          }
+          .highlights-list li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: #f0ad4e;
+            font-weight: 700;
+          }
+          .hero-icon-lg {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            border: 2px solid #555;
+            object-fit: cover;
+          }
+          .hero-ability-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1rem;
+            margin-top: 0.75rem;
+          }
+          .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            flex: 1 1 280px;
+          }
+          .stat-box h6 {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            padding-bottom: 0.4rem;
+            margin-bottom: 0.5rem;
+          }
+          .unit-fix-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-top: 1rem;
+          }
+          .unit-fix-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .unit-fix-head {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.15rem;
+          }
+          .unit-fix-tag {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #9aa0a6;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 999px;
+            padding: 0.1rem 0.55rem;
+          }
+          .feature-shot {
+            margin: 1rem 0 0;
+            max-width: 860px;
+          }
+          .feature-shot img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+            display: block;
+          }
+          .feature-shot figcaption {
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            color: #9aa0a6;
+            font-style: italic;
+            text-align: center;
+          }
+          .avatar-subhead {
+            margin: 1.75rem 0 0;
+            font-size: 1.15rem;
+            color: #ff7e22;
+          }
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto 1rem;
+            max-width: 880px;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+          .dpp-stage {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem 1.5rem;
+            margin-top: 1rem;
+          }
+          .dpp-stage-row {
+            display: flex;
+            justify-content: center;
+            margin: 0.5rem 0 0.25rem;
+          }
+          .dpp-stage-video {
+            width: 380px;
+            max-width: 92%;
+            aspect-ratio: 1 / 1;
+            border-radius: 12px;
+            border: 2px solid #ff7e22;
+            box-shadow: 0 6px 22px rgba(0, 0, 0, 0.6);
+            background: #000;
+            display: block;
+          }
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin: 1.25rem auto 0;
+            max-width: 980px;
+          }
+          @media (max-width: 480px) {
+            .ability-grid {
+              grid-template-columns: 1fr;
+              max-width: 320px;
+            }
+          }
+          .ability-grid figure {
+            margin: 0;
+          }
+          .ability-grid video {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 126, 34, 0.6);
+            background: #000;
+            display: block;
+          }
+          .ability-grid figcaption {
+            margin-top: 0.35rem;
+            font-size: 0.78rem;
+            color: #aaa;
+            text-align: center;
+          }
+          .tier-pill {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 999px;
+            padding: 0.12rem 0.6rem;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+          }
+          .balance-block {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 1rem 1.15rem;
+            margin-top: 1rem;
+          }
+          .legendary-product-name {
+            background: linear-gradient(90deg, #ff7e22, #ffd06b, #ff7e22);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          .rainbow-text {
+            background: linear-gradient(90deg, #ff5e57, #ffd06b, #5efe57, #3aa6ff, #b34cff, #ff5e57);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          @keyframes legendaryGlow {
+            to { background-position: 200% center; }
+          }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-11-5/patch-icon.webp" alt="补丁 0.11.5 图标" class="patch-header-img box-shadow mb-4" style="max-width:1000px"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">补丁 0.11.5 说明</h1><h5 class="fst-italic">The Dark Lady 加入 Hellbourne、Vampira Legendary 皮肤、改进的观战 HUD 以及更稳定的客户端</h5><h6>2026 年 7 月 3 日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>亮点</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="callout"><ul class="highlights-list"><li><strong>新英雄加入 Hellbourne：The Dark Lady</strong> ：一名后期发力的敏捷近战核心，以利刃沉默敌人，凭借<!-- --> <strong>Charging Strikes</strong> 冲穿整波敌军，并用削弱视野的终极技能<!-- --> <strong>Cover of Darkness</strong></li><li><strong>全新 Legendary 皮肤：Vampira Dark Lady</strong> ：以嗜血者为主题的全新演绎， 拥有专属模型、四个技能的定制特效、完整语音、死亡墓碑 以及动态商店展台。</li><li><strong>观战 HUD 已修复并改进。</strong> 观战时选中单位会显示其信息、技能、物品 和增益效果，击杀播报和游戏内聊天也会正常显示，这些面板以前会报错或一片空白。</li><li><strong>修复了一个罕见但会毁掉整局游戏的信使 Bug</strong> 该问题可能导致你的信使永远卡在 “运送中”状态，在本局剩余时间内无法使用。</li><li><strong>客户端更加稳定。</strong> 修复了重新连接服务、Marketplace 中以及加载英雄时的崩溃问题， 并修复了启动器和更新程序的连接问题。</li><li><strong>视觉与 UI 清理。</strong> 修复了关闭阴影时商店皮肤下方出现黑框、 Pearl 受伤特效重复叠加、强化神符和升级特效缺失，以及商店打开时偶尔为空的问题。</li></ul></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>新英雄：The Dark Lady</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：The Dark Lady 英雄介绍视频"><img src="https://i.ytimg.com/vi_webp/yEFcb-T4djE/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="d-flex align-items-center mb-3"><img src="https://gamestorage.juvio.com/heroes/3994/icon.webp" alt="The Dark Lady" class="hero-icon-lg me-3"/><div><h3 class="mb-0">The Dark Lady</h3><div class="d-flex flex-wrap gap-3 mt-1" style="font-size:0.9rem;color:#aaa"><span><strong>阵营：</strong> Hellbourne</span><span><strong>攻击：</strong> 近战（150）</span><span><strong>主属性：</strong> <span style="color:#5efe57">Agility</span></span><span><strong>定位：</strong> 近战核心</span></div></div></div><div class="d-flex flex-wrap gap-4 mb-3" style="font-size:0.9rem"><div class="stat-box"><h6>基础属性</h6><div style="line-height:1.9"><div><strong style="color:#ff5e57">STR:</strong> 22 (+2.2) |<!-- --> <strong style="color:#5efe57">AGI:</strong> 23 (+3.3) |<!-- --> <strong style="color:#57a6ff">INT:</strong> 16 (+1.9)</div><div><strong>移动速度：</strong> 300 | <strong>魔法护甲：</strong> 5.0 |<!-- --> <strong>基础攻击间隔：</strong> 1.7秒</div><div><strong>伤害：</strong> 23–25 | <strong>攻击距离：</strong> 150 （近战）</div></div></div></div><p><strong>The Dark Lady</strong> 是一名后期强势英雄，力量呈指数级增长， 但非常依赖前中期的良好支援。一旦积累了足够的经济，她的<!-- --> <strong>Dark Blades</strong> 和 <strong>Charging Strikes</strong> 便能瞬间击溃整波敌人。</p><div class="hero-ability-card"><div class="d-flex align-items-center"><img src="https://gamestorage.juvio.com/abilities/3982/icon.webp" alt="Dark Blades" class="ability-icon me-3"/><h4 class="mb-0">Dark Blades (Q)：自我强化与沉默</h4></div><div class="mt-2"><div class="d-flex flex-wrap gap-3 mb-2" style="font-size:0.85rem;color:#aaa"><span><strong>魔法消耗：</strong> 75/85/95/105</span><span><strong>冷却时间：</strong> 16/14/12/10秒</span><span><strong>持续时间：</strong> 3/4/5/6秒</span></div><p class="mb-0">The Dark Lady 强化她的利刃，在持续时间内获得<!-- --> <strong>相当于基础攻击力 +35/50/65/80% 的额外伤害</strong>。生效期间， 她的攻击会<strong>沉默</strong>目标，持续<!-- --> <strong>2.5秒</strong></p></div></div><div class="hero-ability-card"><div class="d-flex align-items-center"><img src="https://gamestorage.juvio.com/abilities/3985/icon.webp" alt="Taint Soul" class="ability-icon me-3"/><h4 class="mb-0">Taint Soul (W)：魔法爆发与减速</h4></div><div class="mt-2"><div class="d-flex flex-wrap gap-3 mb-2" style="font-size:0.85rem;color:#aaa"><span><strong>魔法消耗：</strong> 40</span><span><strong>冷却时间：</strong> 6秒</span><span><strong>施法距离：</strong> 800/900/1000/1100</span></div><p class="mb-0">对目标敌人造成<strong>75/100/125/150 点魔法伤害</strong> ，并施加<!-- --> <strong>60% 移动速度</strong> 的减速，减速效果逐渐衰减至零，持续<!-- --> <strong>2/3/4/5秒</strong></p></div></div><div class="hero-ability-card"><div class="d-flex align-items-center"><img src="https://gamestorage.juvio.com/abilities/3987/icon.webp" alt="Charging Strikes" class="ability-icon me-3"/><h4 class="mb-0">Charging Strikes (E)：多段冲刺打击</h4></div><div class="mt-2"><div class="d-flex flex-wrap gap-3 mb-2" style="font-size:0.85rem;color:#aaa"><span><strong>魔法消耗：</strong> 75</span><span><strong>冷却时间：</strong> 15/13/11/9秒</span><span><strong>施法距离：</strong> 600/700/800/900</span><span><strong>半径：</strong> 200</span></div><p class="mb-0">The Dark Lady 冲向目标点，在单位之间穿梭，并立即攻击<strong>沿途经过的每一个敌人</strong>。每次连续打击造成的伤害比上一次<strong>降低 15%</strong> 。冲刺期间她处于缴械和隐藏状态， 冲刺结束后获得 <strong>Zeal：+30/45/60/75 攻击速度</strong> ，持续<!-- --> <strong>6秒</strong></p><p class="mb-0 mt-2"><img src="https://gamestorage.juvio.com/items/2586/icon.webp" class="staff-icon" alt="Staff of the Master"/> <strong>Staff of the Master (Thousand Cuts):</strong> 施法距离提升至<!-- --> <strong>750/850/950/1050</strong> ，每次打击均造成<!-- --> <strong>全额伤害</strong> （无衰减），<strong>击杀</strong>敌方英雄会<strong>刷新</strong>冷却时间，助攻和间接击杀则使冷却时间<strong>减半</strong></p></div></div><div class="hero-ability-card"><div class="d-flex align-items-center"><img src="https://gamestorage.juvio.com/abilities/3992/icon.webp" alt="Cover of Darkness" class="ability-icon me-3"/><h4 class="mb-0">Cover of Darkness (R)：范围视野压制</h4></div><div class="mt-2"><div class="d-flex flex-wrap gap-3 mb-2" style="font-size:0.85rem;color:#aaa"><span><strong>魔法消耗：</strong> 100/125/150</span><span><strong>冷却时间：</strong> 120秒</span><span><strong>施法距离：</strong> 2500</span><span><strong>半径：</strong> 800</span><span><strong>持续时间：</strong> 4/5/6秒</span></div><p class="mb-0">以黑暗笼罩一片区域。身处其中的敌方英雄会<strong>被减速 20/25/30%，</strong> <strong>共享视野被切断</strong> <!-- -->，视野范围缩减至 <strong>500/450/400</strong> ， 使其目不能视、丧失地图感知，无论是抓人还是脱身都能派上用场。</p></div></div><p class="mt-3 mb-0" style="font-size:0.95rem;color:#c9c9c9">她还附带一款 Legendary 替换皮肤 <strong>Vampira Dark Lady</strong> <!-- -->，详见下方的「新外观内容」。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>新外观内容</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="dpp-stage"><h3 class="mb-1"><span class="legendary-product-name">Vampira Dark Lady</span><span class="tier-pill"><span class="rainbow-text">Legendary 皮肤</span></span></h3><div class="dpp-stage-row"><video class="dpp-stage-video" src="/hon-content/media/img/patch-0-11-5/vampira.webm" autoPlay="" loop="" muted="" playsInline=""></video></div><p>黑夜迎来了新的女主人。 <strong>Vampira</strong> 将<!-- --> <strong>The Dark Lady</strong> 重塑为身披猩红与暗影的远古嗜血者： 利刃划出道道血红弧光撕开伤口，冲锋在敌人来不及尖叫前便撕裂整波敌军，而<!-- --> <strong>Cover of Darkness</strong> 不仅让猎物目不能视，更将其彻底吞没于黑暗之中。</p><p>她以完整阵容登场： <strong>全新语音</strong>，充满压迫感； 重做的技能特效与命中效果、专属死亡墓碑，以及令人毛骨悚然的动态商店展台。 这是一款 <strong>Legendary</strong> 皮肤，让 The Dark Lady 的后期恐怖统治真正令人胆寒。</p><div class="ability-grid"><figure><video src="/hon-content/media/img/patch-0-11-5/vampira-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>技能特效 (Q)</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-5/vampira-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>技能特效 (W)</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-5/vampira-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>技能特效 (E)</figcaption></figure><figure><video src="/hon-content/media/img/patch-0-11-5/vampira-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><figcaption>技能特效 (R)</figcaption></figure></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>Spectator HUD</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h3>观战 HUD 已修复并改进，与玩家 HUD 保持一致</h3><p>以前观战时，界面的大部分区域会损坏或一片空白。现在观战 HUD 可以正常加载，并与常规游戏内 HUD 保持一致：</p><ul class="mb-0"><li><strong>选中单位会显示其信息</strong> ：生命值与魔法值条 及属性，鼠标悬停时显示详细提示。</li><li><strong>所选单位的技能</strong>和<strong>物品栏</strong>现已正常显示， 包括物品充能次数。</li><li><strong>增益和减益图标</strong>现会显示在所选单位上。</li><li><strong>Kill Feed</strong> 和<strong>游戏内聊天</strong>在观战时也会显示。</li></ul><p class="mb-0 mt-3">在底层，我们重做了玩家 HUD 脚本，使同一套代码可以同时驱动游戏内界面 和观战界面且互不干扰，并修复了一批观战相关的 Lua 错误。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>Mid Wars</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>Glacius：Glacial Downpour 遭到削弱</h4><p class="mb-0">在 Mid Wars 中，Glacius 的终极技能 <strong>Glacial Downpour</strong> 的爆炸半径 从 <strong>450 降至 355</strong> ，与标准地图大致持平。 每次冰爆覆盖的范围更小，因此在 Mid Wars 的拥挤团战中，Downpour 打中的伤害更少。 Forests of Caldavar 不受影响。</p></div></div><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>双方基地现在以相同速度掉血</h4><p class="mb-0">主基地受到攻击时会失去生命恢复，降为负值， 使其在敌方推进时持续掉血而非回血。受损时， <strong>Legion</strong> <!-- -->基地的掉血速度是 <strong>Hellbourne</strong> 基地的两倍以上 （生命恢复 −50 对比 −20）。现在两者统一调整为<!-- --> <strong>−20</strong> ，双方的基地攻防竞赛完全对称。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>玩法修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>信使不会再永远卡在运送状态</h4><p class="mb-0">修复了一个极其罕见的边缘情况：若信使在运送途中，其携带的物品被从储藏处换出，信使可能会卡在<strong>运送中</strong> 状态，既不完成运送、不返回基地，也不接受新指令。 现在发生这种情况时，信使会意识到已无物品可送 并返回基地，因此在本局剩余时间内仍可正常使用。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>视觉修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>关闭阴影时，商店皮肤下方不再出现黑框</h4><p class="mb-0">在视频设置中关闭阴影后，<strong>商店</strong>及菜单皮肤展示台上英雄脚下的地面阴影，会渲染成地面上一块近乎全黑的实心方块，而不是不可见的阴影接收面。现在关闭阴影时它会正确隐藏；开启阴影时则没有任何变化。</p></div></div><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>Pearl：优化 “Dazed” 受击特效</h4><p class="mb-0">Pearl 在 <strong>Bubble Pop</strong> <!-- -->（即她的 <strong>Dazed</strong> 状态）期间受到伤害时播放的特效，此前会出现重复叠加的画面。我们移除了重复的漩涡发射器和重复的泡泡外壳，把保留的外壳换成了更干净的材质，并将保留的漩涡锚点从头顶下移到胸口，让它环绕在她身上。Dazed 状态的机制保持不变。</p></div></div><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>恢复缺失的特效画面</h4><ul class="mb-0"><li><strong>Ward of Revelation</strong> ：修复了默认守卫的模型路径，<!-- --> <strong>眼球</strong>在放置时重新正常显示。</li><li><strong>Damage 与 Double Damage 神符</strong> ：补上了这些强化神符所引用的缺失神符模型，拾取时会重新显示对应效果。</li><li><strong>升级小鸟</strong> ：补上了通用升级特效中小鸟缺失的模型和贴图。</li></ul></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>用户界面与体验优化</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>修复首次打开商店时为空的问题</h4><p class="mb-0">启动客户端后首次打开游戏内商店时，商店可能显示为<strong>空白</strong>。这是一个竞态问题：商店先于它所依赖的指南数据完成加载。现在会优先加载这些数据，商店内容可以稳定显示。</p></div></div><div class="patch-note-entry"><div class="patch-note-entry-info"><h4>小修复</h4><ul class="mb-0"><li>首次<strong>表情</strong>引导弹窗现在会在你的第一局游戏中正确显示。</li><li>修复了部分面板中<strong>滚动条</strong>滑块的悬停高亮未能正确绑定的问题。</li><li>修复了一个 Lua 错误，该错误可能在处理以下消息时触发：<strong>全体聊天消息</strong></li></ul></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>稳定性与连接</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="mb-0"><li><strong style="color:#57a6ff">[客户端]</strong> <strong>修复了重新连接服务时的崩溃问题。</strong> 客户端重新建立与后端的连接时（例如网络短暂中断后），可能会中断正在进行的请求并导致崩溃。现在共享网络库会在整个会话期间保持运行，此问题不会再出现。</li><li><strong style="color:#57a6ff">[客户端]</strong> <strong>修复了 Marketplace 崩溃问题</strong> （发生在销毁进行中的 Marketplace 请求时），并修复了以下情况下可能出现的崩溃：<!-- --> <strong>在后台线程加载英雄和皮肤数据时</strong></li><li><strong style="color:#57a6ff">[客户端 / 服务器]</strong> <strong>加固安全连接。</strong> 内置根证书包现在通过网络库自身的 API 加载，修复了更新后与后端服务的安全握手可能失败的问题。</li><li><strong style="color:#f0ad4e">[Launcher]</strong> <strong>改善特殊网络环境下的连接。</strong> 修复了 Launcher 在装有某些防火墙/VPN/网络 shim 的电脑上无法解析或连接服务的问题，并在常规 DNS 解析失败时，为更新和登录连接新增了直连 IP 的备用方案。</li><li><strong style="color:#f0ad4e">[更新程序]</strong> <strong>更新更稳定可靠。</strong> 更新程序在更新过程中遇到意外错误时不再直接崩溃，且无法完成的证书吊销检查也不会再阻止有效的下载。</li></ul></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.11.5","pages":[268],"inline":{"gamedata:entities":{"heroes":{"Hero_DarkLady":{"id":3994,"name":"Hero_DarkLady","translatedName":"The Dark Lady","iconUrl":"https://gamestorage.juvio.com/heroes/3994/icon.webp","primaryAttribute":1,"raw":{}}},"abilities":{"Ability_DarkLady1":{"id":3982,"name":"Ability_DarkLady1","translatedName":"Dark Blades","iconUrl":"https://gamestorage.juvio.com/abilities/3982/icon.webp","raw":{}},"Ability_DarkLady2":{"id":3985,"name":"Ability_DarkLady2","translatedName":"Taint Soul","iconUrl":"https://gamestorage.juvio.com/abilities/3985/icon.webp","raw":{}},"Ability_DarkLady3":{"id":3987,"name":"Ability_DarkLady3","translatedName":"Charging Strikes","iconUrl":"https://gamestorage.juvio.com/abilities/3987/icon.webp","raw":{}},"Ability_DarkLady4":{"id":3992,"name":"Ability_DarkLady4","translatedName":"Cover of Darkness","iconUrl":"https://gamestorage.juvio.com/abilities/3992/icon.webp","raw":{}}},"items":{}},"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

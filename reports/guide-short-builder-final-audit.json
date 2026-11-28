@@ -1,0 +1,12 @@
+{
+  "source_guide_pages": 2591,
+  "unique_short_latin_texts": 2149,
+  "actual_builder_methods": {
+    "glossary": 38,
+    "reviewed-override": 2078,
+    "human": 25,
+    "entity-glossary": 4,
+    "identity-or-already-localized": 4
+  },
+  "machine_or_missing": []
+}

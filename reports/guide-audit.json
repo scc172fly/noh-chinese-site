@@ -1,0 +1,58 @@
+{
+  "updated_at": "2026-11-28T02:48:01+00:00",
+  "passed": true,
+  "expected_guides": 2591,
+  "excluded_guides": 0,
+  "counts": {
+    "guides": 2591,
+    "authors_preserved": 2591,
+    "private_account_ids_absent": 2591,
+    "hero_routes_verified": 2591,
+    "skill_tables": 2591,
+    "skill_levels_verified": 64775,
+    "unassigned_skill_levels": 1489,
+    "item_entries_verified": 55942,
+    "item_routes_verified": 55935
+  },
+  "official_ssr_entity_routes": {
+    "heroes": 111,
+    "items": 196
+  },
+  "unlinked_known_items": {
+    "Item_ShrunkenHead_Consumable": 5,
+    "Item_TokenOfSight": 1,
+    "Item_TeleportationStone_MidWars": 1
+  },
+  "unresolved_item_references": {},
+  "source_item_identifier_conflicts": [
+    {
+      "id": "73f5159e-723a-433d-9b1b-4734a71cc537",
+      "internal_name": "Item_WardOfSight",
+      "numeric_id": 2316,
+      "numeric_id_name": "Item_TokenOfSight",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    },
+    {
+      "id": "1cb15575-b141-473b-8ea1-024496b88900",
+      "internal_name": "Item_WardOfSight",
+      "numeric_id": 2316,
+      "numeric_id_name": "Item_TokenOfSight",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    },
+    {
+      "id": "254af379-8a67-4d1a-a3f4-f1dda1783626",
+      "internal_name": "Item_RestorationStone",
+      "numeric_id": 2563,
+      "numeric_id_name": "Item_ShrunkenHead_Consumable",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    },
+    {
+      "id": "254af379-8a67-4d1a-a3f4-f1dda1783626",
+      "internal_name": "Item_StarscribeBoots",
+      "numeric_id": 2543,
+      "numeric_id_name": "Item_RestorationStone",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    }
+  ],
+  "errors": []
+}

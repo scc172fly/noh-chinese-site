@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.12.5 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.12.5 版本更新，2026年8月21日：与好友组队开黑，排队等待更短，Corrupted Disciple 推出全新传说皮肤。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.12.5 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.12.5 版本更新，2026年8月21日：与好友组队开黑，排队等待更短，Corrupted Disciple 推出全新传说皮肤。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-12-5/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.12.5 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-08-21" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.5" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.5" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.12.5" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.12.5" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.12.5 版本更新日志","description":"Heroes of Newerth 0.12.5 版本更新，2026年8月21日：与好友组队开黑，排队等待更短，Corrupted Disciple 推出全新传说皮肤。","datePublished":"2026-08-21","dateModified":"2026-08-21","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-12-5/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.5","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.5","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.12.5"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/patch-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/roleq-both.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/roleq-both-queue.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/roleq-neither.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/roleq-neither-queue.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/flags/ph.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/gcash.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/maya.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/flags/th.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/truemoney.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/flags/br.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/flags/ar.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/flags/cl.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/pix.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/alipay.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/wechat.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/klarna.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/pay/bitcoin.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2337/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/courier-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loki-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/jade-fc.png"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2586/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loki-ability-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loki-ability-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loki-ability-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loki-ability-4.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-double-tap.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-quad-kill.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-smackdown.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-rage-quit.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/vrzo-defeat.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/gm-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loading-screen-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/loading-screen-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-5/version-stamp.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.5" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.5" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.5" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.5" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.5" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.5" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.5" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.5" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.5" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.5" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.5" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.5" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.5" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.5" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.5" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.5" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.5" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.5" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.5" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.5" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.5" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.5" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.5" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.5" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.5" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.5" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.5" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.5" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.5" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.5" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.5" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.5" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.5" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.5" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.5" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.5" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.5" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.5" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.5" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.5" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.5" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.5" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.5" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.5" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.5" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.5" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.5" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.5" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.5" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.5" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.5" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.5" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.5" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.5" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #f4f4f4;
+            font-weight: 700;
+            font-size: 0.9rem;
+          }
+          .highlights-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+          }
+          .highlights-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.55rem;
+            margin-bottom: 0.6rem;
+          }
+          .hl-star,
+          .jump {
+            flex: 0 0 auto;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 1.55em;
+          }
+          .hl-star {
+            color: #f0ad4e;
+            font-weight: 700;
+            line-height: 1;
+          }
+          .hl-body { flex: 1; min-width: 0; }
+          .jump { text-decoration: none; color: #f0ad4e; }
+          .jump-dot {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            box-sizing: border-box;
+            border-radius: 50%;
+            background: rgba(240, 173, 78, 0.1);
+            border: 1px solid rgba(240, 173, 78, 0.4);
+            transition: background-color 0.15s ease, color 0.15s ease,
+              border-color 0.15s ease;
+          }
+          .jump:hover .jump-dot {
+            color: #15171a;
+            background: #f0ad4e;
+            border-color: #f0ad4e;
+          }
+          .jump svg { width: 11px; height: 11px; display: block; }
+          .jump:focus-visible { outline: none; }
+          .jump:focus-visible .jump-dot {
+            outline: 2px solid #f0ad4e;
+            outline-offset: 2px;
+          }
+          .patch-note-div { scroll-margin-top: 80px; }
+          .feature-lead { font-size: 1.08rem; line-height: 1.6; }
+
+          .balance-hero {
+            padding: 0.85rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+          }
+          .balance-hero:first-child { border-top: none; padding-top: 0.35rem; }
+          .balance-hero-head {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.45rem;
+          }
+          .hero-balance-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .balance-hero-name {
+            margin: 0;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+          }
+          .balance-hero-changes { padding-left: calc(46px + 0.75rem); }
+          .balance-change-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            padding: 0.18rem 0;
+          }
+          .balance-bullet {
+            flex: 0 0 auto;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #f0ad4e;
+            margin-top: 0.6rem;
+          }
+          .balance-change-text { flex: 1; min-width: 0; }
+          .change-lead { font-weight: 700; color: #f0ad4e; }
+          .fix-pill {
+            font-size: 0.68rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.12rem 0.45rem;
+            border-radius: 4px;
+            font-weight: 700;
+          }
+          .fix-pill-gameplay {
+            background: rgba(67, 205, 44, 0.16);
+            border: 1px solid rgba(67, 205, 44, 0.5);
+            color: #6fd85f;
+          }
+          .fix-pill-visual {
+            background: rgba(87, 166, 255, 0.16);
+            border: 1px solid rgba(87, 166, 255, 0.5);
+            color: #7bb8ff;
+          }
+          .fix-pill-audio {
+            background: rgba(255, 152, 0, 0.16);
+            border: 1px solid rgba(255, 152, 0, 0.5);
+            color: #ffb44d;
+          }
+          @media (max-width: 480px) {
+            .balance-hero-changes { padding-left: 0; }
+          }
+
+          .header-art-slot { max-width: 840px; margin: 0 auto 1.5rem; }
+          .art-slot {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            text-align: center;
+            padding: 1rem;
+            border: 1px dashed rgba(255, 255, 255, 0.28);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            color: #8b9198;
+            font-size: 0.8rem;
+            width: 100%;
+          }
+          .art-slot .art-slot-label { font-weight: 700; color: #c7ccd1; }
+          .art-slot .art-slot-file {
+            font-family: monospace;
+            font-size: 0.72rem;
+            word-break: break-all;
+          }
+          .art-slot .art-slot-note { font-size: 0.72rem; font-style: italic; }
+
+          .fix-subsection {
+            margin-top: 1.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+          }
+          .fix-subsection:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+          .fix-subsection > h3 { font-size: 1.1rem; color: #6fd85f; margin: 0 0 0.65rem; }
+
+          .hero-icon-lg {
+            width: 64px;
+            height: 64px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .staff-icon {
+            width: 1.1em;
+            height: 1.1em;
+            object-fit: contain;
+            display: inline-block;
+            vertical-align: -0.18em;
+            margin: 0 0.28em;
+          }
+          .tier-pill {
+            display: inline-block;
+            margin-left: 0.6rem;
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            padding: 0.16rem 0.5rem;
+            border-radius: 4px;
+            vertical-align: 0.22em;
+            background: rgba(255, 126, 34, 0.13);
+            border: 1px solid #ff7e22;
+            color: #ff7e22;
+          }
+          .jade-price {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #d6dade;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+          }
+          .jade-icon {
+            width: 1.1em;
+            height: 1.1em;
+            object-fit: contain;
+            display: inline-block;
+          }
+          .legendary-product-name {
+            background: linear-gradient(90deg, #ff7e22, #ffd08a, #ff7e22);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 800;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          @keyframes legendaryGlow { to { background-position: 200% center; } }
+
+          .clip-stage { position: relative; width: 100%; }
+          .clip-stage video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #000;
+          }
+          .clip-progress {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.14);
+            border-radius: 0 0 10px 10px;
+            overflow: hidden;
+          }
+          .clip-progress-fill {
+            height: 100%;
+            width: 0;
+            background: #ff7e22;
+          }
+
+          .hero-stage { margin-top: 1.25rem; }
+          .hero-stage-row {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+            flex-wrap: wrap;
+          }
+          .hero-stage-video { flex: 0 0 420px; max-width: 420px; aspect-ratio: 1 / 1; }
+          .hero-stage-side { flex: 1 1 340px; min-width: 0; }
+          @media (max-width: 760px) {
+            .hero-stage-video { flex-basis: 100%; max-width: 100%; }
+          }
+
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 1.25rem 0 1.5rem;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 0.9rem;
+            margin-top: 1.25rem;
+          }
+          .ability-grid figure { margin: 0; }
+          .ability-grid .clip-stage,
+          .ability-grid .art-slot {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+          }
+          .ability-grid video { aspect-ratio: 1 / 1; }
+          .ability-grid figcaption {
+            margin-top: 0.45rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            text-align: center;
+          }
+          .ability-grid figcaption img {
+            width: 26px;
+            height: 26px;
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+          }
+
+          .screenshot-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 1.35rem;
+          }
+          .screenshot-pair figure { margin: 0; }
+          .screenshot-pair img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+          }
+          .screenshot-pair figcaption {
+            margin-top: 0.45rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            text-align: center;
+          }
+          @media (max-width: 768px) {
+            .screenshot-pair { grid-template-columns: 1fr; }
+          }
+
+          .call-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 0.9rem;
+            margin-top: 1rem;
+          }
+          .call-clip { margin: 0; }
+          .call-clip-stage {
+            position: relative;
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 10px;
+            overflow: hidden;
+            background: #000;
+            cursor: pointer;
+            appearance: none;
+            -webkit-appearance: none;
+          }
+          .call-clip-stage:focus-visible { outline: 2px solid #ff7e22; outline-offset: 2px; }
+          .call-clip-stage video {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 1540 / 650;
+            object-fit: cover;
+          }
+          .call-poster {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+          }
+          .call-play {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.4);
+            transition: background 0.15s ease;
+          }
+          .call-clip-stage:hover .call-play { background: rgba(0, 0, 0, 0.22); }
+          .call-play::before {
+            content: '';
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.55);
+            border: 2px solid rgba(255, 255, 255, 0.9);
+          }
+          .call-play::after {
+            content: '';
+            position: absolute;
+            border-style: solid;
+            border-width: 10px 0 10px 17px;
+            border-color: transparent transparent transparent #fff;
+            transform: translateX(3px);
+          }
+          .call-clip figcaption {
+            margin-top: 0.4rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            text-align: center;
+          }
+
+          .roleq-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+          }
+          @media (max-width: 760px) {
+            .roleq-grid { grid-template-columns: 1fr; }
+          }
+          .roleq-card {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+            padding: 0.9rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+          }
+          .roleq-head {
+            font-size: 0.78rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+          }
+          .roleq-head-earn { color: #6fd85f; }
+          .roleq-head-cost { color: #f0ad4e; }
+          .roleq-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+          }
+          .roleq-queue { margin-top: auto; }
+
+          .pay-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 0.9rem;
+            margin-top: 1.5rem;
+          }
+          .pay-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 0.85rem 1rem;
+          }
+          .pay-card h4 {
+            margin: 0 0 0.6rem;
+            font-size: 0.78rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #6fd85f;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            flex-wrap: wrap;
+          }
+          .pay-flag {
+            width: 26px;
+            height: 20px;
+            object-fit: contain;
+            display: inline-block;
+            border-radius: 2px;
+          }
+          .pay-flag + .pay-flag { margin-left: -0.15rem; }
+          .pay-globe { font-size: 0.95rem; line-height: 1; }
+          .pay-methods {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0.4rem;
+          }
+          .pay-chip {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            min-height: 40px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #14161a;
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.14);
+            border-radius: 7px;
+            padding: 0.3rem 0.75rem;
+          }
+          .pay-logo {
+            height: 26px;
+            width: auto;
+            max-width: 62%;
+            object-fit: contain;
+            display: block;
+            flex: 0 1 auto;
+          }
+          .pay-logo-tall { height: 36px; }
+          .pay-name { color: #14161a; }
+
+          .gm-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+          }
+          .gm-title-badge {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            flex: 0 0 auto;
+            filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.6));
+          }
+          .gm-inline-badge {
+            width: 1.6em;
+            height: 1.6em;
+            object-fit: contain;
+            vertical-align: -0.45em;
+            margin-right: 0.35em;
+          }
+          .gm-columns {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+          }
+          @media (max-width: 700px) {
+            .gm-columns { grid-template-columns: 1fr; }
+          }
+          .gm-card {
+            background: rgba(224, 85, 95, 0.05);
+            border: 1px solid rgba(224, 85, 95, 0.24);
+            border-radius: 10px;
+            padding: 1rem 1.1rem;
+          }
+          .gm-card h4 {
+            margin: 0 0 0.6rem;
+            font-size: 0.78rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #e8737c;
+          }
+          .gm-card .plain-list li { font-size: 0.92rem; }
+          .gm-cta { margin-top: 1.6rem; text-align: center; }
+          .pn-apply-btn {
+            display: inline-block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.6rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            color: #f4f4f4;
+            background: #2f8f3a;
+            border: 1px solid #3aa847;
+            transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+          }
+          .pn-mini-btn {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            padding: 0.28rem 0.6rem;
+            border-radius: 4px;
+            vertical-align: 0.05em;
+            color: #f4f4f4;
+            background: #2f8f3a;
+            border: 1px solid #3aa847;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+          }
+          .pn-mini-btn:hover {
+            color: #fff;
+            background: #38a847;
+            border-color: #5bc167;
+          }
+          .pn-apply-btn:hover {
+            color: #fff;
+            background: #38a847;
+            border-color: #5bc167;
+            box-shadow: 0 0 10px rgba(56, 168, 71, 0.35);
+          }
+
+          .stamp-crop { margin: 1rem 0 0; max-width: 360px; }
+          .stamp-crop img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+          }
+          .stamp-crop figcaption {
+            margin-top: 0.4rem;
+            font-size: 0.8rem;
+            color: #8b9198;
+            font-style: italic;
+          }
+
+          .plain-list { margin: 0; padding-left: 1.2rem; }
+          .plain-list li { margin-bottom: 0.5rem; }
+          .plain-list li:last-child { margin-bottom: 0; }
+          .plain-list + p { margin-top: 1rem; }
+
+          .rule-table {
+            display: grid;
+            gap: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 1.35rem 0 0.5rem;
+            font-size: 0.92rem;
+          }
+          .rule-table-3 { grid-template-columns: minmax(120px, 0.9fr) minmax(90px, 0.7fr) 1.6fr; }
+          .rule-table-cell {
+            background: #1b1c1f;
+            padding: 0.65rem 0.85rem;
+            display: flex;
+            align-items: center;
+          }
+          .rule-table-head {
+            background: rgba(255, 255, 255, 0.06);
+            font-size: 0.74rem;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #9aa0a6;
+          }
+          .rule-table-key { font-weight: 700; color: #f4f4f4; }
+          .rule-table-good { font-weight: 700; color: #6fd85f; }
+          .rule-table-was { color: #8b9198; }
+          .rule-table-cell-label { display: none; }
+          @media (max-width: 620px) {
+            .rule-table-3 { grid-template-columns: 1fr; }
+            .rule-table-cell {
+              display: grid;
+              grid-template-columns: 7.5rem 1fr;
+              gap: 0.6rem;
+              align-items: baseline;
+            }
+            .rule-table-cell.rule-table-head { display: none; }
+            .rule-table-cell-label {
+              display: block;
+              font-size: 0.7rem;
+              letter-spacing: 0.06em;
+              text-transform: uppercase;
+              color: #8b9198;
+              font-weight: 700;
+            }
+            .rule-table-row-start { border-top: 2px solid rgba(255, 255, 255, 0.18); }
+          }
+
+          .rule-note {
+            margin: 1.1rem 0 0;
+            font-size: 0.9rem;
+            color: #9aa0a6;
+            font-style: italic;
+          }
+          .num { color: #f0ad4e; font-weight: 700; }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-12-5/patch-icon.webp" alt="版本 0.12.5" class="patch-header-img box-shadow mb-4"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">0.12.5 版本更新日志</h1><h5 class="fst-italic">和好友一起玩、更短的排队等待，以及 Corrupted Disciple 的全新 Legendary 皮肤</h5><h6>2026年8月21日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>更新亮点</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="callout"><ul class="highlights-list"><li><a class="jump" href="#matchmaking" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>分差不再让你的队伍无法开局。</strong> 硬性上限已经取消。分差现在是一种取舍：分差越大，你的队伍需要提供的辅助覆盖就越多，这场比赛对所有人 MMR 的影响也越小。</span></li><li><a class="jump" href="#matchmaking" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>Role Token</strong> 在 Caldavar 排位赛中同时勾选两个辅助位置排队，无论匹配系统最终是否真的让你打辅助，你都能获得奖励。之后可以花一个代币，完全不选辅助位置排队。</span></li><li><a class="jump" href="#matchmaking" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>四人队伍不能再进行排位匹配。</strong> 可用的队伍人数为一人、两人、三人和五人。</span></li><li><a class="jump" href="#payments" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>支付方式大幅扩展。</strong> Xsolla 现已上线，新增 GCash 和 Maya、TrueMoney 和本地银行转账、Pix 和 Boleto，原有的所有支付方式照常可用。</span></li><li><a class="jump" href="#cosmetics" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>全新 Legendary 皮肤 - </strong><span class="legendary-product-name">Loki</span> <strong>，为 Corrupted Disciple 打造。</strong> 独立模型、四个技能的全新特效、完整语音、定制动作与技能图标，以及专属的死亡和墓碑效果。</span></li><li><a class="jump" href="#cosmetics" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>VRZO 播报员英文版登场。</strong> 完整的 Legendary 播报包，每一句播报都通过一台在冲击中四分五裂的 CRT 显示器呈现。</span></li><li><a class="jump" href="#quality-of-life" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>英雄聚焦视频可在客户端内播放。</strong> 游戏内更新日志面板现在内嵌真正的 YouTube 播放器，不会再把你踢到浏览器里。</span></li><li><a class="jump" href="#quality-of-life" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>打开商店不再导致客户端卡死。</strong> 首次打开时长达 63 秒的卡顿已经消失，重新打开商店也不会再导致客户端关闭。</span></li><li><a class="jump" href="#gameplay" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>守卫击杀归属现在是确定的。</strong> 两名玩家在同一帧攻击守卫不再是抛硬币，反补始终优先，金币弹出提示也终于会正常显示。</span></li><li><a class="jump" href="#gameplay" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>攻击移动不再以信使为目标。</strong></span></li><li><a class="jump" href="#quality-of-life" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>全新加载画面</strong> ，并且你实际运行的版本号会标注在启动画面的角落。</span></li><li><a class="jump" href="#game-masters" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>我们正在招募游戏管理员（GM）。</strong> 新的管理系统需要志愿者来审核举报。<!-- --> <a class="pn-mini-btn" href="/zh-hans/become-a-gm" data-discover="true">申请</a></span></li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="matchmaking"><div class="patch-note-header"><h2>匹配系统</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>我们为什么要做这些改动</h3><p class="feature-lead">有两件事的呼声比其他任何事都高：你们想和好友一起玩，而不是被游戏拒之门外；你们也想少花点时间排队。下面的所有改动都瞄准其中之一，有些地方两者兼顾。</p><p>我们想坦白说明为什么是现在，因为下面大部分内容其实是在承认有些东西之前并不管用。</p><p><strong>分差上限没有保护到任何人。</strong> 分差过大的队伍会被直接拒绝进行排位。初衷是不让实力悬殊的队伍进入会被他们搅乱的对局。实际情况却是大家退出队伍去单排，因为分差限制拦不住只有一个人的队伍。这些玩家最后还是进了同样的比赛，只是不再一起玩罢了。一条点一下“离开队伍”就能绕过去的规则，什么也保护不了。它拿走了你登录游戏唯一想要的东西，却什么都没给你。所以我们取消了它，取而代之的是一个代价，而不是一票否决。</p><p><strong>辅助短缺拖长的是所有人的排队时间。</strong> 没有辅助就凑不成一局。这意味着队列里可能挤满了想玩的人，却一局也开不了，因为没人愿意去打那些让对局得以成立的位置。好言相劝没能改变这个数字。所以现在，愿意打辅助是有价值的：不是一句感谢，也不是一枚徽章，而是实实在在的东西，下次你想玩自己想玩的位置时就能用上。</p><p><strong>还有一部分是我们学会好好拒绝，而不是糟糕地拒绝。</strong> 四人队伍一直都能排队，只是要等很久，然后得到一场比另外六名玩家应得的更差的对局。留着这扇门并不是慷慨，而是让你自己吃了亏才明白。我们宁愿把门关上，并告诉你原因。</p><p><strong>这些改动是为谁做的。</strong> 如果你单排，这关乎你的等待时间，以及等到最后那局游戏的质量。如果你和好友一起排，这关乎你们能继续一起玩，而不是在大厅界面各奔东西。如果你曾经是被塞进四人车队的第五人，或者替一支远超自身分段排队的队伍守线的那个人，这也同样关乎你，因为糟糕排队的代价几乎从来都不是由排队的人自己承担的。</p></div><div class="fix-subsection"><h3>和好友一起玩</h3><p class="feature-lead">那么，取代那堵墙的是什么？分差变成了一种交换：队伍中最高分与最低分玩家的差距越大，我们就要求你的队伍提供越多的辅助覆盖，这场比赛对所有人 MMR 的影响也越小。把辅助带齐，一起排队，直接开打。</p><p>分差按你所排模式的分数计算：Caldavar 看你的 Caldavar 分数，Mid Wars 看你的 Mid Wars 分数。如果两个模式同时排，则按差距更大的那个计算，因为那个对你的代价更高。</p><p style="margin-top:1.35rem">有三点值得说清楚。</p><ul class="plain-list"><li><strong>MMR 减少后，输的扣分和赢的加分会按完全相同的幅度降低</strong> ，而且适用于队伍里的每一个人，而不只是分数最低的那位。你不是因为和朋友一起玩而被收税，而是被隔离保护起来，大厅里的其他人也一样：同一局里的单排玩家或分差更小的队伍完全不受影响，系统也不会拿两支队伍互相比较。非排位赛和公开比赛完全不受影响。</li><li><strong>辅助覆盖是一层叠加要求，不会改动你的设置。</strong> 分差较小时没有任何要求。分差更大时，会要求队伍中分数最低的玩家排辅助；再大一些，可能会要求不止一名成员这样做。你保存的位置选择永远不会被改写，所以当要求不再适用时（该成员离队、最高分玩家离队，或分差缩小），你的位置会和你离开时一模一样，因为从来没有任何东西被改过。</li><li><strong>五人车队永远不会被要求辅助覆盖。</strong> 能凑满一整队的队伍会自己安排好。</li></ul><p class="rule-note">这些信息都会在你排队之前告诉你，而不是之后。匹配面板会清楚列出你们队伍的分差，以及这场比赛对你来说到底值多少分。</p></div><div class="fix-subsection"><h3>缩短排队时间：Role Token</h3><p>没有辅助就开不了局，所以愿意玩辅助的人一少，所有人都得等。现在，这份意愿能换来回报。</p><p><strong>获取。</strong> 排 Ranked Caldavar 时 <strong>同时</strong> 勾选 Soft Support 和 Hard Support，并打完这场比赛，就能获得 Role Token。奖励的是你的意愿，而不是结果：选人阶段最终分给你什么位置都不影响。</p><div class="rule-table rule-table-3"><div class="rule-table-cell rule-table-head">队伍人数</div><div class="rule-table-cell rule-table-head">胜</div><div class="rule-table-cell rule-table-head">负</div><div class="rule-table-cell"><span class="rule-table-cell-label">队伍人数</span><span><span class="rule-table-key">单排</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">胜</span><span><span class="rule-table-good">4 个代币</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">负</span><span>2 个代币</span></div><div class="rule-table-cell rule-table-row-start"><span class="rule-table-cell-label">队伍人数</span><span><span class="rule-table-key">双排</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">胜</span><span><span class="rule-table-good">2 个代币</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">负</span><span>1 个代币</span></div><div class="rule-table-cell rule-table-row-start"><span class="rule-table-cell-label">队伍人数</span><span><span class="rule-table-key">三排</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">胜</span><span><span class="rule-table-good">1 个代币</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">负</span><span>无</span></div></div><p style="margin-top:1.35rem">余额上限为 <span class="num">100</span> 。只选一个辅助位置不会获得任何奖励，必须两个都选。</p><p><strong>消耗。</strong> 排 Ranked Caldavar 时如果<strong>一个辅助位置都不选</strong>，需要消耗 <span class="num">1</span> 个 Role Token。只要勾选 Soft Support 或 Hard Support 中的任意一个，就能免费进入队列，只是不会获得奖励。消耗一个 Token，你就能想玩什么就排什么。</p><div class="roleq-grid"><figure class="roleq-card"><figcaption class="roleq-head roleq-head-earn">两个辅助都勾选</figcaption><img src="/hon-content/media/img/patch-0-12-5/roleq-both.webp" alt="Role Priority 中两个辅助位置都已勾选"/><img class="roleq-queue" src="/hon-content/media/img/patch-0-12-5/roleq-both-queue.webp" alt="Enter Queue - 可获得 +4 / +2 Role Queue Token"/></figure><figure class="roleq-card"><figcaption class="roleq-head roleq-head-cost">一个辅助都不勾选</figcaption><img src="/hon-content/media/img/patch-0-12-5/roleq-neither.webp" alt="Role Priority 中两个辅助位置都未勾选"/><img class="roleq-queue" src="/hon-content/media/img/patch-0-12-5/roleq-neither-queue.webp" alt="勾选一个辅助位置即可排队"/></figure></div><p><strong>哪些人参与这套机制。</strong> 五人车队既不获得也不消耗，因为他们自带完整队伍。分差大到会减缓分数变化的队伍同样不参与；已经在为分差付出代价的队伍，不会再为位置选择额外收费。被终止的比赛不做任何结算。</p></div><div class="fix-subsection"><h3>四人队伍不再能排位</h3><p>四人车队要求匹配系统找到一名特定玩家来补齐队伍，而且要符合你们的综合分数、在你们的服务器区域、就在此刻。这是整个系统里最难满足的要求。实际情况是，四人车队要等很久才能开局，而好不容易开局时，往往对全部十名玩家来说都是一场更差的对局。</p><p>可用的队伍人数为一人、两人、三人和五人。三个人排，或者再拉一个人凑五个。我们知道这不是一些人想要的答案，但我们宁愿直说，也不想让你待在一个注定不会给你好体验的队列里。</p></div><div class="fix-subsection"><h3>开局后的对局质量更好</h3><p>以 Carry + Hard Support 或 Offlane + Soft Support 的组合排队，匹配系统会主动尝试把你们两人分到同一条线上。为此它可以在一定范围内微调其他玩家的位置选择。再也不会出现双排却被分到地图两头的情况。</p></div><div class="fix-subsection"><h3>告诉你原因，而不只是拒绝</h3><p>这些规则并不新，但现在队列会解释原因，而不是默默拒绝你。</p><ul class="plain-list"><li>高分玩家只能单排或双排排位。</li><li>包含高分玩家的队伍，只能与分数在 <span class="num">1500</span> 及以上的玩家一起排位。</li><li>如果队伍不再符合所排队列的条件（提供辅助覆盖的成员离队、有人更改了位置、队伍人数增加），现在会直接退出队列，而不是带着不再符合资格的状态硬打一局。</li><li>现在无法再退出只有自己一人的队伍，退出队伍后会直接进入新的单排队列，而不是变成没有队伍的状态。</li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="payments"><div class="patch-note-header"><h2>支付方式大幅扩展</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">Xsolla 现已作为支付服务商在 heroesofnewerth.com 上线。这意味着你所在的地方终于有了真正能用的本地支付方式。</p><div class="pay-grid"><div class="pay-card"><h4><img src="/hon-content/media/img/patch-0-12-5/flags/ph.png" alt="" class="pay-flag"/>菲律宾</h4><div class="pay-methods"><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/gcash.webp" alt="GCash"/></span><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/maya.webp" alt="Maya"/></span></div></div><div class="pay-card"><h4><img src="/hon-content/media/img/patch-0-12-5/flags/th.png" alt="" class="pay-flag"/>泰国</h4><div class="pay-methods"><span class="pay-chip"><img class="pay-logo pay-logo-tall" src="/hon-content/media/img/patch-0-12-5/pay/truemoney.webp" alt="TrueMoney Wallet"/></span><span class="pay-chip"><span class="pay-name">本地银行转账</span></span></div></div><div class="pay-card"><h4><img src="/hon-content/media/img/patch-0-12-5/flags/br.png" alt="" class="pay-flag"/><img src="/hon-content/media/img/patch-0-12-5/flags/ar.png" alt="" class="pay-flag"/><img src="/hon-content/media/img/patch-0-12-5/flags/cl.png" alt="" class="pay-flag"/>南美洲</h4><div class="pay-methods"><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/pix.webp" alt="Pix"/></span><span class="pay-chip"><span class="pay-name">Boleto</span></span><span class="pay-chip"><span class="pay-name">本地银行卡</span></span></div></div><div class="pay-card"><h4><span class="pay-globe" aria-hidden="true">🌐</span>其他地区</h4><div class="pay-methods"><span class="pay-chip"><span class="pay-name">银行卡</span></span><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/alipay.webp" alt=""/><span class="pay-name">Alipay</span></span><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/wechat.webp" alt="WeChat Pay"/></span><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/klarna.webp" alt="Klarna"/></span><span class="pay-chip"><img class="pay-logo" src="/hon-content/media/img/patch-0-12-5/pay/bitcoin.webp" alt=""/><span class="pay-name">加密货币</span></span></div></div></div><p style="margin-top:1.5rem">这件事我们等了很久。过去一年里，很多人告诉我们，想买个皮肤或 avatar，却怎么也完成不了付款。这确实是个缺口，补上它是我们的责任。</p><p><strong>游戏本身没有任何改变，也没有任何内容需要付费才能解锁。</strong> 如果你一分钱都不花，HoN Reborn 玩起来和昨天完全一样。但如果你一直想在商店里买点东西，或者想为这个项目出一份力，现在大门终于打开了。</p><div class="gm-cta"><a class="pn-apply-btn" href="/zh-hans/jade" data-discover="true">前往商店</a></div><p class="rule-note">如果你所在的地区仍然看不到某种支付方式，请在<!-- --> <a href="https://discord.gg/HoNReborn" target="_blank" rel="noopener noreferrer">Discord</a> <!-- -->的 #support 频道告诉我们。我们很想知道。</p></div></div></div></div><div class="patch-note-div w-100" id="gameplay"><div class="patch-note-header"><h2>游戏性</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">以前只要同一帧内有不止一个单位对守卫造成伤害，击杀归属就全凭运气。现在由明确的规则来决定。</p><div class="rule-table rule-table-3"><div class="rule-table-cell rule-table-head">同一帧的攻击者</div><div class="rule-table-cell rule-table-head">之前</div><div class="rule-table-cell rule-table-head">之后</div><div class="rule-table-cell"><span class="rule-table-cell-label">同一帧的攻击者</span><span><span class="rule-table-key">两名敌方英雄</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之前</span><span><span class="rule-table-was">50/50 抛硬币</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之后</span><span><span class="rule-table-good">始终归先造成伤害者</span></span></div><div class="rule-table-cell rule-table-row-start"><span class="rule-table-cell-label">同一帧的攻击者</span><span><span class="rule-table-key">敌方英雄 + 小兵</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之前</span><span><span class="rule-table-was">50/50，有时会被重新判定</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之后</span><span><span class="rule-table-good">始终归英雄</span></span></div><div class="rule-table-cell rule-table-row-start"><span class="rule-table-cell-label">同一帧的攻击者</span><span><span class="rule-table-key">仅小兵</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之前</span><span><span class="rule-table-was">无金币</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之后</span><span><span class="rule-table-good">无金币</span></span></div><div class="rule-table-cell rule-table-row-start"><span class="rule-table-cell-label">同一帧的攻击者</span><span><span class="rule-table-key">友方反补，同时有敌人在攻击</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之前</span><span><span class="rule-table-was">取决于顺序，可能把金币给敌人</span></span></div><div class="rule-table-cell"><span class="rule-table-cell-label">之后</span><span><span class="rule-table-good">反补优先，不发放金币</span></span></div></div><div style="margin-top:1.75rem"><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/items/2337/icon.webp" alt="Ward of Sight" class="hero-balance-icon"/><h4 class="balance-hero-name">Ward of Sight<span class="fix-pill fix-pill-gameplay">玩法</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">击杀归属现在是确定的.</span> <!-- -->守卫会把每次受到的伤害都限制为 1，所以常规的“谁造成伤害最多”判定根本无从比较，同一帧内的攻击者只能靠随机决定。各种情况现在的金币归属请见上表。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">金币弹出提示现在会显示.</span> <!-- -->赏金原先锚定在守卫本身上，而守卫处于隐身状态，且在死亡瞬间就被移除，于是弹出提示被丢弃，金币悄无声息地到账。现在改为锚定在获得金币的英雄身上。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">显形范围与归属范围现已一致.</span> <!-- -->在 Ward of Revelation 外缘附近被摧毁的守卫，此前根本找不到让它显形的那个守卫：搜索半径为 800，而显形范围是 850。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="/hon-content/media/img/patch-0-12-5/courier-icon.webp" alt="信使" class="hero-balance-icon"/><h4 class="balance-hero-name">信使<span class="fix-pill fix-pill-gameplay">玩法</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">攻击移动会忽略信使.</span> <!-- -->英雄也不再自动仇恨信使，击杀信使重新成为需要刻意下达的指令。直接攻击指令的效果与以前完全相同。</span></div></div></div></div></div></div></div></div><div class="patch-note-div w-100" id="cosmetics"><div class="patch-note-header"><h2>全新外观</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-5/loki-icon.webp" alt="Loki" class="hero-icon-lg me-3"/><div><h3 class="mb-0" style="color:inherit"><span class="legendary-product-name">Loki</span><span class="tier-pill">Legendary</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>1000</span></h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Corrupted Disciple · 不可在市场交易</div></div></div><p class="feature-lead">绿与金交织，生角镀金，笼罩在不听命于任何人的魔法之中。以诡术师形象重新演绎的 Corrupted Disciple，从零打造，而非简单换色。</p><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：Loki avatar 展示视频"><img src="https://i.ytimg.com/vi_webp/n4Nye2BEXec/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video"><video src="/hon-content/media/img/patch-0-12-5/loki.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="hero-stage-side"><ul class="plain-list"><li><strong>Electric Tide (Q):</strong> 全新的光环与命中特效。</li><li><strong>Corrupted Conduit (W):</strong> 全新的旋转模型，自身与敌方两部分各有独立的特效组。</li><li><strong>Static Discharge (E):</strong> 全新的护盾模型与命中效果。</li><li><strong>Overload (R):</strong> 全新的弹道、拖尾和命中特效，并带有专属的<img src="https://gamestorage.juvio.com/items/2586/icon.webp" alt="Staff of the Master" class="staff-icon"/>Staff of the Master 版本。</li><li>全新的模型与贴图、定制动画以及定制技能图标。</li><li>完整语音包：选择、背景台词、移动、攻击、法力不足、技能冷却以及嘲讽语音。</li><li>专属的商店展台与出场效果，以及量身打造的死亡与墓碑效果。</li></ul></div></div></div><div class="ability-grid"><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-5/loki-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-5/loki-ability-1.webp" alt="Electric Tide"/>Electric Tide</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-5/loki-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-5/loki-ability-2.webp" alt="Corrupted Conduit"/>Corrupted Conduit</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-5/loki-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-5/loki-ability-3.webp" alt="Static Discharge"/>Static Discharge</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-5/loki-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-5/loki-ability-4.webp" alt="Overload"/>Overload</figcaption></figure></div></div><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-5/vrzo-icon.webp" alt="VRZO English Announcer" class="hero-icon-lg me-3"/><div><h3 class="mb-0" style="color:inherit"><span class="legendary-product-name">VRZO English Announcer</span><span class="tier-pill">Legendary</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>900</span></h3></div></div><p class="feature-lead">VRZO 播报员推出英文版。每一句播报都通过一台破旧的小型 CRT 显示器呈现，显示器会在冲击中四分五裂，所以这套语音包既值得一听，也值得一看。</p><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video"><video src="/hon-content/media/img/patch-0-12-5/vrzo-panel.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="hero-stage-side"><ul class="plain-list"><li>完整的事件播报：一血、直至 Immortal 的每一级连杀、直至 Annihilation 的多杀、Kongor、拒塔、团灭、羞辱、复仇、宿敌、怒退，以及胜利与失败。</li><li>每一句播报都有专属的屏幕横幅，不只是一句语音。</li><li>专属的市场展台。</li></ul></div></div></div><p style="margin-top:1.5rem;margin-bottom:0"><strong>试听一下。</strong> 这里收录了五条播报，音频直接取自游戏文件中的播报员原声。点击播放，这几段是有声音的。</p><div class="call-grid"><figure class="call-clip"><button type="button" class="call-clip-stage" aria-label="播放 Double Tap（有声）"><video src="/hon-content/media/img/patch-0-12-5/vrzo-double-tap.webm" poster="/hon-content/media/img/patch-0-12-5/vrzo-double-tap.webp" preload="none" playsInline=""></video><img class="call-poster" src="/hon-content/media/img/patch-0-12-5/vrzo-double-tap.webp" alt=""/><span class="call-play" aria-hidden="true"></span></button><figcaption>Double Tap</figcaption></figure><figure class="call-clip"><button type="button" class="call-clip-stage" aria-label="播放 Quad Kill（有声）"><video src="/hon-content/media/img/patch-0-12-5/vrzo-quad-kill.webm" poster="/hon-content/media/img/patch-0-12-5/vrzo-quad-kill.webp" preload="none" playsInline=""></video><img class="call-poster" src="/hon-content/media/img/patch-0-12-5/vrzo-quad-kill.webp" alt=""/><span class="call-play" aria-hidden="true"></span></button><figcaption>Quad Kill</figcaption></figure><figure class="call-clip"><button type="button" class="call-clip-stage" aria-label="播放 Smackdown（有声）"><video src="/hon-content/media/img/patch-0-12-5/vrzo-smackdown.webm" poster="/hon-content/media/img/patch-0-12-5/vrzo-smackdown.webp" preload="none" playsInline=""></video><img class="call-poster" src="/hon-content/media/img/patch-0-12-5/vrzo-smackdown.webp" alt=""/><span class="call-play" aria-hidden="true"></span></button><figcaption>Smackdown</figcaption></figure><figure class="call-clip"><button type="button" class="call-clip-stage" aria-label="播放 Rage Quit（有声）"><video src="/hon-content/media/img/patch-0-12-5/vrzo-rage-quit.webm" poster="/hon-content/media/img/patch-0-12-5/vrzo-rage-quit.webp" preload="none" playsInline=""></video><img class="call-poster" src="/hon-content/media/img/patch-0-12-5/vrzo-rage-quit.webp" alt=""/><span class="call-play" aria-hidden="true"></span></button><figcaption>Rage Quit</figcaption></figure><figure class="call-clip"><button type="button" class="call-clip-stage" aria-label="播放 Defeat（有声）"><video src="/hon-content/media/img/patch-0-12-5/vrzo-defeat.webm" poster="/hon-content/media/img/patch-0-12-5/vrzo-defeat.webp" preload="none" playsInline=""></video><img class="call-poster" src="/hon-content/media/img/patch-0-12-5/vrzo-defeat.webp" alt=""/><span class="call-play" aria-hidden="true"></span></button><figcaption>Defeat</figcaption></figure></div></div></div></div></div></div><div class="patch-note-div w-100" id="game-masters"><div class="patch-note-header"><h2><span class="gm-title"><img src="/hon-content/media/img/patch-0-12-5/gm-icon.webp" alt="" class="gm-title-badge"/>现正招募：GM（游戏管理员）</span></h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">我们全新的行为管理系统即将上线，我们正在组建一支志愿 GM 团队，协助审核举报、维护对局公平。如果你在乎这款游戏，并且想真正参与到它的管理中来，我们期待你的加入。</p><div class="gm-columns"><div class="gm-card"><h4>GM 的职责</h4><ul class="plain-list"><li>审核关于恶意捣乱、故意送人头、滥用技能、滥用物品、拒绝担任位置以及挂机的举报。</li><li>判定被举报玩家是否有罪。</li><li>每个案件都由多名 GM 共同裁定，且任何人都看不到其他人的裁决，因此每一个判决都真正独立。</li></ul></div><div class="gm-card"><h4>GM 不做什么</h4><ul class="plain-list"><li><strong>GM 无权处置你的账号。</strong> 他们无法封禁、停用或禁言任何人，也无法影响账号信誉状态。一个裁决只是对单个案件的意见，最终后果由系统根据该玩家自身的历史记录来决定。</li><li><strong>GM 无法挑选自己处理的案件。</strong> 案件由系统分配给他们。任何人都无法专门去找某个玩家，也无法挑挑拣拣地决定要裁定哪些案件。</li><li>任何案件都不会由单个 GM 独自裁定。</li><li>作弊、代练以及其他严重案件会直接交由官方团队处理，绝不会交给 GM 团队。</li></ul></div><div class="gm-card"><h4>我们在寻找这样的你</h4><ul class="plain-list"><li>账号信誉良好，近期记录与荣誉记录清白。</li><li>能够做到公平一致，包括在涉及你不认识或不喜欢的玩家的案件中。</li><li>愿意投入实实在在的时间，定期审核案件。</li></ul></div><div class="gm-card"><h4>任期与福利</h4><ul class="plain-list"><li>每届任期 <span class="num">120</span> 天，期满后需经过 <span class="num">45</span> 天冷却期才能再次申请。这样既能让团队保持新鲜血液，也能防止任何个人的偏见积重难返。</li><li><img src="/hon-content/media/img/patch-0-12-5/gm-icon.webp" alt="" class="gm-inline-badge"/>在游戏中，你的名字旁边会显示这个图标。</li><li>符合条件的裁决、优质审核以及项目里程碑均可获得 GM 积分，可在 GM 商店兑换奖励。</li><li>与开发团队的直接沟通渠道：在这里提交你的反馈，在改动上线前提出异议，真正参与决定游戏未来的方向。</li></ul></div></div><div class="gm-cta"><a class="pn-apply-btn" href="/zh-hans/become-a-gm" data-discover="true">申请成为 GM</a></div></div></div></div></div><div class="patch-note-div w-100" id="quality-of-life"><div class="patch-note-header"><h2>用户界面与体验优化</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>商店</h3><p>过去，每次会话中首次打开商店时，整个客户端会卡住超过一分钟，而且再次打开商店或注销后还可能直接导致客户端关闭。这两个问题均已修复。</p><ul class="plain-list"><li><strong>商店打开速度大幅提升。</strong> 此前它会通过同一个共享面板，预缓存所有分类中的每一个商品模型，共 <span class="num">171</span> 个模型，每个约耗时三分之一秒，严格串行执行，中间没有任何让步。现在预缓存只针对网格中实际显示的内容进行，并额外预读两行，且在后台分批运行。重新访问已浏览过的标签页不再有任何开销。</li><li><strong>英雄列表已实现虚拟化。</strong> 它此前每次刷新都要重建约 140 行、每行 11 个控件。现在它会复用一个固定大小的控件池，大小正好对应屏幕上实际能显示的数量。</li><li><strong>筛选英雄列表时会保持字母顺序。</strong> 过去重新显示被隐藏的英雄时，它会被追加到列表末尾，而不是回到原来的位置。</li><li><strong>没有可售商品的英雄现在会被真正禁用，</strong> 而不只是变暗，因此不会再响应毫无作用的悬停和点击操作。</li><li><strong>再次打开商店，或注销后重新登录，不会再导致客户端关闭。</strong></li><li>在预览仍在加载的短暂时间内，会显示一条简短的“正在准备商店预览”提示。</li></ul></div><div class="fix-subsection"><h3>全新加载画面</h3><p class="feature-lead">新加载画面共有两张，而且都值得细细品味。客户端启动时，映入眼帘的是一片薄雾笼罩的 Newerth 山谷：瀑布、林线，以及在远处渐渐隐入灰色的要塞城墙。地图加载画面则直接把你带入夜幕下的 Caldavar，守卫的微光与火光在林间若隐若现。辽阔、静谧，与那种只有一个转圈图标的单调背景相比，简直天差地别。</p><div class="screenshot-pair"><figure><img src="/hon-content/media/img/patch-0-12-5/loading-screen-1.webp" alt="全新的客户端启动画面"/><figcaption>客户端启动时</figcaption></figure><figure><img src="/hon-content/media/img/patch-0-12-5/loading-screen-2.webp" alt="全新的地图加载画面"/><figcaption>加载进入对局时</figcaption></figure></div><p style="margin-top:1.35rem"><strong>而且你随时都能看到自己正在运行的版本。</strong> 构建版本号显示在启动画面的角落，而且现在显示的是真实版本。过去它是在启动时从一个文件中读取的，并且还可以被覆盖，因此屏幕上的数字可能会在不知不觉中与实际运行的客户端不符。这两条途径现已全部移除。现在只有一个版本号，内置于客户端之中，启动画面显示的、崩溃报告附带的，以及你连接时服务器校验的，都是同一个版本号。</p><figure class="stamp-crop"><img src="/hon-content/media/img/patch-0-12-5/version-stamp.webp" alt="0.12.5.0 - windows x64"/><figcaption>启动画面右下角。</figcaption></figure></div><div class="fix-subsection"><h3>游戏内 HTML 面板</h3><p>Origami 是游戏内补丁说明、个人资料、商店、新闻和比赛数据面板背后的渲染器，本次进行了一轮大规模修复。</p><ul class="plain-list"><li><strong>英雄展示视频可在面板内播放。</strong> 过去，每一个历史补丁说明页面都只放了一个替代按钮，点击后会在系统浏览器中打开视频，因为旧渲染器无法承载嵌入式播放器。现在它们都换成了真正的 YouTube 播放器，覆盖存档中全部 15 个英雄展示视频。</li><li><strong>面板中的链接重新可以在浏览器中打开了，</strong> 而不是点了毫无反应。这同时修复了嵌入式播放器内的分享按钮和 &quot;Watch on YouTube&quot; 按钮。</li><li><strong>面板视频现在会遵循你的主音量设置。</strong> 以前面板里的片段会按网页要求的音量播放，完全绕过游戏的音量滑块。附带的效果是，调整主音量倍率现在也会作用于游戏本身的音频，以前并不会。</li><li><strong>点击面板空白处不再抢走你的点击</strong> 面板是透明的覆盖层，旧规则把光标下的任何元素都视为可交互，其中包括一个几乎覆盖整个面板的隐形容器。现在点击透明区域会传到后方的界面，而且在面板内点击后，按 Escape 也能再次关闭面板。</li><li><strong>滚动条拖动恢复正常</strong> 在面板滚动条上按住拖动时，即使光标移出面板也能继续拖动；面板没有捕捉到的松开操作，也不会再让它误以为按键仍被按住。</li><li><strong>面板中的文本框能记录你的输入</strong> 个人资料搜索等输入框现在可以正常接收键盘输入。</li><li><strong>拖动选择文本恢复正常</strong></li><li><strong>Ctrl+C 和 Ctrl+V 可在面板中使用</strong> 以前这两个快捷键根本传不到页面，更糟的是，在面板中按 Ctrl+C 会用空字符串覆盖你剪贴板里的内容。现在在游戏内任何地方，未选中内容时复制都不会再清空剪贴板。</li><li><strong>修饰键可以传到页面</strong> 以前 Ctrl+C 传过去只剩一个 C，Shift+Right 也只剩 Right，导致文本光标移动，而不是扩展选区。</li><li><strong>悬停或点击元素时，元素不再错位或出现部分显示异常</strong> 重绘光标下方区域时可能偏移一个像素，并在后面残留一条旧画面。这个问题只出现在缩放比例不是整数的显示器上（包括 1440p），所以测试中一直没有发现。</li><li><strong>面板加载更快，占用内存更少</strong> 已存放在游戏归档文件中的文件现在直接交给渲染器，不再先复制出来。打开补丁说明面板时，有 18.5 MB 的数据走这条路径。</li></ul></div></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.12.5","pages":[430],"inline":{"gamedata:entities":{"heroes":{},"abilities":{},"items":{"Item_WardOfSight":{"id":2337,"name":"Item_WardOfSight","translatedName":"Ward of Sight","iconUrl":"https://gamestorage.juvio.com/items/2337/icon.webp","raw":{}}}},"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

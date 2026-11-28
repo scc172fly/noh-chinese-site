@@ -1,0 +1,12 @@
+{
+  "source": "Actual patch/general-page HTML, excluding generated guide SEO metadata",
+  "patch_pages": 35,
+  "audited_patch_machine_strings": 408,
+  "patch_corrections": 363,
+  "audited_general_machine_strings": 235,
+  "general_corrections": 230,
+  "total_human_corrections": 593,
+  "numeric_differences": [],
+  "overlap_other_manual": [],
+  "parent_owned_tail_not_changed": "Tommy TwoGun labels, dates and known charge strings"
+}

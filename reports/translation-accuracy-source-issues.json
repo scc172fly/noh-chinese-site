@@ -1,0 +1,748 @@
+[
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/bushwack"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/bushwack/",
+    "source": "Fire a quick shot at an enemy unit, dealing 45 / 75 / 105 / 135 + 100% Physical Damage and applying a 75% Movement Speed Slow for 1.5 seconds.",
+    "finding": "100% Physical Damage 未指明百分比基数；保留来源，不补充攻击力等数值基准。",
+    "action": "100% Physical Damage 未指明百分比基数；保留来源，不补充攻击力等数值基准。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/bushwack"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/bushwack/",
+    "source": "Jungle Toxin Reveals the target and deals 6 / 10 / 14 Physical Damage per second, and steals 10 / 15 / 20 Attack Speed per charge.",
+    "finding": "per charge 是否同时修饰每秒物理伤害与攻击速度窃取，原句有语法歧义；现译每层伤害与可叠加毒素机制相容，未凭推测更改。",
+    "action": "per charge 是否同时修饰每秒物理伤害与攻击速度窃取，原句有语法歧义；现译每层伤害与可叠加毒素机制相容，未凭推测更改。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/cthulhuphant"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/cthulhuphant/",
+    "source": "Damage from each pulse starts at 30 / 40 / 50 / 60 Magic Damage and deals an additional 5 / 10 / 15 / 20 Magic damage every second. Max total Magic Damage of 200 / 300 / 400 / 500.",
+    "finding": "来源同时列初始、每秒伤害和最大总伤害，不能仅按4次周期推算；保留原数据。",
+    "action": "来源同时列初始、每秒伤害和最大总伤害，不能仅按4次周期推算；保留原数据。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/demented-shaman"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/demented-shaman/",
+    "source": "Staff of the Master increases the Armor gain/loss and duration to 18 / 24 / 30 seconds and increases the radius to 800.",
+    "finding": "Armor gain/loss and duration to ... seconds 未清楚说明护甲变化最终数值；保留原文含义范围。",
+    "action": "Armor gain/loss and duration to ... seconds 未清楚说明护甲变化最终数值；保留原文含义范围。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/emerald-warden"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/emerald-warden/",
+    "source": "Level 3: Emerald Storm: Gawain channels a storm that damages 2 or more heroes for up to 4 seconds. The storm deals 50 Magic Damage per second and slows Movement Speed by 30%",
+    "finding": "Gawain storm damages 2 or more heroes 的触发/目标数量措辞含糊；未自行添加触发条件。",
+    "action": "Gawain storm damages 2 or more heroes 的触发/目标数量措辞含糊；未自行添加触发条件。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/legionnaire"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/legionnaire/",
+    "source": "Charge at an enemy unit with 100 / 200 / 300 / 400 bonus Movement Speed and 0 / 2 / 4 / 6 Armor and Magic Armor. Upon reaching, deal 150 / 200 / 250 / 300% of your Base Damage to enemies in a cone and apply -50% Attack Damage and 50% Attack Speed to them for 4 / 5 / 6 / 7 seconds.",
+    "finding": "来源写 -50% Attack Damage and 50% Attack Speed，第二项未写负号；保留来源，不能当作翻译错误擅自改为攻速降低。",
+    "action": "来源写 -50% Attack Damage and 50% Attack Speed，第二项未写负号；保留来源，不能当作翻译错误擅自改为攻速降低。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/lodestone"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/lodestone/",
+    "source": "Deals only half damage if the target is hit twice.",
+    "finding": "Deals only half damage if the target is hit twice 未说明半伤害仅适用于第二次命中还是其他结算；保留。",
+    "action": "Deals only half damage if the target is hit twice 未说明半伤害仅适用于第二次命中还是其他结算；保留。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/plague-rider"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/plague-rider/",
+    "source": "Plague carrier will instantly kill non-Elite Pet creeps, but receive 60 / 80 / 100% Experience and Gold from Ancients.",
+    "finding": "non-Elite Pet creeps 的排除类别容易误读；当前中文非精英宠物类小兵模糊。待确认 Elite Pet 分类，未凭推测扩大可秒杀的宠物类别。",
+    "action": "non-Elite Pet creeps 的排除类别容易误读；当前中文非精英宠物类小兵模糊。待确认 Elite Pet 分类，未凭推测扩大可秒杀的宠物类别。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/heroes/war-beast"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/war-beast/",
+    "source": "Transform into a Hellhound Lieutenant for 20 seconds, granting you reduced base attack time from 1.7 to 1.4, a 30% 1.6 / 1.8 / 2x critical strike, 100 / 200 / 300 bonus Health, 600 / 800 / 1000 night vision, unitwalking, and a maximum Movement Speed of 550 / 575 / 600 to you and all units you control.",
+    "finding": "a maximum Movement Speed of 550/575/600 当前译为仅提高速度上限，疑似遗漏获得最大移速的实际效果；待交叉核对，不凭技能常识直接添加。",
+    "action": "a maximum Movement Speed of 550/575/600 当前译为仅提高速度上限，疑似遗漏获得最大移速的实际效果；待交叉核对，不凭技能常识直接添加。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/aura"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/aura/",
+    "source": "Lifesteal benefits melee units only. Armor & Mana Regen does not stack with Ring of the Teacher, Nome's Wisdom, or Jade Spire",
+    "finding": "同一光环表前一项给出12%近战与8%远程吸血，此备注却写只对近战生效；两者原文矛盾，保留并标记来源待核。",
+    "action": "同一光环表前一项给出12%近战与8%远程吸血，此备注却写只对近战生效；两者原文矛盾，保留并标记来源待核。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/attack-range"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/attack-range/",
+    "source": "w/ Lance-A-Long (Active) - Lasts 1 attack or 6 seconds",
+    "finding": "机制页写长枪突刺持续1次攻击或6秒，而本辛顿爵士技能页写4秒；属源页面数值冲突，未统一改值。",
+    "action": "机制页写长枪突刺持续1次攻击或6秒，而本辛顿爵士技能页写4秒；属源页面数值冲突，未统一改值。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/illusion"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/illusion/",
+    "source": "Has 55% of original's Attack Speed & max Movement Speed",
+    "finding": "原文 Has 55% of original's Attack Speed & max Movement Speed 有修饰范围歧义，现译将55%同时用于攻击速度和移动速度上限；不能在无进一步依据时认定应为满移速或55%上限。",
+    "action": "原文 Has 55% of original's Attack Speed & max Movement Speed 有修饰范围歧义，现译将55%同时用于攻击速度和移动速度上限；不能在无进一步依据时认定应为满移速或55%上限。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/restrain"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/restrain/",
+    "source": "Restrain is a stronger form of Immobilize that also prevents attacks and most abilities. Unlike Immobilize, Restrain prevents movement abilities from being used.",
+    "finding": "来源错误地将 Restrain 描述为禁止攻击和大多数技能的更强定身，同时又以禁用位移技能区分定身；与英雄技能及同站定身定义存在冲突。三个同义来源键1399/1742/1863均保留源意并列为待核事实问题。",
+    "action": "来源错误地将 Restrain 描述为禁止攻击和大多数技能的更强定身，同时又以禁用位移技能区分定身；与英雄技能及同站定身定义存在冲突。三个同义来源键1399/1742/1863均保留源意并列为待核事实问题。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/effect-type"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/effect-type/",
+    "source": "Mixed damage is mitigated by both Armor and Magic Armor separately, for example. If an attack deals 400 mixed damage to a target with 25% physical damage reduction and 25% magic damage reduction, it will deal 200x0.75 + 200x0.75 = 300 damage. Mixed damage is blocked by both Magic Immunity and Physical Immunity. Mixed damage is usually associated with abilities that deal both physical and magical damage in one instance.",
+    "finding": "混合伤害页称会被魔法免疫和物理免疫阻挡，魔法免疫页1787及1790却称可穿透两者；中文已有原文此处说明的标注，未擅自改数据。",
+    "action": "混合伤害页称会被魔法免疫和物理免疫阻挡，魔法免疫页1787及1790却称可穿透两者；中文已有原文此处说明的标注，未擅自改数据。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/maps/midwars"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/maps/midwars/",
+    "source": "The top rune will always be a Powerful Rune, which begins spawning at the 3-minute mark and then respawns every minute. This rune provides powerful temporary benefits to the player, such as double damage or invisibility. The bottom rune is a Merrick's Rune, which provides a small amount of health and mana regeneration.",
+    "finding": "中路大乱斗地图页写上方强力神符3分钟开始、下方梅里克神符；机制页1877/1890写1分钟开始且只有一个点、不生成补给神符。属于源页面版本冲突。",
+    "action": "中路大乱斗地图页写上方强力神符3分钟开始、下方梅里克神符；机制页1877/1890写1分钟开始且只有一个点、不生成补给神符。属于源页面版本冲突。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/effect-type"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/effect-type/",
+    "source": "Superior Physical ignores Physical Immunity. It is a mostly unused damage type, and in-game it is used with Mixed damage. Currently, there are no abilities that exclusively possess the Superior Physical damage type.",
+    "finding": "机制页称没有仅为高阶物理类型的技能，但囚徒945大师之杖技能851明确写改为SuperiorPhysical；疑似来源版本不同。",
+    "action": "机制页称没有仅为高阶物理类型的技能，但囚徒945大师之杖技能851明确写改为SuperiorPhysical；疑似来源版本不同。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/mechanics/shield"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/mechanics/shield/",
+    "source": "Shield starts at 200/300/400 and gains 20/25/30 points per second per enemy hero within 800 radius; does not expire until detonated",
+    "finding": "机制页称Matraxe护盾引爆前不自然结束，英雄页679写10秒后自动引爆；原站版本冲突，未合并改值。",
+    "action": "机制页称Matraxe护盾引爆前不自然结束，英雄页679写10秒后自动引爆；原站版本冲突，未合并改值。 来源冲突或歧义：保留现有数值/原意，未按猜测改写。",
+    "audit_report": "translation-accuracy-core.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/items/veiled-rot"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/veiled-rot/",
+    "source": "[\"Activate to give yourself and your nearby units invisibility for 30 seconds.\", \"On use, cloaks the user and nearby allied heroes.\"]",
+    "finding": "同一页一处说 yourself and your nearby units，另一处说 user and nearby allied heroes；原始目标范围有单位/英雄差别，未擅自限定为玩家控制单位。",
+    "action": "同一页一处说 yourself and your nearby units，另一处说 user and nearby allied heroes；原始目标范围有单位/英雄差别，未擅自限定为玩家控制单位。 保留原译并等待游戏数据或官方说明确认。",
+    "audit_report": "translation-accuracy-items-patches.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/items/ultors-heavy-helm"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/ultors-heavy-helm/",
+    "source": "The most holy symbol of the Beast religion is the Icon of the Goddess Earth.",
+    "finding": "乌尔托的重盔页面使用了女神圣像的背景故事。译文忠实于已提供的英文，疑似来源复制错误。",
+    "action": "乌尔托的重盔页面使用了女神圣像的背景故事。译文忠实于已提供的英文，疑似来源复制错误。 未自行编造新的物品背景故事。",
+    "audit_report": "translation-accuracy-items-patches.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/learnatorium/items/last-wail-tier-ii"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/last-wail-tier-ii/",
+    "source": "If this effect kills, you revive with 250+10% Health.",
+    "finding": "复活生命值的 10% 在此短句未明确基数；译文未增补未经验证的最大生命值定义。",
+    "action": "复活生命值的 10% 在此短句未明确基数；译文未增补未经验证的最大生命值定义。 保留来源数值与范围，未当作译错修正。",
+    "audit_report": "translation-accuracy-items-patches.json"
+  },
+  {
+    "topic": "原站资料待核",
+    "routes": [
+      "/patch-notes"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/patch-notes/",
+    "source": "",
+    "finding": "补丁来源采用 zh-hans 站点，许多原文节点本身已为中文，仅夹杂英文术语。data-en 表示存档原节点，并不保证全为英文。",
+    "action": "补丁来源采用 zh-hans 站点，许多原文节点本身已为中文，仅夹杂英文术语。data-en 表示存档原节点，并不保证全为英文。 对原节点与渲染译文逐键比较，复核英文术语和中文上下文；没有虚称已与未保存的独立全英文补丁逐句校对。",
+    "audit_report": "translation-accuracy-items-patches.json"
+  },
+  {
+    "topic": "来源范围说明",
+    "routes": [],
+    "source_url": null,
+    "source": "",
+    "finding": "本轮不转写/翻译音视频音轨、画面内文字或第三方播放器界面；未核实每项补丁描述是否准确反映可运行游戏。",
+    "action": "本轮不转写/翻译音视频音轨、画面内文字或第三方播放器界面；未核实每项补丁描述是否准确反映可运行游戏。 审查范围是本地快照可读文本和文本属性的语义准确性。",
+    "audit_report": "translation-accuracy-items-patches.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/b6178d63-2aa9-4c2a-a6c8-7bf439f1b24f"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/b6178d63-2aa9-4c2a-a6c8-7bf439f1b24f/",
+    "source": "PRESS W, PRESS E, GG. Dont buy stuff, tema must give u stuff coz stuff does fk all for catapult. MEK FOR BASH DOUBLE SAVAGE HAMMER OF OBLIBION",
+    "finding": "DOUBLE SAVAGE HAMMER OF OBLIBION 缺少标点；清单同时包含 Savage Mace 和 Oblivion Hammer，但仅凭清单不能确认 double 的确切数量指代。译文已注明。",
+    "action": "DOUBLE SAVAGE HAMMER OF OBLIBION 缺少标点；清单同时包含 Savage Mace 和 Oblivion Hammer，但仅凭清单不能确认 double 的确切数量指代。译文已注明。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/9e45e99e-8add-4765-b1b9-8d76b462bbe2"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/9e45e99e-8add-4765-b1b9-8d76b462bbe2/",
+    "source": "Depending on the matchup you will most likely need Idol or Cloak. Breastplate is also a good option, especially if the enemy builds Shieldbreaker or other armor reduction items.",
+    "finding": "Cloak 无法凭同栏清单唯一确认，译文现已使用披风泛称并明确提示具体物品未明确。",
+    "action": "Cloak 无法凭同栏清单唯一确认，译文现已使用披风泛称并明确提示具体物品未明确。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/eec29061-a31a-42f7-b6b9-dac6a997587c"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/eec29061-a31a-42f7-b6b9-dac6a997587c/",
+    "source": "Start game with trading combat. At the beginning, try looking at 2 (6 trees) of the main items: Blood Bottles and others.",
+    "finding": "Blood Bottles 非标准物品名，同栏未列治疗药剂。2 (6 trees) 按枯萎之石理解；回血瓶仅作原文泛称，未确认为鲜血圣杯或生命药剂。",
+    "action": "Blood Bottles 非标准物品名，同栏未列治疗药剂。2 (6 trees) 按枯萎之石理解；回血瓶仅作原文泛称，未确认为鲜血圣杯或生命药剂。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/fa486d80-6d73-445e-8037-44c7e32b3f38"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/fa486d80-6d73-445e-8037-44c7e32b3f38/",
+    "source": "Stack easy camp,1, summon trees, drink pot. After that camp, do the medium camps stacking whenever possible.",
+    "finding": "Stack easy camp,1 的 1 缺少单位或上下文，无法判断一次、一分钟或等级，现已明确提示原文歧义。",
+    "action": "Stack easy camp,1 的 1 缺少单位或上下文，无法判断一次、一分钟或等级，现已明确提示原文歧义。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/e1c66c8f-4396-45be-afe0-316727d1a70c"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/e1c66c8f-4396-45be-afe0-316727d1a70c/",
+    "source": "Not a combo guide. Hidden carry. Get Frostbrand if you do not know how to orb walk.",
+    "finding": "Frostbrand 可能为 Icebrand 或 Frostwolf’s Skull 的误称，现有源清单不能唯一确认，译文不再将其虚构为“霜印”。",
+    "action": "Frostbrand 可能为 Icebrand 或 Frostwolf’s Skull 的误称，现有源清单不能唯一确认，译文不再将其虚构为“霜印”。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/dc8461ef-7959-4bc7-9a66-c686ef5ec0a8"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/dc8461ef-7959-4bc7-9a66-c686ef5ec0a8/",
+    "source": "avoid yellow armor like the fkin Slither aids unless ur penis is smol.",
+    "finding": "yellow armor 未命名具体装备；该横冲猛兽攻略物品清单也无法唯一确认，保持原文颜色泛称，不推断成恶魔胸甲等确定物品。",
+    "action": "yellow armor 未命名具体装备；该横冲猛兽攻略物品清单也无法唯一确认，保持原文颜色泛称，不推断成恶魔胸甲等确定物品。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/eb8a099d-fecc-48e4-a6c8-e316acd6c365"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/eb8a099d-fecc-48e4-a6c8-e316acd6c365/",
+    "source": "Ya rosclot tru meed damage dem up boi now stay tic bombaclot.",
+    "finding": "包含牙买加式拼写、脏话及不完整押韵语句，无法可靠确定完整含义；现译文已明确标注含义不明并保留原文，未伪造中文玩法解释。",
+    "action": "包含牙买加式拼写、脏话及不完整押韵语句，无法可靠确定完整含义；现译文已明确标注含义不明并保留原文，未伪造中文玩法解释。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/3a23e694-d9b9-46f6-8f3d-b24c8250f4d3"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/3a23e694-d9b9-46f6-8f3d-b24c8250f4d3/",
+    "source": "Kane Lunar : Offlane",
+    "finding": "Lunar 在标题中是独立着色词，既可能是别名也可能是风格标签，源作者 Kim22 并不能确认其是否应意译为月光；留交标题/术语总审处理。",
+    "action": "Lunar 在标题中是独立着色词，既可能是别名也可能是风格标签，源作者 Kim22 并不能确认其是否应意译为月光；留交标题/术语总审处理。 已采用：凯恩 Lunar：劣势路。Lunar 是未解释的着色标签，保留以免将可能的专名误当月光描述。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/c22e12e5-829d-49b1-bd09-700107ac93c3"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/c22e12e5-829d-49b1-bd09-700107ac93c3/",
+    "source": "Root Unholy is Here",
+    "finding": "Root Unholy 是极短标题，源文未说明它是专名、梗还是普通修饰语，无法确认“邪恶之根”这一意译。",
+    "action": "Root Unholy 是极短标题，源文未说明它是专名、梗还是普通修饰语，无法确认“邪恶之根”这一意译。 已采用：Root Unholy 登场。Root Unholy 是否为专名无法确认，保留其原词，不断言为邪恶之根。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/c72fe2e3-e255-4c02-85f8-db8303ec18cf"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/c72fe2e3-e255-4c02-85f8-db8303ec18cf/",
+    "source": "Master Succubus Carry",
+    "finding": "Master Succubus Carry 是极短描述，Master 可作精通的动词或大师称谓；没有额外说明，不将其确认为大师之杖路线。",
+    "action": "Master Succubus Carry 是极短描述，Master 可作精通的动词或大师称谓；没有额外说明，不将其确认为大师之杖路线。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/406276c8-eb0c-4e62-bd2f-72591c3929c1"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/406276c8-eb0c-4e62-bd2f-72591c3929c1/",
+    "source": "Master Ophelia Carry",
+    "finding": "Master Ophelia Carry 是极短描述，Master 可作精通的动词或大师称谓；没有额外说明，不将其确认为大师之杖路线。",
+    "action": "Master Ophelia Carry 是极短描述，Master 可作精通的动词或大师称谓；没有额外说明，不将其确认为大师之杖路线。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/eec29061-a31a-42f7-b6b9-dac6a997587c"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/eec29061-a31a-42f7-b6b9-dac6a997587c/",
+    "source": "It's easy to play. Prioritize level 3, then level 2. Nothing complicated. Try to use your leveling book to reach level 16 quickly. This character isn't good with magic damage boosters. Its main skills are debuffs and pillars, so they won't have much effect on it.",
+    "finding": "level 3 / level 2 为原文省略用法；Hero_VoodooJester 的 levelGuide 先将第三技能升满，故译文按第三、第二技能理解。“pillars”是作者对召唤物的口语称呼，保留为召唤柱，未改写作者玩法判断。",
+    "action": "level 3 / level 2 为原文省略用法；Hero_VoodooJester 的 levelGuide 先将第三技能升满，故译文按第三、第二技能理解。“pillars”是作者对召唤物的口语称呼，保留为召唤柱，未改写作者玩法判断。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/14028556-852d-48be-9a9f-cb8001232754"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/14028556-852d-48be-9a9f-cb8001232754/",
+    "source": "Zephyr is a hard carry that can be played in any lane due to his high mobility. He excels in the short lane where he can farm quickly and transition into a global threat with his ultimate. Use Zephyr's Grace to dodge projectiles and position for kills.",
+    "finding": "原攻略提及 Zephyr’s Grace 与全图大招；现有译文已标明该技能未出现于当前图鉴，保留原作者说法而非擅自补成现版本机制。",
+    "action": "原攻略提及 Zephyr’s Grace 与全图大招；现有译文已标明该技能未出现于当前图鉴，保留原作者说法而非擅自补成现版本机制。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/33c13f70-0c10-4acf-899f-ab6e019c881c"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/33c13f70-0c10-4acf-899f-ab6e019c881c/",
+    "source": "Maliken is a carry hero that builds both mobility and survivability items in order to chase down opposing damage dealers with Corrupted Conduit. The more damage you drain, the stronger you become!",
+    "finding": "原攻略将 Corrupted Conduit 写到 Maliken 名下，现有译文已明确标注来源混淆并保留原意，未把源文错误改写成新的英雄机制。",
+    "action": "原攻略将 Corrupted Conduit 写到 Maliken 名下，现有译文已明确标注来源混淆并保留原意，未把源文错误改写成新的英雄机制。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guides.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/431dd418-4bd0-4a26-b81e-38ef7896d16e"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/431dd418-4bd0-4a26-b81e-38ef7896d16e/",
+    "source": "THEY ARE ALL > 1500",
+    "finding": "THEY ARE ALL > 1500 的作者批评语境可能暗示低分，但原文确为 >；不把比较符号自行改成 <。",
+    "action": "THEY ARE ALL > 1500 的作者批评语境可能暗示低分，但原文确为 >；不把比较符号自行改成 <。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/3004f110-e088-4718-a840-c7ba1e0b7a12"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/3004f110-e088-4718-a840-c7ba1e0b7a12/",
+    "source": "Core Codex is CC",
+    "finding": "Core Codex is CC 可能是 Core Codex 缩写，也可能是伤害即控制的玩笑；旧译“负责控制”过于实指，但没有足够证据确定作者意图，不擅改 Codex 的游戏机制。建议若人工润色，保留原文 CC 或加引号表达玩笑。",
+    "action": "Core Codex is CC 可能是 Core Codex 缩写，也可能是伤害即控制的玩笑；旧译“负责控制”过于实指，但没有足够证据确定作者意图，不擅改 Codex 的游戏机制。建议若人工润色，保留原文 CC 或加引号表达玩笑。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/e7361428-2f96-4012-8723-779505cab754"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/e7361428-2f96-4012-8723-779505cab754/",
+    "source": "Easy items for W",
+    "finding": "Easy items for W 的 W 可能是 win，也可能指 W 技能。攻略为 Slither，列表为一般法系核心装；仅此不足以确定，不将配合 W 强行改成获胜。",
+    "action": "Easy items for W 的 W 可能是 win，也可能指 W 技能。攻略为 Slither，列表为一般法系核心装；仅此不足以确定，不将配合 W 强行改成获胜。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/92ee52b0-f5dc-4da1-b9e9-b751b1c610d5"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/92ee52b0-f5dc-4da1-b9e9-b751b1c610d5/",
+    "source": "Asset Commander",
+    "finding": "Asset Commander 是 Hellbringer 自拟标题，可能指召唤物等军事资产；未证实为其他实体/人名，保留。",
+    "action": "Asset Commander 是 Hellbringer 自拟标题，可能指召唤物等军事资产；未证实为其他实体/人名，保留。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/fccd129e-9f84-4e2d-92d2-8411e5454071"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/fccd129e-9f84-4e2d-92d2-8411e5454071/",
+    "source": "Get Martyr 1st",
+    "finding": "Get Martyr 1st 的 get 可能是优先选英雄或优先针对；正文只介绍辅助打法，未提供确证，保留原意范围。",
+    "action": "Get Martyr 1st 的 get 可能是优先选英雄或优先针对；正文只介绍辅助打法，未提供确证，保留原意范围。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/fd0ad5d8-2c83-4727-8236-78aab6e82f72"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/fd0ad5d8-2c83-4727-8236-78aab6e82f72/",
+    "source": "No Mad So Bad",
+    "finding": "No Mad So Bad 对应 Hero_Nomad，显然有拆词双关。现译“没了游牧者，太惨了”存在添加缺席语义的风险，但源标题无说明，无法可靠确定褒贬对象；交 root 标题上下文复核，不强行创造新的双关。",
+    "action": "No Mad So Bad 对应 Hero_Nomad，显然有拆词双关。现译“没了游牧者，太惨了”存在添加缺席语义的风险，但源标题无说明，无法可靠确定褒贬对象；交 root 标题上下文复核，不强行创造新的双关。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/0e57c77e-a639-480a-9783-46d204e73e3c"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/0e57c77e-a639-480a-9783-46d204e73e3c/",
+    "source": "FOR PWNZ0R3D",
+    "finding": "FOR PWNZ0R3D 为 Ravenor 攻略高价装备分类；PWNZ0R3D 可能是 pwned/pwnzor 的网络写法，也可能是玩家称呼。源作者为 GHETTOBLASTER，无明确释义，不把它直接当作另一位作者或确定的动作。",
+    "action": "FOR PWNZ0R3D 为 Ravenor 攻略高价装备分类；PWNZ0R3D 可能是 pwned/pwnzor 的网络写法，也可能是玩家称呼。源作者为 GHETTOBLASTER，无明确释义，不把它直接当作另一位作者或确定的动作。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/a631b3d6-48fd-4990-aa8b-f3d91a38caee"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/a631b3d6-48fd-4990-aa8b-f3d91a38caee/",
+    "source": "PYROMANDER",
+    "finding": "PYROMANDER 在 Hero_Pyromancer 攻略中；可能是作者把 Pyromancer 与 salamander/Charmander 合成的玩笑，也可能只是拼写错误。无法断言现译“火焰蜥蜴”错误，保留并记录。",
+    "action": "PYROMANDER 在 Hero_Pyromancer 攻略中；可能是作者把 Pyromancer 与 salamander/Charmander 合成的玩笑，也可能只是拼写错误。无法断言现译“火焰蜥蜴”错误，保留并记录。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/ab7e5ede-7e14-4a1a-8a6d-3f0c95e0d404"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/ab7e5ede-7e14-4a1a-8a6d-3f0c95e0d404/",
+    "source": "Penesis",
+    "finding": "保留 Penesis 的原词，不对可能的 Kinesis 谐音/粗俗双关作无依据展开；已移除错误的“作者自造标题”注释。",
+    "action": "保留 Penesis 的原词，不对可能的 Kinesis 谐音/粗俗双关作无依据展开；已移除错误的“作者自造标题”注释。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/cce18333-63c3-4e05-bb5e-6d20a5ea1afc"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/cce18333-63c3-4e05-bb5e-6d20a5ea1afc/",
+    "source": "GAS",
+    "finding": "GAS 是 Monarch 的无正文标题；可能与气体/花粉意象或 slang 有关，未证明另有所指，保留。",
+    "action": "GAS 是 Monarch 的无正文标题；可能与气体/花粉意象或 slang 有关，未证明另有所指，保留。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-guide-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/dd8889d4-8249-4d81-bf22-01527cf39e00"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/dd8889d4-8249-4d81-bf22-01527cf39e00/",
+    "source": ":O Power Slasher :O",
+    "finding": "Power Slasher 的 Power 可能是威力，也可能是玩家称谓；该页英雄是 Aluna，不能据标题臆造力量出装含义。",
+    "action": "Power Slasher 的 Power 可能是威力，也可能是玩家称谓；该页英雄是 Aluna，不能据标题臆造力量出装含义。 已采用：:O 强力斩击者 :O。Power 的一般强力义不暗示力量属性或特定出装。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/7dbd022a-6935-4695-947a-745159b492ab"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/7dbd022a-6935-4695-947a-745159b492ab/",
+    "source": "iJugg's East Martyr",
+    "finding": "East Martyr 中 East 可能是作者文字，也可能是 Easy 拼错；正文不能证实。",
+    "action": "East Martyr 中 East 可能是作者文字，也可能是 Easy 拼错；正文不能证实。 不擅自把 East 改成 Easy。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/cd0b4a12-9553-4512-9225-876f06984728"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/cd0b4a12-9553-4512-9225-876f06984728/",
+    "source": "FOMD Hooker on Fig",
+    "finding": "Hooker on Fig 中 Fig 的含义及句法关系不明确，正文未解释。",
+    "action": "Hooker on Fig 中 Fig 的含义及句法关系不明确，正文未解释。 未凭空重建作者句意。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/f59097d2-ba20-45f5-85fd-65e44186a300"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/f59097d2-ba20-45f5-85fd-65e44186a300/",
+    "source": "insanebroflintsoft",
+    "finding": "insanebro 可能是昵称，原译为“疯狂兄弟”；元数据作者为 hidden_pool，不能确认是否指另一个人。",
+    "action": "insanebro 可能是昵称，原译为“疯狂兄弟”；元数据作者为 hidden_pool，不能确认是否指另一个人。 已采用：insanebro 的弗林特·兽木半辅助。不能确认 insanebro 是普通词组还是玩家称谓，保留该拼写；英雄和定位译明。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/61bc58e0-3777-4d65-b816-5e4959694dbe"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/61bc58e0-3777-4d65-b816-5e4959694dbe/",
+    "source": "Mid war WS Killer",
+    "finding": "WS Killer 重复杀手一词可能是作者强调、流派名或自定义称谓，正文无说明。",
+    "action": "WS Killer 重复杀手一词可能是作者强调、流派名或自定义称谓，正文无说明。 未擅自改写为特定玩法。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/8f95ab50-2890-47ef-98c9-2b76e7af1c59"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/8f95ab50-2890-47ef-98c9-2b76e7af1c59/",
+    "source": "Cubata con Hielo",
+    "finding": "Cubata 的具体配酒可能因语境不同；当前译文指定朗姆可乐，页面不能独立核实。",
+    "action": "Cubata 的具体配酒可能因语境不同；当前译文指定朗姆可乐，页面不能独立核实。 已采用：Cubata（加冰）。保留原词 Cubata，仅翻译明确的加冰，撤销未经证实的朗姆可乐具体配方。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/8d03f909-d31d-401c-a047-a596feb3b414"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/8d03f909-d31d-401c-a047-a596feb3b414/",
+    "source": "Immoral Salforis",
+    "finding": "源题明确为 Immoral Salforis（不道德），不能自动改为 Immortal（不朽）。",
+    "action": "源题明确为 Immoral Salforis（不道德），不能自动改为 Immortal（不朽）。 保留原题笑话／拼写。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/1f062526-a355-4b5f-8163-dffc47730fa1"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/1f062526-a355-4b5f-8163-dffc47730fa1/",
+    "source": "MID | CARRY TOP",
+    "finding": "MID | CARRY TOP 中 TOP 很可能指上路，但也可能是“顶级”评价；页面仅标核心，无额外正文。",
+    "action": "MID | CARRY TOP 中 TOP 很可能指上路，但也可能是“顶级”评价；页面仅标核心，无额外正文。 已采用：中单 | 核心 TOP。TOP 可能指上路或顶级，保留原词而不替作者裁定。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/aebcab87-fb8e-46da-8b65-cf548ca3e5f8"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/aebcab87-fb8e-46da-8b65-cf548ca3e5f8/",
+    "source": "Magnus Hard sup",
+    "finding": "原题 Magnus 与英雄元数据 Magmus 不同，无法判断是否故意沿用别名。",
+    "action": "原题 Magnus 与英雄元数据 Magmus 不同，无法判断是否故意沿用别名。 保留 Magnus 并括注实际英雄熔岩巨人。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/3974db55-f525-4512-b71d-71112856ff01"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/3974db55-f525-4512-b71d-71112856ff01/",
+    "source": "God of midwar",
+    "finding": "标题写 Midwar，但页面地图元数据为卡尔达瓦森林。",
+    "action": "标题写 Midwar，但页面地图元数据为卡尔达瓦森林。 只修复标题 of 的语义，不改作者地图或标题事实。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/f08450cd-c240-4eb5-96bb-20b8876638fb"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/f08450cd-c240-4eb5-96bb-20b8876638fb/",
+    "source": "Scout for FB",
+    "finding": "FB 可能是 First Blood，也可能是人名、平台或其他缩写；正文只说是作者自己的攻略。",
+    "action": "FB 可能是 First Blood，也可能是人名、平台或其他缩写；正文只说是作者自己的攻略。 不臆断为一血或弗林特。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/efc34c5e-dbcd-40e2-a77f-8c4157fe62ca"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/efc34c5e-dbcd-40e2-a77f-8c4157fe62ca/",
+    "source": "Skin Shot Fb",
+    "finding": "Skin Shot 可能是作者用语、名字或 Skill Shot 的拼写问题；原译“剥皮射击”缺乏上下文支持。",
+    "action": "Skin Shot 可能是作者用语、名字或 Skill Shot 的拼写问题；原译“剥皮射击”缺乏上下文支持。 已采用：Skin Shot 弗林特·兽木。Skin Shot 含义未被正文解释，不臆译为剥皮射击这一技能或玩法。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/2392278e-b112-4614-9215-a2c9694a9c40"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/2392278e-b112-4614-9215-a2c9694a9c40/",
+    "source": "MW FA AGIC",
+    "finding": "AGIC 无展开，不能证实是敏捷核心的缩写，亦不应擅自补成 MAGIC。",
+    "action": "AGIC 无展开，不能证实是敏捷核心的缩写，亦不应擅自补成 MAGIC。 撤销无证据的展开，保留 AGIC。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/f4699301-25ab-4dab-bb77-ded84f82056d"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/f4699301-25ab-4dab-bb77-ded84f82056d/",
+    "source": "Werebeast?",
+    "finding": "Werebeast 的含义接近兽化者／能变成兽的人，标题对应 War Beast，但不一定只指狼。",
+    "action": "Werebeast 的含义接近兽化者／能变成兽的人，标题对应 War Beast，但不一定只指狼。 保留泛称“兽人”，没有强制改成狼人或新增设定。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/39a25ac8-57d2-4ae7-88fd-76082eced9a5"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/39a25ac8-57d2-4ae7-88fd-76082eced9a5/",
+    "source": "4 All N",
+    "finding": "4 All N 是未解释的作者短语／缩写。",
+    "action": "4 All N 是未解释的作者短语／缩写。 保留原有未展开部分，不杜撰 N。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/58741f96-bd34-433c-9595-4cacb3861b58"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/58741f96-bd34-433c-9595-4cacb3861b58/",
+    "source": "KANE TH",
+    "finding": "TH 可能是 Thai、Thailand、语言标签或作者标记，源页无说明。",
+    "action": "TH 可能是 Thai、Thailand、语言标签或作者标记，源页无说明。 已采用：凯恩 TH。TH 的展开未得到源文确认，撤销确定译成泰国。",
+    "audit_report": "translation-accuracy-title-tail.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/05248a83-f30b-4b43-a15f-961894204c9b"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/05248a83-f30b-4b43-a15f-961894204c9b/",
+    "source": "FOMD Grappling Shot Creampie",
+    "finding": "Creampie 为玩家标题俚语/双关，无法据装备推导独特战术；未改写成具体机制。",
+    "action": "Creampie 为玩家标题俚语/双关，无法据装备推导独特战术；未改写成具体机制。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/94523d5c-0b1c-4cff-a775-f91c7e38ccde"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/94523d5c-0b1c-4cff-a775-f91c7e38ccde/",
+    "source": "Temp Abandon lane to JG at 3",
+    "finding": "at 3 未明写单位；3级符合加点上下文，但原作者未明确，不能据译文作为机制数值依据。",
+    "action": "at 3 未明写单位；3级符合加点上下文，但原作者未明确，不能据译文作为机制数值依据。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/d51b73bf-d2a6-4884-aad0-3860246c115a"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/d51b73bf-d2a6-4884-aad0-3860246c115a/",
+    "source": "MW Real Count Tank Hero",
+    "finding": "Real Count 的语义不明，移除无依据的伯爵译法，保留待核词。",
+    "action": "Real Count 的语义不明，移除无依据的伯爵译法，保留待核词。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/a0b1dcac-b41c-4c39-8c21-afa038ce6adb"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/a0b1dcac-b41c-4c39-8c21-afa038ce6adb/",
+    "source": "offlane midas w/ heart2",
+    "finding": "heart2 的 heart 对应比蒙之心，2 的含义未说明，保留原词。",
+    "action": "heart2 的 heart 对应比蒙之心，2 的含义未说明，保留原词。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/885a21e9-de82-4e59-a59e-f7a08bc6075e"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/885a21e9-de82-4e59-a59e-f7a08bc6075e/",
+    "source": "Super Vip VD MasterNan",
+    "finding": "VD 无可靠展开，保留玩家简称；攻略实际英雄为翡翠守望者。",
+    "action": "VD 无可靠展开，保留玩家简称；攻略实际英雄为翡翠守望者。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  },
+  {
+    "topic": "攻略原文待核",
+    "routes": [
+      "/guides/a56b1fff-de68-4fce-9ad9-6b04230c3aff"
+    ],
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/a56b1fff-de68-4fce-9ad9-6b04230c3aff/",
+    "source": "Midwars No Elemental Guide",
+    "finding": "标题与正文明确不学元素化身/W，但加点表在22–25级仍安排W。保留标题/正文原意和原始加点，记录来源内部矛盾。",
+    "action": "标题与正文明确不学元素化身/W，但加点表在22–25级仍安排W。保留标题/正文原意和原始加点，记录来源内部矛盾。 保留原文可确定的含义；无法确定的内容未当作已验证机制。",
+    "audit_report": "translation-accuracy-titles.json"
+  }
+]

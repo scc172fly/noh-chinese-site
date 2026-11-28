@@ -1,0 +1,230 @@
+{
+  "audit_date": "2026-11-28",
+  "status": "completed_and_validated",
+  "review_method": "AI辅助逐项对照本地原文快照与译文；多分工交叉复核，按实际页面清单补查；不声称人工认证或游戏客户端实测。",
+  "scope": {
+    "heroes": 111,
+    "ability_name_records": 573,
+    "ability_distinct_names": 559,
+    "item_detail_pages": 196,
+    "item_data_names": 210,
+    "mechanics": 60,
+    "maps": 2,
+    "bosses": 2,
+    "mobs": 38,
+    "patch_notes": 34,
+    "guide_detail_pages": 2591,
+    "guide_original_title_keys": 2021,
+    "guide_other_text_keys": 3042,
+    "guide_canonical_keys": 725,
+    "baseline_rendered_unique_translation_keys": 13134,
+    "baseline_rendered_translation_instances": 163094,
+    "extra_attribute_and_metadata_keys": 1292,
+    "documented_reviewed_key_union": 15549,
+    "baseline_unreviewed_translation_keys": 0,
+    "extra_build_usage_keys": 388,
+    "current_rendered_unique_translation_keys": 13130,
+    "used_translation_keys": 14673
+  },
+  "override_files": {
+    "overrides-audit-attrs-a.json": 1,
+    "overrides-audit-attrs-b.json": 39,
+    "overrides-audit-core.json": 34,
+    "overrides-audit-guide-tail.json": 26,
+    "overrides-audit-guides.json": 89,
+    "overrides-audit-inventory.json": 12,
+    "overrides-audit-items-patches.json": 64,
+    "overrides-audit-source-metadata.json": 13,
+    "overrides-audit-title-tail.json": 51,
+    "overrides-audit-titles.json": 107,
+    "overrides-audit-uncertain-labels.json": 8,
+    "overrides-audit-usage.json": 2,
+    "overrides-audit-zz-consistency.json": 52
+  },
+  "unique_audit_override_keys": 498,
+  "canonical_term_changes": [
+    {
+      "en": "Monkey King",
+      "before": "孙悟空",
+      "after": "美猴王",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Spine Burst",
+      "before": "背刺爆发",
+      "after": "尖刺爆发",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Galvanize",
+      "before": "电激",
+      "after": "振奋战吼",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Mass Control",
+      "before": "质量控制",
+      "after": "群体操控",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Weed Field",
+      "before": "杂草领域",
+      "after": "海草领域",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Feint's Siphon",
+      "before": "佯攻汲取",
+      "after": "费恩特之汲取",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "The King's Marksmanship",
+      "before": "王者枪术",
+      "after": "王者神射",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    },
+    {
+      "en": "Feint",
+      "before": null,
+      "after": "费恩特",
+      "reason": "统一站点专名；技能语义依据相应英雄说明与原站补丁，非声称历史官方中文名。"
+    }
+  ],
+  "source_issue_records": 68,
+  "scope_limits": [
+    "范围为当前保存的公开快照，不代表后续新增内容或登录后内容。",
+    "原站不少段落本身已是中文；对照其保存的源节点，未虚称取得未保存的独立英文版本。",
+    "图片/视频画面文字和音轨未重新制作。",
+    "未将不明确的玩家简称、源文矛盾、旧版攻略写成确定的现版本机制。"
+  ],
+  "context_fixes_expected": [
+    "Gold 礼包档位/货币",
+    "Frames 头像框/动画帧",
+    "OP 英雄/物品图标",
+    "War 攻略名的英雄指代",
+    "Damage 攻击力条目",
+    "Starting Items 出门/对线阶段"
+  ],
+  "final_output_validation": {
+    "status": "passed",
+    "html_pages": 3177,
+    "indexed_pages": 3163,
+    "current_rendered_unique_translation_keys": 13130,
+    "current_rendered_translation_instances": 163089,
+    "unreviewed_rendered_keys": 0,
+    "used_translation_keys": 14673,
+    "unreviewed_used_keys": 0,
+    "exact_audit_override_keys": 498,
+    "effective_exact_audit_override_keys": 498,
+    "audit_override_keys_used_in_build": 437,
+    "audit_override_keys_not_used_in_build": [
+      "Accursed soft support guide for Heroes of Newerth by lazyloafs. Core items: Abyssal Skull, Frostburn and Brutalizer. Skill order and item build for…",
+      "Alchemist Ogre: HoN Creep | Heroes of Newerth",
+      "Andromeda hard support guide for Heroes of Newerth by Moundruh. Core items: Striders, Blood Chalice and Power Supply. Skill order and item build for…",
+      "Antling: HoN Creep | Heroes of Newerth",
+      "Antlore Healer: HoN Creep | Heroes of Newerth",
+      "Antlore Necromancer: HoN Creep | Heroes of Newerth",
+      "Armadon is a semi-carry tank hero that can be played in any lane. His playstyle revolves around being in the face of enemies continuously using Spine Burst and absorbing damage with Armordillo. Build items depending on your team composition.",
+      "Be credited as one of the testers who built the future of Newerth.",
+      "Catman Champion: HoN Creep | Heroes of Newerth",
+      "Catman Soldier: HoN Creep | Heroes of Newerth",
+      "Chiprel: HoN Creep | Heroes of Newerth",
+      "Corrupted Disciple offlane guide for Heroes of Newerth by samelakite. Core items: Dawnbringer, Energizer and Ghost Marchers. Skill order and item build…",
+      "Damage: HoN Game Mechanic | Heroes of Newerth",
+      "Dragon Master: HoN Creep | Heroes of Newerth",
+      "Dragon: HoN Creep | Heroes of Newerth",
+      "Dreadbeetle Queen: HoN Creep | Heroes of Newerth",
+      "Dreadbeetle: HoN Creep | Heroes of Newerth",
+      "Earthoc: HoN Creep | Heroes of Newerth",
+      "Ebula: HoN Creep | Heroes of Newerth",
+      "Electrician offlane guide for Heroes of Newerth by meuq. Core items: Power Supply, Protective Talisman and Marchers. Skill order and item build for…",
+      "Ellonia soft support guide for Heroes of Newerth by Zamorakism. Core items: Desert Scream, Grimoire of Power and Kuldra's Sheepstick. Skill order and…",
+      "Fire Ogre: HoN Creep | Heroes of Newerth",
+      "Goatar: HoN Creep | Heroes of Newerth",
+      "HoN Items: Costs, Stats and Builds | Heroes of Newerth",
+      "Ice Ogre: HoN Creep | Heroes of Newerth",
+      "Kinesis soft support guide for Heroes of Newerth by Wii_RacerD2jsp. ~~Use W before ult~~ combo when ulting: Use all W charges (DON'T use E) -> ult, then…",
+      "Kraken mid guide for Heroes of Newerth by jukemasterer. Core items: Master's Legacy, Psionic Hood and Daemonic Breastplate. Skill order and item build…",
+      "Lane Melee Creep: HoN Creep | Heroes of Newerth",
+      "Lane Ranged Creep: HoN Creep | Heroes of Newerth",
+      "Lane Siege Creep: HoN Creep | Heroes of Newerth",
+      "Minotaur: HoN Creep | Heroes of Newerth",
+      "Monkey King carry guide for Heroes of Newerth by PALAD1N. Core items: Protective Talisman, Power Supply and Blood Chalice. Skill order and item build for…",
+      "Monkey King mid guide for Heroes of Newerth by SHINONSAMA. Core items: Bottle (3/3), Power Supply and Ghost Marchers. Skill order and item build for…",
+      "Myrmidon is an aggressive support hero that is best paired with a line-stunning initiator or a carry with lockdown as setup for Weed Field. Continuously use Magic Carp and Weed Field as they have low cooldowns and later transition into a semi-carry by acquiring a Staff of the Master.",
+      "NICKET'S MONKEY KING",
+      "Nick Caras, also known as BreakyCPK, Director of Communications at Kongor Studios, added: “Heroes of Newerth has always held a special place in the hearts of players, and with HoN: Reborn, we’ve kept what made the game unique while upgrading everything around it. Our partnership with Garena has been essential in making this a reality, and we can’t wait for players to jump back into Newerth.”",
+      "Predasaur Crusher: HoN Creep | Heroes of Newerth",
+      "Predasaur: HoN Creep | Heroes of Newerth",
+      "Pustula: HoN Creep | Heroes of Newerth",
+      "Screacher: HoN Creep | Heroes of Newerth",
+      "Skeleton King: HoN Creep | Heroes of Newerth",
+      "Snotter Boss: HoN Creep | Heroes of Newerth",
+      "Snottling: HoN Creep | Heroes of Newerth",
+      "Sporespitter: HoN Creep | Heroes of Newerth",
+      "Submit a Highlight | Heroes of Newerth",
+      "Superior Magic Damage",
+      "The battle has begun - HoN Reborn is now open to all players! Experience new content, refined balance, and an ever-growing community united to restore Newerth.",
+      "Torturer carry guide for Heroes of Newerth by ThymeTime. Core items: Blood Chalice, Ghost Marchers and Energizer. Skill order and item build for Midwars.",
+      "Undead Warrior: HoN Creep | Heroes of Newerth",
+      "Vagabond Assassin: HoN Creep | Heroes of Newerth",
+      "Vagabond Leader: HoN Creep | Heroes of Newerth",
+      "Vagabond: HoN Creep | Heroes of Newerth",
+      "Vulture Lord: HoN Creep | Heroes of Newerth",
+      "Werebeast Enchanter: HoN Creep | Heroes of Newerth",
+      "Werebeast: HoN Creep | Heroes of Newerth",
+      "Wild Hunter: HoN Creep | Heroes of Newerth",
+      "Wolf Commander: HoN Creep | Heroes of Newerth",
+      "Wolf: HoN Creep | Heroes of Newerth",
+      "Wretched Hag mid guide for Heroes of Newerth by what_you_got. Wretched Hag is a semi-carry that boasts high AOE magic damage burst with Sonar Scream and…",
+      "Wretched Hag suicide guide for Heroes of Newerth by meuq. Core items: Striders, Blood Chalice and Power Supply. Skill order and item build for Forests of…",
+      "of Newerth"
+    ],
+    "rendered_key_value_sets_changed": 460,
+    "newly_wrapped_translated_keys": [
+      "100% RageBait"
+    ],
+    "no_longer_wrapped_source_keys": [
+      "B O S S A T E M P O",
+      "B O S S A T E M P O – 2.0",
+      "DirectX 版本",
+      "Garena 是全球领先的网络游戏开发商和发行商。根据 data.ai 的数据，其自主研发的移动端大逃杀游戏《Free Fire》在 2019 年至 2021 年间是全球下载量最高的手机游戏，并在 2022 年和 2023 年成为全球下载量最高的移动端大逃杀游戏。",
+      "Penesis"
+    ],
+    "numeric_review_required": 0,
+    "structural_errors": 0,
+    "missing_translation_keys": 0,
+    "monkey_king_name_check": {
+      "chosen_name": "美猴王",
+      "visible_occurrences": 154,
+      "pages": 41,
+      "wrong_aliases_found": []
+    },
+    "gold_pack_pages": [
+      "/patch-notes/0.13.1"
+    ],
+    "context_applied": {
+      "War": 3,
+      "Damage": 5,
+      "OP": 3,
+      "Frames": 1,
+      "Gold": 9
+    },
+    "starting_items_restored_to_starting": 2,
+    "starting_items_confirmed_laning": 7,
+    "generic_terms_preserved": {
+      "Gold": "金币",
+      "True Strike": "必中"
+    },
+    "video_coverage": {
+      "source_videos": 25,
+      "restored_videos": 25,
+      "video_pages": 21,
+      "passed": true
+    },
+    "check_scope": "语义审查已有逐条清单；此文件检查最终生成内容的覆盖、覆盖表生效、精确上下文、译名、数值与页面完整性。未新增浏览器或游戏客户端实测。"
+  },
+  "source_issue_note": "68条是来源冲突、歧义、旧版或范围限制记录，并非68条确认的翻译错误；未伪造统一机制。"
+}

@@ -1,0 +1,1089 @@
+{
+  "unique_preserved_labels": 95,
+  "ordinary_english_title_prose_pending": 0,
+  "unverified_non_english_custom_labels": [
+    "Kor 4 Dai Bor",
+    "Peh Jah Nam ja Tak",
+    "อีอี"
+  ],
+  "labels": [
+    {
+      "title": "Syzyty",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/184d49dc-8d39-4458-ade7-1b7b3687dc7d"
+      ],
+      "authors": [
+        "Syzyty"
+      ]
+    },
+    {
+      "title": "ParAL",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/6e7c7990-55e3-4bf2-876b-bbd3b943b4c1"
+      ],
+      "authors": [
+        "yopa11"
+      ]
+    },
+    {
+      "title": "ChaoPopzNaJa",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/03d05398-664f-46a2-ae5f-a200027712be",
+        "https://heroesofnewerth.com/zh-hans/guides/7395f6c3-bc0e-4d7b-ba02-5f84d8dbbca7"
+      ],
+      "authors": [
+        "ChaoPopzNaJa"
+      ]
+    },
+    {
+      "title": "CodexMaster69",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/4a2c7520-7547-4374-ab59-18033eed6c76",
+        "https://heroesofnewerth.com/zh-hans/guides/3b7ec174-e972-4ee4-91f6-ff951d250f1f",
+        "https://heroesofnewerth.com/zh-hans/guides/32f5a9f8-f4c8-4193-8ef7-835c6073bf7c"
+      ],
+      "authors": [
+        "CodexMaster69"
+      ]
+    },
+    {
+      "title": "AsuG",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/0d0675cc-1350-4d98-a157-832995779f8d",
+        "https://heroesofnewerth.com/zh-hans/guides/21feebbd-6ba7-42c2-8a1d-4b56ac89bc3a",
+        "https://heroesofnewerth.com/zh-hans/guides/dba75aa1-5e0e-4935-b196-93752e6086ef",
+        "https://heroesofnewerth.com/zh-hans/guides/b6fed63b-300e-480d-b16f-0a7c820f8fb9",
+        "https://heroesofnewerth.com/zh-hans/guides/4ced2cbe-646a-4d10-bf74-64b022431e2f",
+        "https://heroesofnewerth.com/zh-hans/guides/60fb2c1c-53c2-4627-be9b-489315d0454a",
+        "https://heroesofnewerth.com/zh-hans/guides/74c8820c-826e-40fe-a820-971fbaaa4d48",
+        "https://heroesofnewerth.com/zh-hans/guides/3804c735-bd7a-4516-a7c8-597a1e0ce593",
+        "https://heroesofnewerth.com/zh-hans/guides/3ff7c738-45a4-472b-9e4a-d0c3d4f95896",
+        "https://heroesofnewerth.com/zh-hans/guides/48b1340a-336c-483c-832c-b79c36d460dc",
+        "https://heroesofnewerth.com/zh-hans/guides/cf4bcb88-ab38-4ab7-a930-4fa5f9fe6247",
+        "https://heroesofnewerth.com/zh-hans/guides/5e4a2d01-37a0-46a7-bcd4-c102e54f0d7a",
+        "https://heroesofnewerth.com/zh-hans/guides/86fa58f0-f13e-44c9-a666-db2054f051d8",
+        "https://heroesofnewerth.com/zh-hans/guides/ef20716d-7903-4546-8fee-2c765d856b35",
+        "https://heroesofnewerth.com/zh-hans/guides/dd5f4204-1b47-4a8a-8f1c-725e0e13fe08",
+        "https://heroesofnewerth.com/zh-hans/guides/2bea316d-1e23-4ac2-a58c-bdfc734381d6",
+        "https://heroesofnewerth.com/zh-hans/guides/0606fcdc-04f1-4221-ad2d-afe78b86da99",
+        "https://heroesofnewerth.com/zh-hans/guides/35303217-9558-44c4-907b-ad9e479165ae",
+        "https://heroesofnewerth.com/zh-hans/guides/32dc2bf8-8c93-4248-baf2-3fb9457a392f",
+        "https://heroesofnewerth.com/zh-hans/guides/9c7bf2d2-e537-4e0f-904f-bf82a2bf3053",
+        "https://heroesofnewerth.com/zh-hans/guides/2eb54b75-625a-48ab-9c05-3577e8a8a728",
+        "https://heroesofnewerth.com/zh-hans/guides/3cfb2a28-f480-468c-b253-fd45acd31725"
+      ],
+      "authors": [
+        "AsuG"
+      ]
+    },
+    {
+      "title": "Pond",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/1d63530d-ddf3-48d6-aa76-1126045f59f9",
+        "https://heroesofnewerth.com/zh-hans/guides/dec1ffa5-a349-4274-8c22-c06b74859361",
+        "https://heroesofnewerth.com/zh-hans/guides/9fd8e235-3ecb-42b7-90e7-44ac97b89447",
+        "https://heroesofnewerth.com/zh-hans/guides/570f9547-11fc-4b50-9433-762ecf229952",
+        "https://heroesofnewerth.com/zh-hans/guides/83f9f9ae-6381-411f-aaa4-537e678d5cab",
+        "https://heroesofnewerth.com/zh-hans/guides/5e473994-0bf4-422e-89cb-94989dfb35f8",
+        "https://heroesofnewerth.com/zh-hans/guides/83bda1a2-e57f-409c-9535-4f397aada089"
+      ],
+      "authors": [
+        "Krogale"
+      ]
+    },
+    {
+      "title": "Loveyou_Morethan 3000",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/7cdfb70f-4850-4ca7-bc9d-38d80156d283"
+      ],
+      "authors": [
+        "Loveyou3000"
+      ]
+    },
+    {
+      "title": "arya",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/d72550be-4a3e-49cc-997c-5a368da3a736"
+      ],
+      "authors": [
+        "MadJoke"
+      ]
+    },
+    {
+      "title": "Wowee",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/9322a263-ddf2-46f0-b232-5dfcbcc7d615"
+      ],
+      "authors": [
+        "Wowee"
+      ]
+    },
+    {
+      "title": "jaja4",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/186edcc1-ef96-42bf-bb90-4068d70209a0"
+      ],
+      "authors": [
+        "jaja44"
+      ]
+    },
+    {
+      "title": "mypriv",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/654e5e82-c4f9-40f9-92d2-df0e68bef122",
+        "https://heroesofnewerth.com/zh-hans/guides/b15a8a96-0877-4c89-af4d-f230750f5f44"
+      ],
+      "authors": [
+        "traumsp1eler"
+      ]
+    },
+    {
+      "title": "SGT_Milktash",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/9ff75437-6031-4f47-9c6f-4e8d8266e5f6"
+      ],
+      "authors": [
+        "SGT_Milktash"
+      ]
+    },
+    {
+      "title": "BubTonick",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/77b5263d-0b16-4316-bb28-5964a8ed6552"
+      ],
+      "authors": [
+        "Ricktonick"
+      ]
+    },
+    {
+      "title": "jaja44",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/91b59d44-853a-450b-89eb-58854bed9a93",
+        "https://heroesofnewerth.com/zh-hans/guides/ffc163a6-cc02-491f-9e36-8d20893b6236"
+      ],
+      "authors": [
+        "jaja44"
+      ]
+    },
+    {
+      "title": "colic",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/c729d967-9575-402c-aaf0-cfa93a64a712",
+        "https://heroesofnewerth.com/zh-hans/guides/c25772cd-a1bf-4ebb-9b97-39bf442adc71",
+        "https://heroesofnewerth.com/zh-hans/guides/52a473bf-cc72-41da-8eea-fa5178c10b9d",
+        "https://heroesofnewerth.com/zh-hans/guides/58bba4ef-7ac7-426d-9dcd-deb502791de7"
+      ],
+      "authors": [
+        "Colic"
+      ]
+    },
+    {
+      "title": "Bloodydeadxd",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e1fad924-a2d3-4192-aa93-004427cffcd2",
+        "https://heroesofnewerth.com/zh-hans/guides/fef35eaf-f114-441b-89ef-0f77e889c538",
+        "https://heroesofnewerth.com/zh-hans/guides/20f60cc3-a0d3-49b3-b451-20be32d8f643",
+        "https://heroesofnewerth.com/zh-hans/guides/42a346b1-dd1d-49a6-b6fe-5bceacd588d1",
+        "https://heroesofnewerth.com/zh-hans/guides/ee1ca56f-0503-474a-a48e-eee09a578dc3",
+        "https://heroesofnewerth.com/zh-hans/guides/50e2a7d1-8577-4354-aae8-006509180f15",
+        "https://heroesofnewerth.com/zh-hans/guides/2e7fabcd-d150-409a-bb80-3b8362dcf87c"
+      ],
+      "authors": [
+        "Bloodydeadxd"
+      ]
+    },
+    {
+      "title": "MongKo1rama",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/919fe229-1858-458d-aa47-ad627e3f5fc2",
+        "https://heroesofnewerth.com/zh-hans/guides/69e0f95e-c1fc-4868-a969-1f0c71ad8b9c",
+        "https://heroesofnewerth.com/zh-hans/guides/6f8fd81a-f5f8-4f75-8c89-dd5403a1e438",
+        "https://heroesofnewerth.com/zh-hans/guides/aef0f2ee-756a-4217-a0b5-4dfe1e6b4329",
+        "https://heroesofnewerth.com/zh-hans/guides/8d828436-ff67-4750-86a1-4c3e1aff6a41",
+        "https://heroesofnewerth.com/zh-hans/guides/c81356a9-dadf-4749-acf7-3c7be42d1957",
+        "https://heroesofnewerth.com/zh-hans/guides/3482dc0f-0ceb-47ee-b55a-58d54b6131f4",
+        "https://heroesofnewerth.com/zh-hans/guides/4c8f6b93-3eec-4c5d-8d40-36800ee06efa"
+      ],
+      "authors": [
+        "MongKo1rama"
+      ]
+    },
+    {
+      "title": "spicyxd",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/c112b870-755b-4b1d-ae8e-5e51ee6596e5",
+        "https://heroesofnewerth.com/zh-hans/guides/acb86996-cb34-48e4-9a0f-de527b7866f8",
+        "https://heroesofnewerth.com/zh-hans/guides/c381bceb-786f-488b-83f1-5329d9440551",
+        "https://heroesofnewerth.com/zh-hans/guides/3010462c-3c77-405e-852c-36dd16ae5909",
+        "https://heroesofnewerth.com/zh-hans/guides/50e8de25-a068-414d-93d8-e03a95472b4c",
+        "https://heroesofnewerth.com/zh-hans/guides/5ceb23cf-c193-47f3-a703-8d1564fb9c0a",
+        "https://heroesofnewerth.com/zh-hans/guides/2b733248-c9c7-4e32-b07b-97f33343373f",
+        "https://heroesofnewerth.com/zh-hans/guides/dc21eeb2-68d3-4812-86e0-937854c66023"
+      ],
+      "authors": [
+        "Spicy_XD"
+      ]
+    },
+    {
+      "title": "ArmaCorrupt",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/a0400e3e-2692-47bd-9c2d-78418567ad1f"
+      ],
+      "authors": [
+        "Tacq"
+      ]
+    },
+    {
+      "title": "Yanimba",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/71e4262f-0d85-4b8b-9488-a5b27cb9d5cb",
+        "https://heroesofnewerth.com/zh-hans/guides/62b7ae97-8c17-495c-b89d-a3823e9cdf2f",
+        "https://heroesofnewerth.com/zh-hans/guides/7c5d6372-21c4-4c61-aae9-68b70a5ed16a",
+        "https://heroesofnewerth.com/zh-hans/guides/447f951c-6e80-4a7c-acf7-57b57b1816dd",
+        "https://heroesofnewerth.com/zh-hans/guides/88c2de4a-f4c5-41f8-b11e-50b18b6a133e"
+      ],
+      "authors": [
+        "yanimba11"
+      ]
+    },
+    {
+      "title": "LOLINYOURFACE",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/76d7ab58-be2c-4115-9702-6b663918fbd7",
+        "https://heroesofnewerth.com/zh-hans/guides/c149b666-da86-4410-910c-77b90ab15507"
+      ],
+      "authors": [
+        "LOLINYOURFACE"
+      ]
+    },
+    {
+      "title": "GosuPhantary",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/67fd519a-092c-4638-a5b5-f477ce2e4e03"
+      ],
+      "authors": [
+        "GosuStromoZ"
+      ]
+    },
+    {
+      "title": "YANIMBAZ",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/b6bf50bb-5571-4241-a4ca-470f796a5e42",
+        "https://heroesofnewerth.com/zh-hans/guides/a2addc64-20f2-4f9c-ad6f-c962edc92424",
+        "https://heroesofnewerth.com/zh-hans/guides/6606d2f3-d58d-46c3-b66d-705ab4b4ff0f"
+      ],
+      "authors": [
+        "YANIMBAZ"
+      ]
+    },
+    {
+      "title": "Theory",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e4b302bb-d489-4b18-8f2f-32ada792fc0f",
+        "https://heroesofnewerth.com/zh-hans/guides/7ecb0380-5c1b-4ed0-af89-a49b513653f2",
+        "https://heroesofnewerth.com/zh-hans/guides/7ddbf415-8421-472d-8708-fcc4825a8358",
+        "https://heroesofnewerth.com/zh-hans/guides/a04dcf54-1063-489a-8fca-afd511be4b53"
+      ],
+      "authors": [
+        "Theory"
+      ]
+    },
+    {
+      "title": "AleshaDance1",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/5bdbc5fc-4e0c-4825-9b38-62e898e82f52"
+      ],
+      "authors": [
+        "AleshaDance"
+      ]
+    },
+    {
+      "title": "DeadVoop_01",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/5cac9e3b-936f-4631-8c4a-1294f6890899"
+      ],
+      "authors": [
+        "KawSanSAkMa"
+      ]
+    },
+    {
+      "title": "HONoob",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f78897ce-2b02-4d20-8c26-c8925233af47",
+        "https://heroesofnewerth.com/zh-hans/guides/dfc4a9bb-ddb8-4938-819e-ee8be943802f",
+        "https://heroesofnewerth.com/zh-hans/guides/96f5d491-2034-4cb6-b56c-627f0189d9c1",
+        "https://heroesofnewerth.com/zh-hans/guides/0ab9366f-b718-4cd3-ba93-f8003c4381c5",
+        "https://heroesofnewerth.com/zh-hans/guides/d6aebd9c-cdfb-43b0-b254-8a19bfe356f7",
+        "https://heroesofnewerth.com/zh-hans/guides/6c64ba74-7e75-4876-8043-8d67cbe4cee8",
+        "https://heroesofnewerth.com/zh-hans/guides/bfe10e46-ff2d-47b4-b3f1-ef703532a0c0",
+        "https://heroesofnewerth.com/zh-hans/guides/bc27c748-d31d-4876-9ee4-e98d9d1380a0",
+        "https://heroesofnewerth.com/zh-hans/guides/e696c565-e6a8-48a4-8bbe-609284713a59",
+        "https://heroesofnewerth.com/zh-hans/guides/889b96f9-d6b5-4ad6-97a3-434c4c7db518",
+        "https://heroesofnewerth.com/zh-hans/guides/3f2319ce-a01b-4f6f-92ae-243d514f72f3",
+        "https://heroesofnewerth.com/zh-hans/guides/ca8a57ee-7d79-4d8f-85c1-5bdfd27f3aaf",
+        "https://heroesofnewerth.com/zh-hans/guides/29d8ad02-453d-4b1d-b00b-4e8ac545e2a2",
+        "https://heroesofnewerth.com/zh-hans/guides/7d37913a-6306-463f-a135-eb92cefa8d84",
+        "https://heroesofnewerth.com/zh-hans/guides/e7d66d19-f623-4dfe-ab6c-2bc1d659cd1e",
+        "https://heroesofnewerth.com/zh-hans/guides/da1bfa71-4acc-4a36-9174-1776cf7c46c5",
+        "https://heroesofnewerth.com/zh-hans/guides/b7f778db-8967-4d10-9de5-4ae9e9a161bf",
+        "https://heroesofnewerth.com/zh-hans/guides/67cbf6a3-ed5c-4bab-948c-c9dc7146168c",
+        "https://heroesofnewerth.com/zh-hans/guides/deb5f3ee-e6b5-4b18-ac68-9183c802b19f",
+        "https://heroesofnewerth.com/zh-hans/guides/ac2d5a10-55ce-4dac-974c-1610cd5c11e4",
+        "https://heroesofnewerth.com/zh-hans/guides/8c77fbe1-862e-40f5-8032-f4392cd7d1a4",
+        "https://heroesofnewerth.com/zh-hans/guides/baa24e93-85ff-4687-ac26-f9437c76a0de",
+        "https://heroesofnewerth.com/zh-hans/guides/20cb4d30-8928-4eef-b5c0-9523170aeea9",
+        "https://heroesofnewerth.com/zh-hans/guides/23e7ac65-0d46-4c5d-9196-810f359a55b8",
+        "https://heroesofnewerth.com/zh-hans/guides/07580231-1c9e-4441-82fd-7618af1f54b2",
+        "https://heroesofnewerth.com/zh-hans/guides/a2accd54-2418-41bf-9bac-0a953f1285ab",
+        "https://heroesofnewerth.com/zh-hans/guides/32744e82-07fd-4c5c-af02-bdbc768490d7",
+        "https://heroesofnewerth.com/zh-hans/guides/a7562ac7-ac21-4f54-a0e9-a3955201754e",
+        "https://heroesofnewerth.com/zh-hans/guides/267e3405-8508-4e94-af89-37600d2f7c1a",
+        "https://heroesofnewerth.com/zh-hans/guides/7be73576-8fa2-41f7-9af5-be5532d1f1cf"
+      ],
+      "authors": [
+        "DaFreakingNoob"
+      ]
+    },
+    {
+      "title": "Kor 4 Dai Bor",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/eb88ed33-a02f-4e94-a300-8ffebe8a1e13"
+      ],
+      "authors": [
+        "konpheetalayyy"
+      ],
+      "meaning_unverified": true
+    },
+    {
+      "title": "AdmiralPenguin",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/9800730b-030a-4ed4-8a0b-8bf41d11f1d2",
+        "https://heroesofnewerth.com/zh-hans/guides/dc733ace-b91f-4147-836b-2b546d716be6",
+        "https://heroesofnewerth.com/zh-hans/guides/af3b090f-b008-481b-92f1-2612e2fb8245",
+        "https://heroesofnewerth.com/zh-hans/guides/7e2f1639-0a03-4f18-82d1-425ee87f2969",
+        "https://heroesofnewerth.com/zh-hans/guides/90310a99-29c2-4f24-942c-1cea2565b1b2",
+        "https://heroesofnewerth.com/zh-hans/guides/38faf14b-2c69-42ce-a556-52312d0b2d60",
+        "https://heroesofnewerth.com/zh-hans/guides/9a93d1eb-8f2f-4ee9-b377-4cc42fa30ca0",
+        "https://heroesofnewerth.com/zh-hans/guides/a735f668-ab1a-466f-a6d1-d34998c3daa5",
+        "https://heroesofnewerth.com/zh-hans/guides/20b5033c-eba3-4605-a239-24f73eb9596b",
+        "https://heroesofnewerth.com/zh-hans/guides/5bc1c66a-0190-411a-b47d-e6d6cf40ea43",
+        "https://heroesofnewerth.com/zh-hans/guides/51e31bcf-90d8-4bd1-9f79-b9bc2c0c6887"
+      ],
+      "authors": [
+        "AdmiralPenguin"
+      ]
+    },
+    {
+      "title": "biclop",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/b9ea7f4f-f162-40bf-bcac-ee4130854351",
+        "https://heroesofnewerth.com/zh-hans/guides/1c41d9ba-6ec5-4e55-bbed-6689e9acb285",
+        "https://heroesofnewerth.com/zh-hans/guides/90312910-26d7-4719-bed1-b04cdee5435a"
+      ],
+      "authors": [
+        "biclop"
+      ]
+    },
+    {
+      "title": "FixTwix",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/bf93f4fc-d9fa-41c9-b2d4-0c8e42102624"
+      ],
+      "authors": [
+        "FixTwix"
+      ]
+    },
+    {
+      "title": "RENZOOOOOOOOOOOO",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/dac930a0-cb1a-4a78-b551-d7c5887eb801"
+      ],
+      "authors": [
+        "RenzoRealeza"
+      ]
+    },
+    {
+      "title": "BullEmp",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f0c581bc-2153-4763-86b3-464ab23899ab"
+      ],
+      "authors": [
+        "Bullmamma"
+      ]
+    },
+    {
+      "title": "Elba",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/a88dd065-283e-4e91-a911-0155767e420f"
+      ],
+      "authors": [
+        "Elba"
+      ]
+    },
+    {
+      "title": "PRO2",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/b1ce5645-9a4b-4b4a-92f2-2ca43a96bb75",
+        "https://heroesofnewerth.com/zh-hans/guides/219d682c-56d2-4ee1-9ff1-576154cadf1a"
+      ],
+      "authors": [
+        "PRO2"
+      ]
+    },
+    {
+      "title": "KNT",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/680540d4-2585-4ef5-aa19-e2bb148155d2",
+        "https://heroesofnewerth.com/zh-hans/guides/45c31202-aa78-43da-9bb4-c7ae37541664"
+      ],
+      "authors": [
+        "Iuissuarez"
+      ]
+    },
+    {
+      "title": "POngfat",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/80c82af5-6427-485e-ac28-a1b669d3d548"
+      ],
+      "authors": [
+        "multiagent"
+      ]
+    },
+    {
+      "title": "flamesut",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/303cac51-e0a1-4c89-83e3-6edbb422cd63"
+      ],
+      "authors": [
+        "flamesut"
+      ]
+    },
+    {
+      "title": "pirreskomp",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/84f5b16c-ee55-4866-8ccd-c3c540351168"
+      ],
+      "authors": [
+        "Svetsarn"
+      ]
+    },
+    {
+      "title": "toome010",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/9b221095-7a33-42a9-8d01-aae7d33629d3",
+        "https://heroesofnewerth.com/zh-hans/guides/ace3da90-928b-4f57-8c13-3702c1146037",
+        "https://heroesofnewerth.com/zh-hans/guides/cad480f0-7a6d-4d7e-a777-ebb6ff002286",
+        "https://heroesofnewerth.com/zh-hans/guides/931ccdbd-ec80-4a34-b9b7-26fa02f0c505"
+      ],
+      "authors": [
+        "toome010"
+      ]
+    },
+    {
+      "title": "Hellbing",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/99572f6c-d5e5-4c84-8a6b-4d9391623b79"
+      ],
+      "authors": [
+        "herobirne9"
+      ]
+    },
+    {
+      "title": "fullsend",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f4ebc526-3711-4c1b-a8f1-872e69a9530a"
+      ],
+      "authors": [
+        "FULL_SEND"
+      ]
+    },
+    {
+      "title": "อีอี",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/d988ee80-1d1a-4b37-a4a1-d528cd2bc46e"
+      ],
+      "authors": [
+        "XTAR118876"
+      ],
+      "meaning_unverified": true
+    },
+    {
+      "title": "Peh Jah Nam ja Tak",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/2032d572-6dd7-4d44-b8b4-3fa13ed9f75e"
+      ],
+      "authors": [
+        "buugame007"
+      ],
+      "meaning_unverified": true
+    },
+    {
+      "title": "HoNAnnouncer",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/24b5c1f4-c572-419d-83f5-e6355d36a78f",
+        "https://heroesofnewerth.com/zh-hans/guides/911657b3-f29a-4759-b43f-86581ccbbce7"
+      ],
+      "authors": [
+        "HoNAnnouncer"
+      ]
+    },
+    {
+      "title": "LordSellFy_01",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/b6f1d11f-00ac-463c-81da-8aaae8cbb521"
+      ],
+      "authors": [
+        "KawSanSAkMa"
+      ]
+    },
+    {
+      "title": "Mikey",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e1fd12d8-2d52-438d-86e1-fe7fef8fb995"
+      ],
+      "authors": [
+        "Friday13th"
+      ]
+    },
+    {
+      "title": "Kups Wasupp",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/fe7d3fcf-f0fa-48e5-bd49-881f61534e4d",
+        "https://heroesofnewerth.com/zh-hans/guides/b9f230bd-2d02-484c-ae54-37fdab2680ba"
+      ],
+      "authors": [
+        "NewPlayer2025"
+      ]
+    },
+    {
+      "title": "hab",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/7a22741f-8ce4-4949-bf65-0f12804ec545"
+      ],
+      "authors": [
+        "balla0013"
+      ]
+    },
+    {
+      "title": "Mind",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/893fbad3-c356-4793-ba65-5e53ca7c98a1"
+      ],
+      "authors": [
+        "mindhostage"
+      ]
+    },
+    {
+      "title": "Dfs123",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/bec9f229-b166-481b-8743-d2bc685a898d"
+      ],
+      "authors": [
+        "DFS123"
+      ]
+    },
+    {
+      "title": "insanbronarch1",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/437323ad-49c8-491c-8a39-6eb23d1f59ba"
+      ],
+      "authors": [
+        "Insanebro"
+      ]
+    },
+    {
+      "title": "BlG",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/803d057a-098f-4161-a166-2592a3fd75a6"
+      ],
+      "authors": [
+        "BlG"
+      ]
+    },
+    {
+      "title": "PrinceJackson",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/dbeee230-523d-402c-89af-a8aab9278ffa",
+        "https://heroesofnewerth.com/zh-hans/guides/0b6b96d9-da77-44a4-ab99-819ecffb27be",
+        "https://heroesofnewerth.com/zh-hans/guides/d6c6b406-ba5f-416c-9657-e1a29f426b72"
+      ],
+      "authors": [
+        "PrinceJackson"
+      ]
+    },
+    {
+      "title": "Guconanzaahi",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/abe53f61-8c88-4374-b2e7-c04818abbb35"
+      ],
+      "authors": [
+        "Guconanzaahi"
+      ]
+    },
+    {
+      "title": "diepille",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/3d313796-a330-41ad-aa40-060464102b4f"
+      ],
+      "authors": [
+        "diepille"
+      ]
+    },
+    {
+      "title": "kiki",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/60ef90a7-65c5-4677-841c-314ff450dae0"
+      ],
+      "authors": [
+        "kikikiki"
+      ]
+    },
+    {
+      "title": "hagras",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e5a667a8-5afe-45a3-a774-6a35fe3fcd47"
+      ],
+      "authors": [
+        "Hagras"
+      ]
+    },
+    {
+      "title": "Q8Riew",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/4ac47f49-2a9a-4170-89fb-8fa050592660",
+        "https://heroesofnewerth.com/zh-hans/guides/e625b674-c990-401d-ac97-f2a7d2d56ac7",
+        "https://heroesofnewerth.com/zh-hans/guides/e2d4f660-89af-443e-adfd-f05145ca8d0f",
+        "https://heroesofnewerth.com/zh-hans/guides/ac448d34-0684-4d6c-a082-192ac8f113a4",
+        "https://heroesofnewerth.com/zh-hans/guides/b797d628-afec-4f2b-8b14-76e53f9fea1b",
+        "https://heroesofnewerth.com/zh-hans/guides/e2a3ea43-3c5a-47ed-bf7b-bc9b702e2ab0",
+        "https://heroesofnewerth.com/zh-hans/guides/86f88faf-efa0-4d65-be16-e69778fe7c25",
+        "https://heroesofnewerth.com/zh-hans/guides/8411b3d8-b0d5-46da-a4bd-101918208046",
+        "https://heroesofnewerth.com/zh-hans/guides/ed43cfaf-93d0-430c-95c6-02380671cd02"
+      ],
+      "authors": [
+        "Alu_card"
+      ]
+    },
+    {
+      "title": "BullNympho",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/a0cf33a3-1075-4232-a9b2-a28faa54800f"
+      ],
+      "authors": [
+        "Bullmamma"
+      ]
+    },
+    {
+      "title": "UncleBill",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f835221e-ca4b-42b5-bed5-c1edba6aa7c1"
+      ],
+      "authors": [
+        "UncleBill"
+      ]
+    },
+    {
+      "title": "BullNymph",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/9ebf9170-0442-4ecb-b23a-9a2b16a14406"
+      ],
+      "authors": [
+        "Bullmamma"
+      ]
+    },
+    {
+      "title": "BBB",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/4cc4a532-f8ce-4c92-9388-ac40a35c90f7",
+        "https://heroesofnewerth.com/zh-hans/guides/21561ea8-4f3c-4f53-9869-6ff0a663e2a9"
+      ],
+      "authors": [
+        "øæ"
+      ]
+    },
+    {
+      "title": "Hugoslavia",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/287c962f-7049-4629-907b-beee775934d6"
+      ],
+      "authors": [
+        "hugoslavia"
+      ]
+    },
+    {
+      "title": "Mikey42",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/09aa0bf3-9f04-446e-a6dd-4183622d3e6d",
+        "https://heroesofnewerth.com/zh-hans/guides/89020a36-b1fb-4ebf-8354-86d2197fdf84"
+      ],
+      "authors": [
+        "Mikey42"
+      ]
+    },
+    {
+      "title": "Kriknak",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/018242a4-a0fa-4965-a4c7-a9a5ab3c94d4"
+      ],
+      "authors": [
+        "ursoulismine"
+      ]
+    },
+    {
+      "title": "ULTRAPULTRA",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/77a15567-84bb-411e-bdda-a3e30c4fb8cd"
+      ],
+      "authors": [
+        "Pestilence"
+      ]
+    },
+    {
+      "title": "PlagueZ",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/564628ff-2d66-47fd-8814-8c3a7bb2b935"
+      ],
+      "authors": [
+        "Gaspazim"
+      ]
+    },
+    {
+      "title": "insanebrompage1",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/af331528-8bb2-4374-bd00-d1f1a535b561"
+      ],
+      "authors": [
+        "Insanebro"
+      ]
+    },
+    {
+      "title": "insanbrompage2",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/641d94ee-2fa3-4c94-aaea-bc7e7fbb7bc5"
+      ],
+      "authors": [
+        "Insanebro"
+      ]
+    },
+    {
+      "title": "Gustav",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/8d7dc621-ae5d-4a10-a9b3-064bf55a8f00"
+      ],
+      "authors": [
+        "GustavNoren"
+      ]
+    },
+    {
+      "title": "OTide",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e8de853d-a0dc-4fe2-b87c-57cbefb05276"
+      ],
+      "authors": [
+        "Imlicht"
+      ]
+    },
+    {
+      "title": "itskerpaal",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/eded633b-0cf9-4576-bd87-d8362c8afdb1"
+      ],
+      "authors": [
+        "Kerpaal"
+      ]
+    },
+    {
+      "title": "akitunluvdaisy",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f2ca9ec1-e8fc-4ba0-aea2-67b0c0f25b0e"
+      ],
+      "authors": [
+        "akitunluvdaisy"
+      ]
+    },
+    {
+      "title": "DRIZLO",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/f47eb230-763f-41a4-bd45-f9d2bc01f69e"
+      ],
+      "authors": [
+        "DRIZLO"
+      ]
+    },
+    {
+      "title": "xJEEDJAD",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/106c0105-2b33-4bf3-8b29-07de08b3240e"
+      ],
+      "authors": [
+        "xJEEDJAD"
+      ]
+    },
+    {
+      "title": "Tesamento",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/0aeaeb69-0cea-4293-952f-d5a62e9d218a"
+      ],
+      "authors": [
+        "ExaIllumise"
+      ]
+    },
+    {
+      "title": "alatoThunder",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/16faa8d7-d47b-495a-b50b-3bfc0a9927db"
+      ],
+      "authors": [
+        "targu"
+      ]
+    },
+    {
+      "title": "Custy",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/a394a502-b94e-423a-9b61-ed8298fefa3f"
+      ],
+      "authors": [
+        "Custy"
+      ]
+    },
+    {
+      "title": "AlphaThunder",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/ff7bb00f-213c-4306-9252-3aa6874c18ed"
+      ],
+      "authors": [
+        "AlphaKevin"
+      ]
+    },
+    {
+      "title": "EXISTANCE",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/1637d5c6-7e4a-4157-ab92-0b1e5f023418"
+      ],
+      "authors": [
+        "Existance"
+      ]
+    },
+    {
+      "title": "herrtorta",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/82cea706-d131-442e-86e3-8aabad5708fe"
+      ],
+      "authors": [
+        "Kattpappa"
+      ]
+    },
+    {
+      "title": "xHisokax",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/e42f5b12-8eeb-4dbe-aa28-ef34c3f12469"
+      ],
+      "authors": [
+        "xHisokax"
+      ]
+    },
+    {
+      "title": "Tepper",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/23ff7a24-24b9-40cc-9ac6-37478f0508d6"
+      ],
+      "authors": [
+        "Tepper"
+      ]
+    },
+    {
+      "title": "Fookfay",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/15ba44e2-d843-4e08-9495-d45b62c92757"
+      ],
+      "authors": [
+        "Fookfay"
+      ]
+    },
+    {
+      "title": "Pope",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/afd5f78f-e8de-4752-9b9f-e7c2367d2162"
+      ],
+      "authors": [
+        "Pope"
+      ]
+    },
+    {
+      "title": "VindGuard",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/c3adab4e-6970-481a-878c-37a5acc3b143"
+      ],
+      "authors": [
+        "Gaspazim"
+      ]
+    },
+    {
+      "title": "MGS",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/ad3dd9f0-fef3-441b-964b-ed277ce04ec8"
+      ],
+      "authors": [
+        "MicroGods"
+      ]
+    },
+    {
+      "title": "Donzii",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/3be72729-857c-472b-89ca-14a4883f84e2"
+      ],
+      "authors": [
+        "marek1311"
+      ]
+    },
+    {
+      "title": "thaiD",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/1c434920-4b37-42fa-be76-ea05ff1ca19a"
+      ],
+      "authors": [
+        "ReportMePlease"
+      ]
+    },
+    {
+      "title": "PAKKAD",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/0247af29-d962-4c57-ac17-362946bd65f5"
+      ],
+      "authors": [
+        "PAKKADGAMER"
+      ]
+    },
+    {
+      "title": "Haggardo",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/cbad287b-24f9-438d-98b0-b41527436956"
+      ],
+      "authors": [
+        "404jdnotfound"
+      ]
+    },
+    {
+      "title": "Hag",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/bbb006e0-1180-4307-85b2-416c91d33fa5"
+      ],
+      "authors": [
+        "sinzaa555"
+      ]
+    },
+    {
+      "title": "mujiah97",
+      "type": "author_name",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/cd2f5073-3387-4636-89c1-be9305599d1a"
+      ],
+      "authors": [
+        "mujiah97"
+      ]
+    },
+    {
+      "title": "winguT",
+      "type": "opaque_custom_label",
+      "source_urls": [
+        "https://heroesofnewerth.com/zh-hans/guides/85ea1a86-8ccb-43ef-97bc-bd947f962c59"
+      ],
+      "authors": [
+        "_qwertyuiop"
+      ]
+    }
+  ]
+}

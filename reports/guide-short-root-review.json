@@ -1,0 +1,120 @@
+{
+  "entries": 293,
+  "number_exceptions": [
+    491
+  ],
+  "preserved_labels": [
+    {
+      "id": 396,
+      "en": "KASTEN SUPP",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/5cb5a8b2-b8ed-4812-a39d-17d4ac8f2296"
+      ],
+      "authors": [
+        "Killaz"
+      ],
+      "titles": [
+        "SAMBOBAMBO RHAP"
+      ],
+      "zh": "KASTEN 辅助",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 420,
+      "en": "Lavenol",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/5bdfc18a-a55d-4476-bba8-2c2a2de4859f"
+      ],
+      "authors": [
+        "Tool"
+      ],
+      "titles": [
+        "Tool's Ravenor"
+      ],
+      "zh": "Lavenol",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 434,
+      "en": "MW kast",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/df6b01fe-bec0-469a-ad73-b6de43764ca7"
+      ],
+      "authors": [
+        "Killaz"
+      ],
+      "titles": [
+        "Krakenmannetje SAMBOBAMBO"
+      ],
+      "zh": "中路大乱斗 kast",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 474,
+      "en": "NNNNNNNNNN",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/39a25ac8-57d2-4ae7-88fd-76082eced9a5"
+      ],
+      "authors": [
+        "PandaS"
+      ],
+      "titles": [
+        "4 All N"
+      ],
+      "zh": "NNNNNNNNNN",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 519,
+      "en": "Penesis",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/ab7e5ede-7e14-4a1a-8a6d-3f0c95e0d404"
+      ],
+      "authors": [
+        "Wii_RacerD2jsp"
+      ],
+      "titles": [
+        "Kinesis MW 2k Power Ownage: Wii_racer edition"
+      ],
+      "zh": "Penesis（作者自造标题）",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 701,
+      "en": "ValdiValdi",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b"
+      ],
+      "authors": [
+        "guggzo66"
+      ],
+      "titles": [
+        "PR Fyrir Valda"
+      ],
+      "zh": "ValdiValdi",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    },
+    {
+      "id": 702,
+      "en": "ValdiValdiValdiValdiValdi",
+      "count": 1,
+      "sources": [
+        "https://heroesofnewerth.com/zh-hans/guides/0b5b6a4f-ab19-4ca9-8614-26c8ead35a2b"
+      ],
+      "authors": [
+        "guggzo66"
+      ],
+      "titles": [
+        "PR Fyrir Valda"
+      ],
+      "zh": "ValdiValdiValdiValdiValdi",
+      "reason": "无可核实语义的自造标签、昵称或占位文本按原文保留。"
+    }
+  ]
+}

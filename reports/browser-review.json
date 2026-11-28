@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-28",
+  "environment": "本地静态预览，Chrome；不是已发布的网站",
+  "desktop_checks": [
+    {
+      "area": "英雄目录",
+      "observed": "111位英雄中文名称与英文别名；诅咒者与Accursed搜索均返回1/111；纯辅助筛选返回18/111，组合名称筛选返回1。"
+    },
+    {
+      "area": "攻略筛选",
+      "route": "/guides/heroes/accursed",
+      "observed": "24篇攻略；中路大乱斗筛选返回6/24；再选纯辅助返回2/24；9个筛选按钮与112个英雄目录链接保持独立。"
+    },
+    {
+      "area": "攻略导航",
+      "observed": "展开英雄列表后点击仙女座，成功进入仙女座攻略目录。"
+    },
+    {
+      "area": "攻略排序",
+      "observed": "按收藏最多排序，前5篇收藏数为15、8、4、3、3。"
+    },
+    {
+      "area": "攻略正文",
+      "route": "/guides/c13bcd9f-426b-4262-9c2f-362772f5597f",
+      "observed": "作者TrashMe、攻略版本与日期保留；25等级列、5技能行、21个物品链接；属性行与对线装备标题中文正确；未发现已加载图片损坏。"
+    },
+    {
+      "area": "原文与详情链接",
+      "observed": "中英对照按钮切换正文；鲜血圣杯链接进入对应中文物品详情；攻略官方链接保留原官网地址。"
+    },
+    {
+      "area": "首页",
+      "observed": "定位切换显示匹配英雄；凤凰和孔格分别指向对应首领；3个商品入口均指向官方市场说明页。"
+    }
+  ],
+  "narrow_layout": {
+    "outer_frame_width_px": 390,
+    "content_client_width_px": 375,
+    "pages": [
+      "/",
+      "/learnatorium/heroes",
+      "/guides/c13bcd9f-426b-4262-9c2f-362772f5597f"
+    ],
+    "observed": "3页文档宽度均未超出视口；导航可展开；英雄分类2列；25级加点表在自身容器内横向滚动。",
+    "limit": "使用桌面浏览器中的窄屏iframe验证，未声称覆盖所有真实手机与浏览器。"
+  },
+  "final_build_hero_page": {
+    "title": "英雄百科 · HoN 中文资料站",
+    "hero_cards": 111,
+    "horizontal_overflow": false,
+    "broken_loaded_images": 0
+  },
+  "video_fix": {
+    "scope": "Original homepage and patch note YouTube facades",
+    "representative_page": "/patch-notes/0.10.2",
+    "video_id": "KSXwnIjyrcc",
+    "http_thumbnail_click_creates_player": true,
+    "embed_referrer_policy": "strict-origin-when-cross-origin",
+    "youtube_player_title_visible": true,
+    "youtube_player_duration_seconds": 116,
+    "player_width": 1141,
+    "player_height": 642,
+    "page_horizontal_overflow": false,
+    "playback_time_observed_seconds": 0,
+    "playback_status": "Player loaded; streaming progress not yet verified",
+    "preferred_local_mode": "Directly open dist/index.html; video cover opens original YouTube watch page."
+  }
+}

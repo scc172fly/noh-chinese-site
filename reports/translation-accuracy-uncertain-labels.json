@@ -1,0 +1,110 @@
+{
+  "correction_count": 8,
+  "corrections": [
+    {
+      "en": ":O Power Slasher :O",
+      "before": [
+        ":O 力量斩击者 :O"
+      ],
+      "after": ":O 强力斩击者 :O",
+      "routes": [
+        "/guides/dd8889d4-8249-4d81-bf22-01527cf39e00",
+        "/guides/heroes/aluna"
+      ],
+      "reason": "Power 的一般强力义不暗示力量属性或特定出装。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "insanebroflintsoft",
+      "before": [
+        "疯狂兄弟的弗林特半辅助"
+      ],
+      "after": "insanebro 的弗林特·兽木半辅助",
+      "routes": [
+        "/guides/f59097d2-ba20-45f5-85fd-65e44186a300",
+        "/guides/heroes/flint-beastwood"
+      ],
+      "reason": "不能确认 insanebro 是普通词组还是玩家称谓，保留该拼写；英雄和定位译明。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "Skin Shot Fb",
+      "before": [
+        "剥皮射击弗林特·兽木"
+      ],
+      "after": "Skin Shot 弗林特·兽木",
+      "routes": [
+        "/guides/efc34c5e-dbcd-40e2-a77f-8c4157fe62ca",
+        "/guides/heroes/flint-beastwood"
+      ],
+      "reason": "Skin Shot 含义未被正文解释，不臆译为剥皮射击这一技能或玩法。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "KANE TH",
+      "before": [
+        "凯恩泰国"
+      ],
+      "after": "凯恩 TH",
+      "routes": [
+        "/guides/58741f96-bd34-433c-9595-4cacb3861b58",
+        "/guides/heroes/kane"
+      ],
+      "reason": "TH 的展开未得到源文确认，撤销确定译成泰国。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "Cubata con Hielo",
+      "before": [
+        "加冰的朗姆可乐"
+      ],
+      "after": "Cubata（加冰）",
+      "routes": [
+        "/guides/8f95ab50-2890-47ef-98c9-2b76e7af1c59",
+        "/guides/heroes/glacius"
+      ],
+      "reason": "保留原词 Cubata，仅翻译明确的加冰，撤销未经证实的朗姆可乐具体配方。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "MID | CARRY TOP",
+      "before": [
+        "中单 | 核心顶级"
+      ],
+      "after": "中单 | 核心 TOP",
+      "routes": [
+        "/guides/1f062526-a355-4b5f-8163-dffc47730fa1",
+        "/guides/heroes/tarot"
+      ],
+      "reason": "TOP 可能指上路或顶级，保留原词而不替作者裁定。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "Kane Lunar : Offlane",
+      "before": [
+        "凯恩月光 : 劣势路"
+      ],
+      "after": "凯恩 Lunar：劣势路",
+      "routes": [
+        "/learnatorium/heroes/kane",
+        "/guides/3a23e694-d9b9-46f6-8f3d-b24c8250f4d3",
+        "/guides/heroes/kane"
+      ],
+      "reason": "Lunar 是未解释的着色标签，保留以免将可能的专名误当月光描述。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    },
+    {
+      "en": "Root Unholy is Here",
+      "before": [
+        "邪恶之根来了"
+      ],
+      "after": "Root Unholy 登场",
+      "routes": [
+        "/guides/c22e12e5-829d-49b1-bd09-700107ac93c3",
+        "/guides/heroes/demented-shaman"
+      ],
+      "reason": "Root Unholy 是否为专名无法确认，保留其原词，不断言为邪恶之根。",
+      "status": "移除无依据的具体解释；作者意图仍未确认"
+    }
+  ]
+}

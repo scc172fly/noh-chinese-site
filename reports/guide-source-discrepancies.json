@@ -1,0 +1,72 @@
+[
+  {
+    "topic": "玛利肯新手攻略误用了腐化信徒的技能说明",
+    "status": "已明确标注源文错误",
+    "action": "中文保留原段落含义，同时明确指出腐化导体属于腐化信徒，不能将该段当作玛利肯的技能说明。原始英文与API数据保留不变。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/33c13f70-0c10-4acf-899f-ab6e019c881c",
+    "original_english": "Maliken is a carry hero that builds both mobility and survivability items in order to chase down opposing damage dealers with Corrupted Conduit. The more damage you drain, the stronger you become!",
+    "chinese": "原攻略此段存在英雄与技能不符的问题：它把玛利肯描述成了拥有“腐化导体”的核心。该段原意是：出装兼顾机动性和生存能力，用腐化导体追击敌方输出英雄；吸取的攻击伤害越多，自己就越强。腐化导体实际属于腐化信徒，请勿将此段当作玛利肯的技能说明。",
+    "evidence": "source/gamedata.json 中 Hero_Maliken 与 Hero_CorruptedDisciple 的技能配置；source/guides/33c13f70-0c10-4acf-899f-ab6e019c881c.json"
+  },
+  {
+    "topic": "西风之灵攻略使用当前图鉴未收录的技能名",
+    "status": "已保留原意并提示核对版本",
+    "action": "中文保留原段关于全图威胁和躲避弹道的说法，但明确指出原文的 Zephyr’s Grace 未出现在当前图鉴中，没有擅自把它替换成现有技能。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/14028556-852d-48be-9a9f-cb8001232754",
+    "original_english": "Zephyr is a hard carry that can be played in any lane due to his high mobility. He excels in the short lane where he can farm quickly and transition into a global threat with his ultimate. Use Zephyr's Grace to dodge projectiles and position for kills.",
+    "chinese": "原攻略将西风之灵描述为高机动性、可以走任何一路的后期核心，尤其适合在优势路快速发育，并称其大招能形成全图威胁；还建议用“西风恩典”躲避弹道、调整位置寻找击杀。请注意，“西风恩典”未出现在当前图鉴的西风之灵技能列表中，应结合原攻略版本核对。",
+    "evidence": "source/gamedata.json 中 Hero_Zephyr 的技能为 Gust、Cyclones、Wind Shield、Typhoon。"
+  },
+  {
+    "topic": "攻略物品名称与旧数字ID不一致",
+    "status": "已按官网的物品名称解析",
+    "action": "以官网攻略查看器实际采用的内部物品名称为准，避免将视野守卫显示为视野代币；原始API JSON原样保留。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/73f5159e-723a-433d-9b1b-4734a71cc537",
+    "source_identifiers": {
+      "id": "73f5159e-723a-433d-9b1b-4734a71cc537",
+      "internal_name": "Item_WardOfSight",
+      "numeric_id": 2316,
+      "numeric_id_name": "Item_TokenOfSight",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    }
+  },
+  {
+    "topic": "攻略物品名称与旧数字ID不一致",
+    "status": "已按官网的物品名称解析",
+    "action": "以官网攻略查看器实际采用的内部物品名称为准，避免将视野守卫显示为视野代币；原始API JSON原样保留。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/1cb15575-b141-473b-8ea1-024496b88900",
+    "source_identifiers": {
+      "id": "1cb15575-b141-473b-8ea1-024496b88900",
+      "internal_name": "Item_WardOfSight",
+      "numeric_id": 2316,
+      "numeric_id_name": "Item_TokenOfSight",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    }
+  },
+  {
+    "topic": "攻略物品名称与旧数字ID不一致",
+    "status": "已按官网的物品名称解析",
+    "action": "以官网攻略查看器实际采用的内部物品名称为准，避免将视野守卫显示为视野代币；原始API JSON原样保留。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/254af379-8a67-4d1a-a3f4-f1dda1783626",
+    "source_identifiers": {
+      "id": "254af379-8a67-4d1a-a3f4-f1dda1783626",
+      "internal_name": "Item_RestorationStone",
+      "numeric_id": 2563,
+      "numeric_id_name": "Item_ShrunkenHead_Consumable",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    }
+  },
+  {
+    "topic": "攻略物品名称与旧数字ID不一致",
+    "status": "已按官网的物品名称解析",
+    "action": "以官网攻略查看器实际采用的内部物品名称为准，避免将视野守卫显示为视野代币；原始API JSON原样保留。",
+    "source_url": "https://heroesofnewerth.com/zh-hans/guides/254af379-8a67-4d1a-a3f4-f1dda1783626",
+    "source_identifiers": {
+      "id": "254af379-8a67-4d1a-a3f4-f1dda1783626",
+      "internal_name": "Item_StarscribeBoots",
+      "numeric_id": 2543,
+      "numeric_id_name": "Item_RestorationStone",
+      "resolution": "Matched the official viewer: internal item name takes precedence."
+    }
+  }
+]

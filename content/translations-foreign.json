@@ -1,0 +1,410 @@
+{
+  "PREDATOR VS ЧУЖОЙ": {
+    "zh": "掠食者对决异形",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "No sabia que podiamos hacer el amor por telepatia": {
+    "zh": "原来，我们可以用心灵感应相爱",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "opcional": {
+    "zh": "可选",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "อีอี": {
+    "zh": "咿咿",
+    "method": "human",
+    "engine": "human-reviewed-phonetic-title",
+    "source_language": "th"
+  },
+  "คนโหดเขาเล่นกัน": {
+    "zh": "高手都这么玩",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "เซอร์": {
+    "zh": "爵士",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Не стакаем кемпы иначе минус еблыч": {
+    "zh": "别叠野，否则会被打得满地找牙。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Прокаченный самонер": {
+    "zh": "成型的召唤流",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Самонер": {
+    "zh": "召唤流",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Уничтожаем": {
+    "zh": "摧毁一切",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Это все что нужно для старта": {
+    "zh": "开局只需要这些",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Качаемся через убийственную тучу крипов": {
+    "zh": "依靠致命的召唤物大军发育",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Chuchulupan para MW, buen iniciador, super importante saca barbed e inhabilita a los héroes molestos.": {
+    "zh": "克苏鲁巨象的中路大乱斗玩法：他是很好的先手英雄，务必做出荆棘护甲，控制住对方难缠的英雄。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "Con estos items deberías tener la partida controlada, tu tercera funciona con tu str, asi que tener mucha str te ayudara a matar": {
+    "zh": "有了这些装备，你应该就能掌控局面。你的三技能效果与力量有关，因此堆高力量有助于完成击杀。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "Inicia apunta a tener tu Barbed Armor, en MW se puede conseguir este item facilmente.": {
+    "zh": "开局以做出荆棘护甲为目标；在中路大乱斗中，这件装备很容易做出来。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "Items Iniciales": {
+    "zh": "出门装备",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "La Barbed Armor es escencial para el elefante, saca PK cuando tengas dificultades para entrar, trata de ir directo por los heroes molestos o los carry activas ulti y Barbed para inhabilitarlos y que tu team pueda ayudarte a matarlos rápido, ten cuidado con los héroes que aplican stun al golpear (como el chronos) ya que el ultimate es channeling y pueden cancelartelo al golpearte.": {
+    "zh": "荆棘护甲是克苏鲁巨象的必需装备。难以切入时就出传送之钥，尽量直奔对方难缠的英雄或核心，开启终极技能和荆棘护甲，将其控制住，让队友迅速协助击杀。要小心攻击附带眩晕的英雄，例如克罗诺斯，因为你的终极技能需要持续施法，他们可能用攻击打断你。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "Si la partida se alarga, puedes optar por estos items, en caso algun otro jugador haya sacado Daemonic tu puedes sacar Frostfield, si hay demasiados heroes que apliquen stun por skill puedes sacar Shrunken para que no te cancelen el ultimate.": {
+    "zh": "如果对局拖到后期，可以考虑这些装备。若队友已经做出恶魔胸甲，你就可以选择霜域板甲；如果对方有太多带眩晕技能的英雄，可以出萎缩之首，防止终极技能被打断。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "เล่นตามก็ชนะถ้าไม่โง่": {
+    "zh": "照着玩就能赢，只要别犯傻",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "ออกตามถ้าไม่โง่ก็ชนะ": {
+    "zh": "照着出装，不犯傻就能赢",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "PRINCIPAIS ITENS": {
+    "zh": "主要装备",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "pt"
+  },
+  "QUANDO FECHAR ISSO AQUI É SO ANDAR PRA FRENTE !!!!": {
+    "zh": "这套装备做齐后，只管往前冲！！！",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "pt"
+  },
+  "เล่นตามถ้าไม่โง่ก็ชนะ": {
+    "zh": "照着玩，不犯傻就能赢",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Also · ตัวเลือกอื่น": {
+    "zh": "其他选择",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Buy order · ลำดับออกของ": {
+    "zh": "出装顺序",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Finished instead by at least 8% of players · ผู้เล่นอย่างน้อย 8% มีไอเทมนี้ตอนจบเกมแทน": {
+    "zh": "终局替代选项（至少 8% 的玩家采用）· 至少 8% 的玩家结束对局时拥有这些替代装备",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Kinesis กลาง: สูตรออกของจาก 1,338 เกมแรงค์ แพทช์ 0.13.4 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "zh": "念动力使者中路：基于所有地区 0.13.4 版本的 1,338 场排位赛数据。按购买顺序列出 6 件装备，再提供其他选择。顺序根据对局数据推断。克制关系和最新统计：honstats.com",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "What players finish with most, in the order they buy it · ของที่ผู้เล่นมีตอนจบเกมมากที่สุด เรียงตามลำดับที่ซื้อ": {
+    "zh": "玩家最常用的终局装备，按购买顺序排列",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "โหดแน่นอนรับรอง": {
+    "zh": "保证够猛",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "2. Spiked Bola: Counter auto attack damage dealers.": {
+    "zh": "2. 尖刺套索：克制依赖普通攻击输出的英雄。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "en"
+  },
+  "Думайте на 5 секунд вперед - умереть легко, но еще легче забустить кери и выиграть катку": {
+    "zh": "提前思考 5 秒后的局面。死掉很容易，但帮核心起飞、赢下比赛其实更容易。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Харасим регеном с первой минуты. Байтим на килл для кери": {
+    "zh": "从开局就利用回复能力骚扰，勾引对手，为核心创造击杀机会。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "GUIDE BOOK สำหรับคนโหดเท่านั้น By POngfat": {
+    "zh": "仅供狠人使用的攻略手册 — POngfat",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Item เผื่อใช้": {
+    "zh": "备用装备",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "ถ้าเจอตัวสกิลไม่บ่อยก็ไม่ต้องออกซัพพลายหรือออกเเค่ซัพพลายเล็กก็พอ": {
+    "zh": "如果对手不经常放技能，就不必出魔力充能器，或者只带小魔力电池也够了。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "วู้วววววฮู้วววววววววววว": {
+    "zh": "呜——呼——！",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "เล่นตามไม่โง่ก็ชนะ": {
+    "zh": "照着玩，不犯傻就能赢",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Kane ออฟเลน: สูตรออกของจาก 1,301 เกมแรงค์ แพทช์ 0.13.4 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "zh": "凯恩劣势路：基于所有地区 0.13.4 版本的 1,301 场排位赛数据。按购买顺序列出 6 件装备，再提供其他选择。顺序根据对局数据推断。克制关系和最新统计：honstats.com",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Ваще у тя ток один кор айтем, но я для приличия выставлю несколько.": {
+    "zh": "其实你只有一件真正的核心装备，不过为了看起来像样，我还是多列几件。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Дэгон макси, и будет те счастье.": {
+    "zh": "把法典升满，你就幸福了。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Если ты конченный долбоеб, у которого оторвано, атрофировано или отсутствует пара конечностей или полушарие, а то и весь мозг, то этот гайд, дебил ты ебаный, специально для тебя. А если ты дочитал до этого момента, то ты долбоеб в квадрате.": {
+    "zh": "如果你是个无可救药的蠢货，手脚像被切掉、萎缩了或根本不存在，半边脑子甚至整个脑子都没了，那么这份攻略就是专门给你这个混蛋准备的。如果你竟然还读到了这里，那你简直蠢到了平方。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Ну эт ващ похуй, потому что ты в любом случае будешь шотать.": {
+    "zh": "这个其实他妈无所谓，反正你怎样都能一套秒人。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Genjuro — для одиночной охоты и скрытого размещения кустов.": {
+    "zh": "源十郎：用于单独猎杀，以及隐蔽地布置灌木。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Geometer’s Bane — против замедлений и направленных снарядов.": {
+    "zh": "几何师之灾：用于应对减速和指向性飞行弹道。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Null Stone — против одного решающего направленного заклинания.": {
+    "zh": "虚无之石：用于抵挡一发足以决定胜负的指向性法术。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Savage Mace — против уклонения.": {
+    "zh": "野蛮之槌：用于克制闪避。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Symbol of Rage — когда нужен вампиризм и возможность пережить фокус.": {
+    "zh": "狂怒圣印：需要吸血，并希望扛住集火时选择。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Идеальный старт": {
+    "zh": "理想开局",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Когда линия хорошая и саппорт помогает убивать": {
+    "zh": "对线顺利，辅助也能帮忙击杀时",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Когда саппорт слабый и тебя сильно давят": {
+    "zh": "辅助较弱，而你承受很大压力时",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Мой билд в универсального керри для соло игры": {
+    "zh": "我的单排全能核心出装",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Покупай: Power Supply → Blood Chalice → Ghost Marchers → Energizer → Thunderclaw": {
+    "zh": "购买顺序：魔力充能器 → 鲜血圣杯 → 幽灵战靴 → 充能器 → 雷霆之爪",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Покупай:Power Supply → Ghost Marchers → Madfred’s Brass Knuckles → Thunderclaw → Energizer": {
+    "zh": "购买顺序：魔力充能器 → 幽灵战靴 → 疯弗雷德的指虎 → 雷霆之爪 → 充能器",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Стакаем себе лес и максимально быстро перчатки для гпма, также против некоторых оч сильных кери в лейте бола": {
+    "zh": "给自己叠野，尽快做出护手提高每分钟金币收入；面对某些后期特别强的核心，也可以考虑尖刺套索。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Шестой слот:": {
+    "zh": "第六个装备槽：",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "ru"
+  },
+  "Gravekeeper กลาง: สูตรออกของจาก 333 เกมแรงค์ แพทช์ 0.13.5 ทุกภูมิภาค ไอเทม 6 ชิ้นตามลำดับออกของ ตามด้วยตัวเลือกอื่น ลำดับอนุมานจากเกม ตัวแก้ทางและตัวเลขล่าสุด: honstats.com": {
+    "zh": "守墓人中路：基于所有地区 0.13.5 版本的 333 场排位赛数据。按购买顺序列出 6 件装备，再提供其他选择。顺序根据对局数据推断。克制关系和最新统计：honstats.com",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "ฉันชอบไกด์คนนี้มาก": {
+    "zh": "我很喜欢这位作者的攻略",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "AQUI VOCÊ TEM QUEIMA DE MANA BKB PARA PROTEÇÃO E A CURA NO AA": {
+    "zh": "这套装备提供魔法燃烧，萎缩之首负责保护，普通攻击还能回血。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "pt"
+  },
+  "ยืนเลนแบบเซฟ ไม่เน้นชน และเอาชีวิตรอด": {
+    "zh": "安全对线，不强行硬拼，优先生存。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "เน้นฮีลเลือด และเข้าไฟต์เปิดได้โดยที่ไม่ตาย": {
+    "zh": "重点是回血，并能先手进团而不阵亡。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "ออกตามเกมและสถานการณ์ที่แตกต่างกันไป": {
+    "zh": "根据对局和不同局势灵活出装。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "th"
+  },
+  "Kötta ut jannen mid - bränn mana för att få snabb bottle - pusha lanes och ta runa": {
+    "zh": "在中路狠狠压制对手，多用魔法消耗并尽快做出魔瓶，然后推线、控神符。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "sv"
+  },
+  "Bra o ha": {
+    "zh": "实用备选",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "sv"
+  },
+  "beroende på motstånd": {
+    "zh": "根据对手选择",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "sv"
+  },
+  "Guia para supportear como corresponde! EXA MALO QL!!": {
+    "zh": "教你如何正确打辅助的攻略！EXA，你这菜鸟混蛋！！",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "Daño magico y ataque speed basado en int": {
+    "zh": "依靠智力提升魔法伤害与攻击速度",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "es"
+  },
+  "COMO A MAQUINA PROCA O SHOCK FAZER ELA DE COMEÇO VAI TE AJUDAR A PUXAR WAVE MT RAPIDO": {
+    "zh": "由于炮台可以触发电击，前期做出电能石，能帮助你非常快速地清理兵线。",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "pt"
+  },
+  "busht da minha jironba": {
+    "zh": "老子的丛林伏击者",
+    "method": "human",
+    "engine": "human-reviewed",
+    "source_language": "pt"
+  }
+}

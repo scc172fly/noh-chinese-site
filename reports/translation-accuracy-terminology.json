@@ -1,0 +1,2221 @@
+{
+  "scope": "根层英雄/物品专名、其余通用术语及构建层译名一致性",
+  "hero_name_records_reviewed": 111,
+  "item_name_records_reviewed": 210,
+  "note": "210 个物品数据名中，公开站点展示详情页为196个；未把额外数据项伪装成页面覆盖。",
+  "hero_names": [
+    {
+      "id": 480,
+      "en": "Blacksmith",
+      "zh": "铁匠"
+    },
+    {
+      "id": 1603,
+      "en": "Pollywog Priest",
+      "zh": "蝌蚪祭司"
+    },
+    {
+      "id": 3266,
+      "en": "Nomad",
+      "zh": "游牧者"
+    },
+    {
+      "id": 830,
+      "en": "Forsaken Archer",
+      "zh": "被遗忘的弓手"
+    },
+    {
+      "id": 741,
+      "en": "Empath",
+      "zh": "共感者"
+    },
+    {
+      "id": 1998,
+      "en": "Tempest",
+      "zh": "暴风元素"
+    },
+    {
+      "id": 641,
+      "en": "Devourer",
+      "zh": "吞噬者"
+    },
+    {
+      "id": 765,
+      "en": "Fayde",
+      "zh": "菲德"
+    },
+    {
+      "id": 1010,
+      "en": "The Gladiator",
+      "zh": "角斗士"
+    },
+    {
+      "id": 1800,
+      "en": "Scout",
+      "zh": "斥候"
+    },
+    {
+      "id": 2087,
+      "en": "Valkyrie",
+      "zh": "女武神"
+    },
+    {
+      "id": 1247,
+      "en": "Magmus",
+      "zh": "熔岩巨人"
+    },
+    {
+      "id": 599,
+      "en": "Defiler",
+      "zh": "亵渎者"
+    },
+    {
+      "id": 3121,
+      "en": "Gunblade",
+      "zh": "枪刃"
+    },
+    {
+      "id": 1077,
+      "en": "Jeraziah",
+      "zh": "杰拉泽亚"
+    },
+    {
+      "id": 1701,
+      "en": "Rampage",
+      "zh": "横冲猛兽"
+    },
+    {
+      "id": 342,
+      "en": "Accursed",
+      "zh": "诅咒者"
+    },
+    {
+      "id": 391,
+      "en": "Amun-Ra",
+      "zh": "阿蒙拉"
+    },
+    {
+      "id": 2138,
+      "en": "War Beast",
+      "zh": "战争巨兽"
+    },
+    {
+      "id": 1371,
+      "en": "Monkey King",
+      "zh": "美猴王"
+    },
+    {
+      "id": 431,
+      "en": "Arachna",
+      "zh": "阿拉克娜"
+    },
+    {
+      "id": 1743,
+      "en": "Riftwalker",
+      "zh": "裂隙行者"
+    },
+    {
+      "id": 1721,
+      "en": "Rhapsody",
+      "zh": "狂想曲"
+    },
+    {
+      "id": 1156,
+      "en": "Kraken",
+      "zh": "深海巨妖"
+    },
+    {
+      "id": 1451,
+      "en": "Ophelia",
+      "zh": "奥菲莉娅"
+    },
+    {
+      "id": 805,
+      "en": "Flux",
+      "zh": "磁力使者"
+    },
+    {
+      "id": 2152,
+      "en": "Witch Slayer",
+      "zh": "巫师杀手"
+    },
+    {
+      "id": 1212,
+      "en": "The Madman",
+      "zh": "狂人"
+    },
+    {
+      "id": 784,
+      "en": "Flint Beastwood",
+      "zh": "弗林特·兽木"
+    },
+    {
+      "id": 493,
+      "en": "Blood Hunter",
+      "zh": "嗜血猎手"
+    },
+    {
+      "id": 1339,
+      "en": "Monarch",
+      "zh": "蝶后"
+    },
+    {
+      "id": 2103,
+      "en": "Vindicator",
+      "zh": "裁决者"
+    },
+    {
+      "id": 1025,
+      "en": "Hammerstorm",
+      "zh": "风暴之锤"
+    },
+    {
+      "id": 982,
+      "en": "Glacius",
+      "zh": "冰川法师"
+    },
+    {
+      "id": 618,
+      "en": "Demented Shaman",
+      "zh": "癫狂萨满"
+    },
+    {
+      "id": 1918,
+      "en": "Solstice",
+      "zh": "至日行者"
+    },
+    {
+      "id": 1098,
+      "en": "Keeper of the Forest",
+      "zh": "森林守护者"
+    },
+    {
+      "id": 1668,
+      "en": "Pyromancer",
+      "zh": "烈焰法师"
+    },
+    {
+      "id": 3149,
+      "en": "King Klout",
+      "zh": "克劳特国王"
+    },
+    {
+      "id": 1174,
+      "en": "Legionnaire",
+      "zh": "军团战士"
+    },
+    {
+      "id": 1310,
+      "en": "Midas",
+      "zh": "迈达斯"
+    },
+    {
+      "id": 1394,
+      "en": "Moraxus",
+      "zh": "莫拉克斯"
+    },
+    {
+      "id": 938,
+      "en": "Gemini",
+      "zh": "双子"
+    },
+    {
+      "id": 464,
+      "en": "Behemoth",
+      "zh": "比蒙巨兽"
+    },
+    {
+      "id": 555,
+      "en": "Chronos",
+      "zh": "克罗诺斯"
+    },
+    {
+      "id": 1052,
+      "en": "Hellbringer",
+      "zh": "地狱使者"
+    },
+    {
+      "id": 860,
+      "en": "Gauntlet",
+      "zh": "铁拳"
+    },
+    {
+      "id": 684,
+      "en": "Drunken Master",
+      "zh": "醉拳大师"
+    },
+    {
+      "id": 1653,
+      "en": "Puppet Master",
+      "zh": "傀儡师"
+    },
+    {
+      "id": 410,
+      "en": "Andromeda",
+      "zh": "仙女座"
+    },
+    {
+      "id": 1477,
+      "en": "Pandamonium",
+      "zh": "熊猫武僧"
+    },
+    {
+      "id": 1227,
+      "en": "Magebane",
+      "zh": "法师克星"
+    },
+    {
+      "id": 1868,
+      "en": "Slither",
+      "zh": "毒蛇"
+    },
+    {
+      "id": 1264,
+      "en": "Maliken",
+      "zh": "玛利肯"
+    },
+    {
+      "id": 578,
+      "en": "Corrupted Disciple",
+      "zh": "腐化信徒"
+    },
+    {
+      "id": 3159,
+      "en": "Night Hound",
+      "zh": "暗夜猎犬"
+    },
+    {
+      "id": 1952,
+      "en": "Soul Reaper",
+      "zh": "灵魂收割者"
+    },
+    {
+      "id": 2123,
+      "en": "Voodoo Jester",
+      "zh": "巫毒小丑"
+    },
+    {
+      "id": 1526,
+      "en": "Pebbles",
+      "zh": "小石头"
+    },
+    {
+      "id": 2067,
+      "en": "Tundra",
+      "zh": "冻原猎手"
+    },
+    {
+      "id": 2028,
+      "en": "Torturer",
+      "zh": "折磨者"
+    },
+    {
+      "id": 963,
+      "en": "Geomancer",
+      "zh": "地卜师"
+    },
+    {
+      "id": 532,
+      "en": "The Chipper",
+      "zh": "伐木机"
+    },
+    {
+      "id": 1542,
+      "en": "Pestilence",
+      "zh": "瘟疫虫王"
+    },
+    {
+      "id": 721,
+      "en": "Ellonia",
+      "zh": "艾洛妮娅"
+    },
+    {
+      "id": 365,
+      "en": "Aluna",
+      "zh": "阿露娜"
+    },
+    {
+      "id": 508,
+      "en": "Bubbles",
+      "zh": "泡泡"
+    },
+    {
+      "id": 3227,
+      "en": "Predator",
+      "zh": "掠食者"
+    },
+    {
+      "id": 2164,
+      "en": "Wretched Hag",
+      "zh": "邪恶女巫"
+    },
+    {
+      "id": 1436,
+      "en": "Nymphora",
+      "zh": "宁芙"
+    },
+    {
+      "id": 1589,
+      "en": "Plague Rider",
+      "zh": "瘟疫骑士"
+    },
+    {
+      "id": 3209,
+      "en": "Bombardier",
+      "zh": "轰炸手"
+    },
+    {
+      "id": 1380,
+      "en": "Moon Queen",
+      "zh": "月之女王"
+    },
+    {
+      "id": 660,
+      "en": "Doctor Repulsor",
+      "zh": "斥力博士"
+    },
+    {
+      "id": 1778,
+      "en": "Sand Wraith",
+      "zh": "沙漠幽魂"
+    },
+    {
+      "id": 2184,
+      "en": "Zephyr",
+      "zh": "西风之灵"
+    },
+    {
+      "id": 1570,
+      "en": "Pharaoh",
+      "zh": "法老"
+    },
+    {
+      "id": 1281,
+      "en": "Martyr",
+      "zh": "殉道者"
+    },
+    {
+      "id": 1504,
+      "en": "Pearl",
+      "zh": "珍珠"
+    },
+    {
+      "id": 1935,
+      "en": "Soulstealer",
+      "zh": "窃魂者"
+    },
+    {
+      "id": 1975,
+      "en": "Swiftblade",
+      "zh": "疾风剑客"
+    },
+    {
+      "id": 2013,
+      "en": "Thunderbringer",
+      "zh": "雷霆使者"
+    },
+    {
+      "id": 1851,
+      "en": "Sir Benzington",
+      "zh": "本辛顿爵士"
+    },
+    {
+      "id": 446,
+      "en": "Armadon",
+      "zh": "钢背兽"
+    },
+    {
+      "id": 1417,
+      "en": "Myrmidon",
+      "zh": "米尔米顿"
+    },
+    {
+      "id": 1631,
+      "en": "Prophet",
+      "zh": "先知"
+    },
+    {
+      "id": 700,
+      "en": "Electrician",
+      "zh": "电能大师"
+    },
+    {
+      "id": 1832,
+      "en": "Silhouette",
+      "zh": "剪影"
+    },
+    {
+      "id": 1195,
+      "en": "Lodestone",
+      "zh": "磁石巨人"
+    },
+    {
+      "id": 3588,
+      "en": "Engineer",
+      "zh": "工程师"
+    },
+    {
+      "id": 3661,
+      "en": "Deadwood",
+      "zh": "枯木"
+    },
+    {
+      "id": 3681,
+      "en": "Master Of Arms",
+      "zh": "武器大师"
+    },
+    {
+      "id": 3720,
+      "en": "Revenant",
+      "zh": "亡魂"
+    },
+    {
+      "id": 3739,
+      "en": "Ravenor",
+      "zh": "雷霆战士"
+    },
+    {
+      "id": 3766,
+      "en": "Dampeer",
+      "zh": "血魔"
+    },
+    {
+      "id": 3858,
+      "en": "Cthulhuphant",
+      "zh": "克苏鲁巨象"
+    },
+    {
+      "id": 3797,
+      "en": "Kinesis",
+      "zh": "念动力使者"
+    },
+    {
+      "id": 3835,
+      "en": "Riptide",
+      "zh": "激流"
+    },
+    {
+      "id": 3880,
+      "en": "Emerald Warden",
+      "zh": "翡翠守望者"
+    },
+    {
+      "id": 3923,
+      "en": "Shadowblade",
+      "zh": "暗影之刃"
+    },
+    {
+      "id": 3946,
+      "en": "Bushwack",
+      "zh": "丛林伏击者"
+    },
+    {
+      "id": 3963,
+      "en": "Lord Salforis",
+      "zh": "萨尔弗里斯领主"
+    },
+    {
+      "id": 3994,
+      "en": "The Dark Lady",
+      "zh": "黑暗女王"
+    },
+    {
+      "id": 4041,
+      "en": "Prisoner 945",
+      "zh": "囚徒945"
+    },
+    {
+      "id": 4043,
+      "en": "Tarot",
+      "zh": "塔罗"
+    },
+    {
+      "id": 4100,
+      "en": "Kane",
+      "zh": "凯恩"
+    },
+    {
+      "id": 4117,
+      "en": "Succubus",
+      "zh": "魅魔"
+    },
+    {
+      "id": 4141,
+      "en": "Berzerker",
+      "zh": "狂战士"
+    },
+    {
+      "id": 4165,
+      "en": "Parasite",
+      "zh": "寄生者"
+    },
+    {
+      "id": 4227,
+      "en": "Gravekeeper",
+      "zh": "守墓人"
+    },
+    {
+      "id": 4264,
+      "en": "Klanx",
+      "zh": "克兰克斯"
+    }
+  ],
+  "item_names": [
+    {
+      "id": 2285,
+      "en": "Neophyte's Book",
+      "zh": "新学者之书"
+    },
+    {
+      "id": 2311,
+      "en": "Steamstaff",
+      "zh": "蒸汽法杖"
+    },
+    {
+      "id": 2310,
+      "en": "Snake Bracelet",
+      "zh": "灵蛇手镯"
+    },
+    {
+      "id": 2303,
+      "en": "Quickblade",
+      "zh": "迅捷之刃"
+    },
+    {
+      "id": 2313,
+      "en": "Token of Life",
+      "zh": "生命令牌"
+    },
+    {
+      "id": 2586,
+      "en": "Staff of the Master",
+      "zh": "大师之杖"
+    },
+    {
+      "id": 2454,
+      "en": "Harkon's Blade",
+      "zh": "哈肯之刃"
+    },
+    {
+      "id": 2528,
+      "en": "Power Supply",
+      "zh": "魔力充能器"
+    },
+    {
+      "id": 2582,
+      "en": "Spiked Bola",
+      "zh": "尖刺流星索"
+    },
+    {
+      "id": 2284,
+      "en": "Mystic Vestments",
+      "zh": "神秘法衣"
+    },
+    {
+      "id": 2417,
+      "en": "Fortified Bracer",
+      "zh": "坚固护腕"
+    },
+    {
+      "id": 2377,
+      "en": "Barbed Armor",
+      "zh": "荆棘护甲"
+    },
+    {
+      "id": 2395,
+      "en": "Daemonic Breastplate",
+      "zh": "恶魔胸甲"
+    },
+    {
+      "id": 2277,
+      "en": "Mark of the Novice",
+      "zh": "新手印记"
+    },
+    {
+      "id": 2316,
+      "en": "Token of Sight",
+      "zh": "视野令牌"
+    },
+    {
+      "id": 2227,
+      "en": "Bolstering Armband",
+      "zh": "强韧臂带"
+    },
+    {
+      "id": 2460,
+      "en": "Helm of the Black Legion",
+      "zh": "黑色军团头盔"
+    },
+    {
+      "id": 2592,
+      "en": "Stormspirit",
+      "zh": "风暴之灵"
+    },
+    {
+      "id": 2305,
+      "en": "Scarab",
+      "zh": "圣甲虫"
+    },
+    {
+      "id": 2566,
+      "en": "Sol's Bulwark",
+      "zh": "索尔壁垒"
+    },
+    {
+      "id": 2554,
+      "en": "Savage Mace",
+      "zh": "野蛮之槌"
+    },
+    {
+      "id": 2411,
+      "en": "Energizer",
+      "zh": "充能器"
+    },
+    {
+      "id": 2600,
+      "en": "Symbol of Rage",
+      "zh": "狂怒圣印"
+    },
+    {
+      "id": 2476,
+      "en": "Jade Spire",
+      "zh": "翡翠尖塔"
+    },
+    {
+      "id": 2249,
+      "en": "Guardian Ring",
+      "zh": "守护指环"
+    },
+    {
+      "id": 2550,
+      "en": "Sand Scepter",
+      "zh": "砂之权杖"
+    },
+    {
+      "id": 2424,
+      "en": "Frostfield Plate",
+      "zh": "霜域板甲"
+    },
+    {
+      "id": 2300,
+      "en": "Portal Key",
+      "zh": "传送之钥"
+    },
+    {
+      "id": 2569,
+      "en": "Sorcery Boots",
+      "zh": "巫术之靴"
+    },
+    {
+      "id": 2573,
+      "en": "Soultrap",
+      "zh": "缚魂器"
+    },
+    {
+      "id": 2228,
+      "en": "Bottle (3/3)",
+      "zh": "魔瓶（3/3）"
+    },
+    {
+      "id": 2220,
+      "en": "Apprentice's Robe",
+      "zh": "学徒长袍"
+    },
+    {
+      "id": 2255,
+      "en": "Impaler",
+      "zh": "穿刺者"
+    },
+    {
+      "id": 2572,
+      "en": "Soulscream Ring",
+      "zh": "灵魂尖啸指环"
+    },
+    {
+      "id": 2414,
+      "en": "Faux Bow",
+      "zh": "幻影之弓"
+    },
+    {
+      "id": 2361,
+      "en": "Abyssal Skull",
+      "zh": "深渊头骨"
+    },
+    {
+      "id": 2276,
+      "en": "Marchers",
+      "zh": "行军靴"
+    },
+    {
+      "id": 2623,
+      "en": "Wingbow",
+      "zh": "翼弓"
+    },
+    {
+      "id": 3305,
+      "en": "Tower Tinkerer",
+      "zh": "防御塔工匠"
+    },
+    {
+      "id": 2256,
+      "en": "Ioyn Stone",
+      "zh": "伊恩之石"
+    },
+    {
+      "id": 2436,
+      "en": "Frozen Light",
+      "zh": "冰霜之光"
+    },
+    {
+      "id": 2273,
+      "en": "Mana Battery",
+      "zh": "魔力电池"
+    },
+    {
+      "id": 2222,
+      "en": "Beastheart",
+      "zh": "兽心"
+    },
+    {
+      "id": 2492,
+      "en": "Nome's Wisdom",
+      "zh": "诺姆的智慧"
+    },
+    {
+      "id": 2245,
+      "en": "Fleetfeet",
+      "zh": "疾步之靴"
+    },
+    {
+      "id": 2599,
+      "en": "Sustainer",
+      "zh": "续航宝珠"
+    },
+    {
+      "id": 2246,
+      "en": "Gloves of the Swift",
+      "zh": "迅捷手套"
+    },
+    {
+      "id": 2587,
+      "en": "Starscribe Boots",
+      "zh": "星文之靴"
+    },
+    {
+      "id": 2309,
+      "en": "Slayer",
+      "zh": "斩杀之刃"
+    },
+    {
+      "id": 2363,
+      "en": "Adeve's Cloak",
+      "zh": "阿德维斗篷"
+    },
+    {
+      "id": 2393,
+      "en": "Corrupted Sword",
+      "zh": "腐化之剑"
+    },
+    {
+      "id": 2596,
+      "en": "Striders",
+      "zh": "阔步之靴"
+    },
+    {
+      "id": 2379,
+      "en": "Barrier Idol",
+      "zh": "屏障神像"
+    },
+    {
+      "id": 2341,
+      "en": "Warpcleft",
+      "zh": "裂空之刃"
+    },
+    {
+      "id": 2250,
+      "en": "Halberd",
+      "zh": "长戟"
+    },
+    {
+      "id": 2312,
+      "en": "Sword of the High",
+      "zh": "至高之剑"
+    },
+    {
+      "id": 2264,
+      "en": "Iron Buckler",
+      "zh": "铁圆盾"
+    },
+    {
+      "id": 2271,
+      "en": "Manatube",
+      "zh": "魔力之管"
+    },
+    {
+      "id": 2221,
+      "en": "Axe of the Malphai",
+      "zh": "马尔法之斧"
+    },
+    {
+      "id": 2223,
+      "en": "Blessed Orb",
+      "zh": "祝福宝珠"
+    },
+    {
+      "id": 2564,
+      "en": "Shrunken Head",
+      "zh": "萎缩之首"
+    },
+    {
+      "id": 2488,
+      "en": "Master's Legacy",
+      "zh": "大师传承"
+    },
+    {
+      "id": 2544,
+      "en": "Riftshards",
+      "zh": "裂隙碎片"
+    },
+    {
+      "id": 2400,
+      "en": "Dawnbringer",
+      "zh": "黎明之刃"
+    },
+    {
+      "id": 2416,
+      "en": "Flayer",
+      "zh": "剥皮刃"
+    },
+    {
+      "id": 2458,
+      "en": "Hellflower",
+      "zh": "地狱之花"
+    },
+    {
+      "id": 2320,
+      "en": "Token of Stealth",
+      "zh": "隐身令牌"
+    },
+    {
+      "id": 2388,
+      "en": "Brutalizer",
+      "zh": "残暴之锤"
+    },
+    {
+      "id": 2545,
+      "en": "Ring of Sorcery",
+      "zh": "巫术指环"
+    },
+    {
+      "id": 2241,
+      "en": "Dust of Revelation",
+      "zh": "显影之尘"
+    },
+    {
+      "id": 2289,
+      "en": "Ophelia's Pact",
+      "zh": "奥菲莉娅之契"
+    },
+    {
+      "id": 2614,
+      "en": "Ultor's Heavy Helm",
+      "zh": "乌尔托的重盔"
+    },
+    {
+      "id": 2480,
+      "en": "Lex Talionis",
+      "zh": "复仇法则"
+    },
+    {
+      "id": 2563,
+      "en": "Kong's Tiny Head",
+      "zh": "孔格的小脑袋"
+    },
+    {
+      "id": 2475,
+      "en": "Iron Shield",
+      "zh": "铁盾"
+    },
+    {
+      "id": 2286,
+      "en": "Nihil Crystal",
+      "zh": "虚无水晶"
+    },
+    {
+      "id": 2472,
+      "en": "Insanitarius",
+      "zh": "狂乱臂章"
+    },
+    {
+      "id": 2485,
+      "en": "Lightbrand",
+      "zh": "光明之刃"
+    },
+    {
+      "id": 2577,
+      "en": "Spellshards",
+      "zh": "法术碎片"
+    },
+    {
+      "id": 2274,
+      "en": "Mana Potion",
+      "zh": "魔法药水"
+    },
+    {
+      "id": 2610,
+      "en": "Twin Blades",
+      "zh": "双刃"
+    },
+    {
+      "id": 2322,
+      "en": "Tome of Elements",
+      "zh": "元素之书"
+    },
+    {
+      "id": 2278,
+      "en": "Mighty Blade",
+      "zh": "力量之刃"
+    },
+    {
+      "id": 2558,
+      "en": "Shieldbreaker",
+      "zh": "破甲之刃"
+    },
+    {
+      "id": 2466,
+      "en": "Icebrand",
+      "zh": "寒冰之刃"
+    },
+    {
+      "id": 2617,
+      "en": "Void Talisman",
+      "zh": "虚空护符"
+    },
+    {
+      "id": 2392,
+      "en": "Codex",
+      "zh": "法典"
+    },
+    {
+      "id": 2253,
+      "en": "Helm of the Victim",
+      "zh": "受难者头盔"
+    },
+    {
+      "id": 2247,
+      "en": "Glowstone",
+      "zh": "辉光石"
+    },
+    {
+      "id": 2405,
+      "en": "Dreamcatcher",
+      "zh": "捕梦网"
+    },
+    {
+      "id": 2367,
+      "en": "Amulet of Exile",
+      "zh": "流放护符"
+    },
+    {
+      "id": 2427,
+      "en": "Frostwolf's Skull",
+      "zh": "霜狼头骨"
+    },
+    {
+      "id": 2469,
+      "en": "Icon of the Goddess",
+      "zh": "女神圣像"
+    },
+    {
+      "id": 2248,
+      "en": "Golden Apple",
+      "zh": "金苹果"
+    },
+    {
+      "id": 2490,
+      "en": "Mock of Brilliance",
+      "zh": "辉耀之锋"
+    },
+    {
+      "id": 2619,
+      "en": "Whispering Helm",
+      "zh": "低语头盔"
+    },
+    {
+      "id": 2374,
+      "en": "Astrolabe",
+      "zh": "星盘"
+    },
+    {
+      "id": 2224,
+      "en": "Blight Stones",
+      "zh": "枯萎之石"
+    },
+    {
+      "id": 2299,
+      "en": "Platemail",
+      "zh": "板甲"
+    },
+    {
+      "id": 2409,
+      "en": "Elder Parasite",
+      "zh": "远古寄生体"
+    },
+    {
+      "id": 2235,
+      "en": "Crushing Claws",
+      "zh": "粉碎利爪"
+    },
+    {
+      "id": 2230,
+      "en": "Bound Eye",
+      "zh": "束缚之眼"
+    },
+    {
+      "id": 2365,
+      "en": "Alchemist's Bones",
+      "zh": "炼金术士之骨"
+    },
+    {
+      "id": 2443,
+      "en": "Geometer's Bane",
+      "zh": "几何师之灾"
+    },
+    {
+      "id": 2293,
+      "en": "Perpetual Cogwheel",
+      "zh": "永动齿轮"
+    },
+    {
+      "id": 2445,
+      "en": "Ghost Marchers",
+      "zh": "幽灵战靴"
+    },
+    {
+      "id": 2254,
+      "en": "Hungry Spirit",
+      "zh": "饥渴之魂"
+    },
+    {
+      "id": 2464,
+      "en": "Hypercrown",
+      "zh": "超能王冠"
+    },
+    {
+      "id": 2499,
+      "en": "Oblivion Hammer",
+      "zh": "湮灭之锤"
+    },
+    {
+      "id": 2265,
+      "en": "Lifetube",
+      "zh": "生命之管"
+    },
+    {
+      "id": 2561,
+      "en": "Shield of the Five",
+      "zh": "五勇士之盾"
+    },
+    {
+      "id": 2372,
+      "en": "Assassin's Shroud",
+      "zh": "刺客披风"
+    },
+    {
+      "id": 2495,
+      "en": "Nullfire Blade",
+      "zh": "净焰之刃"
+    },
+    {
+      "id": 2333,
+      "en": "Ward of Revelation",
+      "zh": "显影守卫"
+    },
+    {
+      "id": 2520,
+      "en": "Post Haste",
+      "zh": "疾行之靴"
+    },
+    {
+      "id": 2531,
+      "en": "Puzzlebox",
+      "zh": "谜之魔盒"
+    },
+    {
+      "id": 2383,
+      "en": "Behemoth's Heart",
+      "zh": "比蒙之心"
+    },
+    {
+      "id": 2497,
+      "en": "Null Stone",
+      "zh": "虚无之石"
+    },
+    {
+      "id": 2270,
+      "en": "Major Totem",
+      "zh": "大型图腾"
+    },
+    {
+      "id": 2295,
+      "en": "Phoenix Egg",
+      "zh": "凤凰之卵"
+    },
+    {
+      "id": 2440,
+      "en": "Genjuro",
+      "zh": "源十郎"
+    },
+    {
+      "id": 2266,
+      "en": "Logger's Hatchet",
+      "zh": "伐木斧"
+    },
+    {
+      "id": 2280,
+      "en": "Monster Hunter",
+      "zh": "怪物猎手"
+    },
+    {
+      "id": 2541,
+      "en": "Refreshing Ornament",
+      "zh": "恢复饰品"
+    },
+    {
+      "id": 3297,
+      "en": "Teleportation Stone",
+      "zh": "传送石"
+    },
+    {
+      "id": 2268,
+      "en": "Luminous Prism",
+      "zh": "耀光棱镜"
+    },
+    {
+      "id": 2403,
+      "en": "Doom Bringer",
+      "zh": "末日之刃"
+    },
+    {
+      "id": 2323,
+      "en": "Toxin Claws",
+      "zh": "毒素利爪"
+    },
+    {
+      "id": 2549,
+      "en": "Sacrificial Stone",
+      "zh": "献祭之石"
+    },
+    {
+      "id": 2269,
+      "en": "Lunar Tear",
+      "zh": "月之泪"
+    },
+    {
+      "id": 2477,
+      "en": "Kuldra's Sheepstick",
+      "zh": "库德拉的变羊杖"
+    },
+    {
+      "id": 2390,
+      "en": "Item_ChargedHammer",
+      "zh": "充能战锤"
+    },
+    {
+      "id": 2384,
+      "en": "Blood Chalice",
+      "zh": "鲜血圣杯"
+    },
+    {
+      "id": 2578,
+      "en": "Spell Sunder",
+      "zh": "破法之器"
+    },
+    {
+      "id": 2279,
+      "en": "Minor Totem",
+      "zh": "小型图腾"
+    },
+    {
+      "id": 2342,
+      "en": "Wind Whistle",
+      "zh": "风之哨"
+    },
+    {
+      "id": 2226,
+      "en": "Blood Ruby",
+      "zh": "血红宝石"
+    },
+    {
+      "id": 2530,
+      "en": "Protective Talisman",
+      "zh": "守护护符"
+    },
+    {
+      "id": 2331,
+      "en": "Voltstone",
+      "zh": "电能石"
+    },
+    {
+      "id": 2512,
+      "en": "Plated Greaves",
+      "zh": "装甲护胫"
+    },
+    {
+      "id": 2555,
+      "en": "Searing Light",
+      "zh": "灼热之光"
+    },
+    {
+      "id": 2368,
+      "en": "Arcana",
+      "zh": "奥术秘器"
+    },
+    {
+      "id": 2302,
+      "en": "Punchdagger",
+      "zh": "拳刃"
+    },
+    {
+      "id": 2418,
+      "en": "Frostburn",
+      "zh": "霜火双刃"
+    },
+    {
+      "id": 2557,
+      "en": "Shaman's Headdress",
+      "zh": "萨满头饰"
+    },
+    {
+      "id": 2301,
+      "en": "Pretender's Crown",
+      "zh": "冒名者之冠"
+    },
+    {
+      "id": 2543,
+      "en": "Restoration Stone",
+      "zh": "刷新之石"
+    },
+    {
+      "id": 2337,
+      "en": "Ward of Sight",
+      "zh": "视野守卫"
+    },
+    {
+      "id": 2415,
+      "en": "Firebrand",
+      "zh": "烈火之刃"
+    },
+    {
+      "id": 2234,
+      "en": "Bananas",
+      "zh": "香蕉"
+    },
+    {
+      "id": 2510,
+      "en": "Pegasus Boots",
+      "zh": "飞马之靴"
+    },
+    {
+      "id": 2605,
+      "en": "Tablet of Command",
+      "zh": "号令石板"
+    },
+    {
+      "id": 2236,
+      "en": "Dancing Blade",
+      "zh": "舞动之刃"
+    },
+    {
+      "id": 2219,
+      "en": "Alacrity Band",
+      "zh": "迅捷腕带"
+    },
+    {
+      "id": 2590,
+      "en": "Steamboots",
+      "zh": "蒸汽之靴"
+    },
+    {
+      "id": 2251,
+      "en": "Health Potion",
+      "zh": "生命药水"
+    },
+    {
+      "id": 2369,
+      "en": "Armor of the Mad Mage",
+      "zh": "狂法师之甲"
+    },
+    {
+      "id": 2218,
+      "en": "Acolyte's Staff",
+      "zh": "侍僧法杖"
+    },
+    {
+      "id": 2233,
+      "en": "Broadsword",
+      "zh": "阔剑"
+    },
+    {
+      "id": 2307,
+      "en": "Shadow Mist",
+      "zh": "暗影迷雾"
+    },
+    {
+      "id": 2340,
+      "en": "Warhammer",
+      "zh": "战锤"
+    },
+    {
+      "id": 2298,
+      "en": "Pickled Brain",
+      "zh": "浸渍之脑"
+    },
+    {
+      "id": 2609,
+      "en": "Thunderclaw",
+      "zh": "雷霆之爪"
+    },
+    {
+      "id": 2327,
+      "en": "Veiled Rot",
+      "zh": "隐秘腐朽"
+    },
+    {
+      "id": 2546,
+      "en": "Ring of the Teacher",
+      "zh": "导师指环"
+    },
+    {
+      "id": 2237,
+      "en": "Duck Boots",
+      "zh": "鸭足靴"
+    },
+    {
+      "id": 2325,
+      "en": "Trinket of Restoration",
+      "zh": "恢复饰物"
+    },
+    {
+      "id": 2244,
+      "en": "Ether Jewel",
+      "zh": "以太宝石"
+    },
+    {
+      "id": 3296,
+      "en": "Raven",
+      "zh": "渡鸦"
+    },
+    {
+      "id": 2304,
+      "en": "Ringmail",
+      "zh": "锁子甲"
+    },
+    {
+      "id": 2450,
+      "en": "Grimoire of Power",
+      "zh": "力量魔典"
+    },
+    {
+      "id": 2487,
+      "en": "Madfred's Brass Knuckles",
+      "zh": "疯弗雷德的指虎"
+    },
+    {
+      "id": 3085,
+      "en": "Runed Cleaver",
+      "zh": "符文战斧"
+    },
+    {
+      "id": 3621,
+      "en": "Inquisitor's Flail",
+      "zh": "审判官连枷"
+    },
+    {
+      "id": 3461,
+      "en": "Emberstone Bracers\\n^vTier II^*",
+      "zh": "余烬石护腕（二阶）"
+    },
+    {
+      "id": 3612,
+      "en": "Desert Scream",
+      "zh": "沙漠尖啸"
+    },
+    {
+      "id": 3474,
+      "en": "Holy Hand Grenade\\n^vTier III^*",
+      "zh": "神圣手雷（三阶）"
+    },
+    {
+      "id": 3607,
+      "en": "Crown Greaves",
+      "zh": "王冠护胫"
+    },
+    {
+      "id": 3453,
+      "en": "Burning Temper\\n^vTier IV^*",
+      "zh": "炽烈之怒（四阶）"
+    },
+    {
+      "id": 3624,
+      "en": "Phantasmal Treads",
+      "zh": "幻影之履"
+    },
+    {
+      "id": 3626,
+      "en": "Psionic Hood",
+      "zh": "灵能兜帽"
+    },
+    {
+      "id": 3616,
+      "en": "Devourer's Gauntlet",
+      "zh": "吞噬者护手"
+    },
+    {
+      "id": 3472,
+      "en": "Helm of the Firelands\\n^vTier IV^*",
+      "zh": "火焰之地头盔（四阶）"
+    },
+    {
+      "id": 3494,
+      "en": "Twin Tiki Mask\\n^vTier IV^*",
+      "zh": "双生提基面具（四阶）"
+    },
+    {
+      "id": 3488,
+      "en": "Phoenix's Talon\\n^vTier IV^*",
+      "zh": "凤凰之爪（四阶）"
+    },
+    {
+      "id": 3465,
+      "en": "Fluffy's Fleeting Feather\\n^vTier I^*",
+      "zh": "弗拉菲的轻盈羽毛（一阶）"
+    },
+    {
+      "id": 3464,
+      "en": "Flamekeeper's Oath\\n^vTier II^*",
+      "zh": "守焰者之誓（二阶）"
+    },
+    {
+      "id": 3618,
+      "en": "Flame Belcher",
+      "zh": "喷焰器"
+    },
+    {
+      "id": 3459,
+      "en": "Crimson Guard\\n^vTier III^*",
+      "zh": "赤红守卫（三阶）"
+    },
+    {
+      "id": 3486,
+      "en": "Obsidian Spear\\n^vTier II^*",
+      "zh": "黑曜石长矛（二阶）"
+    },
+    {
+      "id": 3627,
+      "en": "Storm Lance",
+      "zh": "风暴长枪"
+    },
+    {
+      "id": 3629,
+      "en": "Warsteam Boots",
+      "zh": "战争蒸汽靴"
+    },
+    {
+      "id": 3454,
+      "en": "Chaosbrand\\n^vTier IV^*",
+      "zh": "混沌之刃（四阶）"
+    },
+    {
+      "id": 3477,
+      "en": "Laguna Orb\\n^vTier III^*",
+      "zh": "拉古纳宝珠（三阶）"
+    },
+    {
+      "id": 3495,
+      "en": "Phoenix Item Token",
+      "zh": "凤凰物品令牌"
+    },
+    {
+      "id": 3470,
+      "en": "Heart of Fire\\n^vTier I^*",
+      "zh": "火焰之心（一阶）"
+    },
+    {
+      "id": 3527,
+      "en": "Teleportation Stone",
+      "zh": "传送石"
+    },
+    {
+      "id": 3619,
+      "en": "Immortal Pride",
+      "zh": "不朽荣耀"
+    },
+    {
+      "id": 3606,
+      "en": "Belt Of Vitality",
+      "zh": "活力腰带"
+    },
+    {
+      "id": 3628,
+      "en": "Temporal Beads",
+      "zh": "时光念珠"
+    },
+    {
+      "id": 3451,
+      "en": "Brimstone Plate\\n^vTier II^*",
+      "zh": "硫磺板甲（二阶）"
+    },
+    {
+      "id": 3483,
+      "en": "Magma Gauntlet\\n^vTier III^*",
+      "zh": "熔岩护手（三阶）"
+    },
+    {
+      "id": 3395,
+      "en": "Sinner's Inscription",
+      "zh": "罪人铭文"
+    },
+    {
+      "id": 3492,
+      "en": "Shield of Honor\\n^vTier I^*",
+      "zh": "荣耀之盾（一阶）"
+    },
+    {
+      "id": 3469,
+      "en": "Golden Reach\\n^vTier I^*",
+      "zh": "黄金延伸器（一阶）"
+    },
+    {
+      "id": 3623,
+      "en": "Obsidian Bell",
+      "zh": "黑曜石之钟"
+    },
+    {
+      "id": 3467,
+      "en": "Fluffy's Fletching Arrows\\n^vTier III^*",
+      "zh": "弗拉菲的羽箭（三阶）"
+    },
+    {
+      "id": 3479,
+      "en": "Last Wail\\n^vTier II^*",
+      "zh": "最后哀嚎（二阶）"
+    },
+    {
+      "id": 3491,
+      "en": "Phoenix's Veil\\n^vTier I^*",
+      "zh": "凤凰面纱（一阶）"
+    },
+    {
+      "id": 3789,
+      "en": "Abyssal Flower",
+      "zh": "深渊之花"
+    }
+  ],
+  "other_glossary_keys_reviewed": [
+    "All",
+    "Duration",
+    "Hero",
+    "Description",
+    "Passive",
+    "Toggle",
+    "Stats",
+    "Role",
+    "Carry",
+    "Mid",
+    "Hard Support",
+    "Soft Support",
+    "Offlane",
+    "Jungle",
+    "Heroes",
+    "Bosses",
+    "Map",
+    "Item",
+    "Minimum",
+    "Recommended",
+    "Learnatorium",
+    "Yes",
+    "No",
+    "Reward",
+    "Items",
+    "Active",
+    "Forests of Caldavar",
+    "Mid Wars",
+    "Base",
+    "Browse all heroes",
+    "Equipment & upgrades",
+    "Maps",
+    "Game maps & modes",
+    "Mechanics",
+    "Game mechanics & systems",
+    "Boss units & encounters",
+    "Mobs",
+    "Neutral units & creeps",
+    "Solo Offlane",
+    "Magic Damage",
+    "Physical Damage",
+    "True Damage",
+    "Pure Damage",
+    "Movement Speed",
+    "Attack Speed",
+    "Attack Damage",
+    "Max Health",
+    "Health Regeneration",
+    "Health Regen",
+    "Mana Regeneration",
+    "Mana Regen",
+    "Magic Armor",
+    "Armor",
+    "Strength",
+    "Agility",
+    "Intelligence",
+    "Health",
+    "Mana",
+    "Range",
+    "Radius",
+    "Melee",
+    "Ranged",
+    "Cooldown",
+    "Activation",
+    "Passive Bonuses",
+    "Required Items",
+    "Value:",
+    "Statistics",
+    "Attributes",
+    "Abilities",
+    "Debuffs",
+    "Debuff",
+    "Stun",
+    "Stunned",
+    "Silence",
+    "Back to Heroes",
+    "Back to Items",
+    "Back to Mechanics",
+    "Back to Maps",
+    "Back to Mobs",
+    "Back to Bosses",
+    "Bloodhunter",
+    "Chtuluphant",
+    "Master of Arms",
+    "Nighthound",
+    "Chipper",
+    "Dark Lady",
+    "Gladiator",
+    "Madman",
+    "Belt of Vitality",
+    "Bottle",
+    "Brimstone Plate",
+    "Burning Temper",
+    "Chaosbrand",
+    "Crimson Guard",
+    "Emberstone Bracers",
+    "Flamekeeper's Oath",
+    "Fluffy's Fleeting Feather",
+    "Fluffy's Fletching Arrows",
+    "Golden Reach",
+    "Heart of Fire",
+    "Helm of the Firelands",
+    "Holy Hand Grenade",
+    "Charged Hammer",
+    "Laguna Orb",
+    "Last Wail",
+    "Magma Gauntlet",
+    "Obsidian Spear",
+    "Phoenix's Talon",
+    "Phoenix's Veil",
+    "Shield of Honor",
+    "Twin Tiki Mask",
+    "The Learnatorium",
+    "Mechanic",
+    "Boss",
+    "Mob",
+    "General",
+    "Modifiers",
+    "Status Effects",
+    "Miscellaneous",
+    "Attribute",
+    "Aura",
+    "Auras",
+    "Channeling",
+    "Disjoint",
+    "Effect Type",
+    "Experience",
+    "Fortification",
+    "Gold",
+    "Illusion",
+    "Illusions",
+    "Runes",
+    "Rune",
+    "Time of Day",
+    "Trees",
+    "Denies",
+    "Deny",
+    "Attack Range",
+    "Cast Speed",
+    "Cleave / Splash",
+    "Cleave",
+    "Damage",
+    "Deflection",
+    "Vision",
+    "Clearvision",
+    "Evasion",
+    "Miss Chance",
+    "Exclusive Modifier",
+    "Bash",
+    "Lightning",
+    "Freeze",
+    "Lifesteal",
+    "Damage Dealt",
+    "Damage Taken",
+    "Damage Reduction",
+    "Dispel",
+    "Fear",
+    "Force Attack",
+    "Immobilize",
+    "Restrain",
+    "Invulnerability",
+    "Magic Immunity",
+    "Superior Magic",
+    "Movement Slow",
+    "Perplex",
+    "Physical Immunity",
+    "Shield",
+    "Stealth",
+    "Revealed",
+    "Walking",
+    "Item Stacking",
+    "Roles",
+    "Role Ratings",
+    "Difficulty",
+    "Difficulty:",
+    "Legion",
+    "Hellbourne",
+    "Primary Attribute",
+    "Base Strength",
+    "Base Agility",
+    "Base Intelligence",
+    "Strength Gain",
+    "Agility Gain",
+    "Intelligence Gain",
+    "Strength Per Level",
+    "Agility Per Level",
+    "Intelligence Per Level",
+    "Attack",
+    "Attack Type",
+    "Attack Animation",
+    "Attack Cooldown",
+    "Base Attack Time",
+    "Attack Point",
+    "Attack Backswing",
+    "Base Damage",
+    "Bonus Damage",
+    "Magical Damage",
+    "Siege",
+    "Vitality",
+    "Movement",
+    "Move Speed",
+    "Turn Rate",
+    "Base Health",
+    "Base Health Regen",
+    "Base Health Regeneration",
+    "Max Mana",
+    "Base Mana",
+    "Base Mana Regen",
+    "Base Mana Regeneration",
+    "Base Armor",
+    "Base Magic Armor",
+    "Day Vision",
+    "Night Vision",
+    "Gold Bounty",
+    "Experience Bounty",
+    "Team Gold",
+    "Consolation Gold",
+    "Rewards",
+    "Ability",
+    "Ability Details",
+    "Target",
+    "Targets",
+    "Target Type",
+    "Targeting",
+    "Targeting Type",
+    "Target Position",
+    "Target Unit",
+    "Self",
+    "Allies",
+    "Enemies",
+    "Ally Units",
+    "Enemy Units",
+    "Enemy Heroes",
+    "Allied Heroes",
+    "Cast Range",
+    "Cast Time",
+    "Cast Point",
+    "Mana Cost",
+    "Cooldown:",
+    "Area of Effect",
+    "Projectile Speed",
+    "Level",
+    "Levels",
+    "Level:",
+    "Required Level",
+    "Recipe",
+    "Components",
+    "Upgrades",
+    "Upgrade",
+    "Cost",
+    "Value",
+    "Starting Items",
+    "Initial Buys",
+    "Core Items",
+    "Situational Items",
+    "Recommended Items",
+    "Recommended Build",
+    "Skill Build",
+    "Skill Order",
+    "Hero Guides",
+    "Community Guides",
+    "Overview",
+    "Notes",
+    "Source",
+    "Sources",
+    "Effect",
+    "Effects",
+    "Stacking",
+    "Interactions",
+    "HealthFromSTR",
+    "TotalHealth",
+    "MaxHealth",
+    "HealthRegeneration",
+    "ManaRegeneration",
+    "ManaFromINT",
+    "TotalMana",
+    "MaxMana",
+    "BaseDamage",
+    "AmountHealed",
+    "DamageDealt",
+    "DamageTaken",
+    "AttackSpeed",
+    "MovementSpeed",
+    "CritChance",
+    "CritMultiplier",
+    "SpellImmunity",
+    "N/A",
+    "None",
+    "Permanent",
+    "Instant",
+    "Over Time",
+    "Seconds",
+    "seconds",
+    "second",
+    "Minutes",
+    "minutes",
+    "minute",
+    "Phoenix",
+    "Kongor",
+    "Caldavar",
+    "Midwars",
+    "Classic MOBA",
+    "Fast-paced",
+    "Lanes",
+    "Lane",
+    "Game Modes",
+    "Normal Mode",
+    "Casual Mode",
+    "Single Draft",
+    "Ranked",
+    "Unranked",
+    "Lane Creeps",
+    "Neutral Creeps",
+    "Neutral Camps",
+    "Critters",
+    "Critter",
+    "Lane Melee Creep",
+    "Lane Ranged Creep",
+    "Lane Siege Creep",
+    "Normal / Super / Mega",
+    "Small Camp",
+    "Medium Camp",
+    "Large Camp",
+    "Ancient Camp",
+    "Easy Camp",
+    "Camp",
+    "Type",
+    "Wolf",
+    "Wolf Commander",
+    "Ice Ogre",
+    "Fire Ogre",
+    "Alchemist Ogre",
+    "Antling",
+    "Antlore Healer",
+    "Antlore Necromancer",
+    "Catman Soldier",
+    "Catman Champion",
+    "Undead Warrior",
+    "Skeleton King",
+    "Werebeast",
+    "Werebeast Enchanter",
+    "Pustula",
+    "Vagabond",
+    "Vagabond Assassin",
+    "Vagabond Leader",
+    "Predasaur",
+    "Predasaur Crusher",
+    "Minotaur",
+    "Vulture Lord",
+    "Dragon",
+    "Dragon Master",
+    "Dreadbeetle",
+    "Dreadbeetle Queen",
+    "Wild Hunter",
+    "Earthoc",
+    "Ebula",
+    "Goatar",
+    "Screacher",
+    "Sporespitter",
+    "Snottling",
+    "Snotter Boss",
+    "Chiprel",
+    "Initiation",
+    "Consumables",
+    "Boots",
+    "Defense",
+    "Supportive",
+    "Enchantment",
+    "Phoenix Item",
+    "Tier 1",
+    "Tier 2",
+    "Tier 3",
+    "Tier 4",
+    "Tier I",
+    "Tier II",
+    "Tier III",
+    "Tier IV",
+    "Starting",
+    "Essential",
+    "Offensive",
+    "Defensive",
+    "Luxury",
+    "tank",
+    "protective",
+    "cc",
+    "magic",
+    "physical",
+    "ranged",
+    "melee",
+    "carry",
+    "initiator",
+    "support",
+    "nuke",
+    "pusher",
+    "ganker",
+    "escape",
+    "disabler",
+    "sustained",
+    "Enraged Leap*",
+    "Enraged Leap",
+    "Gorge",
+    "Roar",
+    "Buff",
+    "Buffs",
+    "Healing",
+    "Healing Received",
+    "Healing Reduction",
+    "Health Cost",
+    "Magic Resistance",
+    "Status Resistance",
+    "Spell Damage",
+    "Damage over Time",
+    "Damage Over Time",
+    "Damage Per Second",
+    "Life Steal",
+    "Instant Kill",
+    "Kill",
+    "Death",
+    "Assist",
+    "Slowed",
+    "Silenced",
+    "Immobilized",
+    "Perplexed",
+    "Disarmed",
+    "Invulnerable",
+    "Debuffed",
+    "Invisible",
+    "Dispelled",
+    "Buff Steal",
+    "Ally",
+    "Enemy",
+    "Unit",
+    "Units",
+    "Building",
+    "Buildings",
+    "Tower",
+    "Towers",
+    "Barracks",
+    "Fountain",
+    "Summon",
+    "Summons",
+    "Pet",
+    "Pets",
+    "Charge",
+    "Charges",
+    "Stack",
+    "Stacks",
+    "Maximum",
+    "Attack Modifier",
+    "Attack Modifiers",
+    "On Attack",
+    "On Hit",
+    "Boss Immunity",
+    "Backdoor Protection",
+    "Boss Kill Rewards",
+    "Scaling",
+    "Respawn",
+    "Respawn Time",
+    "Respawn Scaling",
+    "Location",
+    "Objective",
+    "Objectives",
+    "Team Bounty",
+    "Consolation",
+    "Controllable",
+    "CreatedIllusions",
+    "Small Camp 1",
+    "Small Camp 2",
+    "Small Camp 3",
+    "Small Camp 4",
+    "Small Camp 5",
+    "Medium Camp 1",
+    "Medium Camp 2",
+    "Medium Camp 3",
+    "Medium Camp 4",
+    "Medium Camp 5",
+    "Large Camp 1",
+    "Large Camp 2",
+    "Large Camp 3",
+    "Large Camp 4",
+    "Large Camp 5",
+    "Ancient Camp 1",
+    "Ancient Camp 2",
+    "Ancient Camp 3",
+    "Ancient Camp 4",
+    "Ancient Camp 5",
+    "Feint"
+  ],
+  "extra_and_default_keys_reviewed": [
+    "Abilities",
+    "Activation",
+    "Agility",
+    "All",
+    "Allied Heroes",
+    "Always",
+    "Armor",
+    "Attack Animation",
+    "Attack Damage",
+    "Attack Speed",
+    "Attributes",
+    "Back to Bosses",
+    "Back to Heroes",
+    "Back to Items",
+    "Back to Maps",
+    "Back to Mechanics",
+    "Back to Mobs",
+    "Base Health Regen",
+    "Base Mana Regen",
+    "CD",
+    "Carry",
+    "Castable",
+    "Clear",
+    "Coming Soon",
+    "Cooldown",
+    "Core Items",
+    "Debuff",
+    "Debuffs",
+    "Difficulty:",
+    "Enemy Heroes",
+    "Frostburn Studios",
+    "Hard Support",
+    "Hard support",
+    "Health",
+    "Health Regen",
+    "Health Regeneration",
+    "Heroes of Newerth",
+    "Heroes of Newerth Reborn",
+    "Hide",
+    "HoN Reborn",
+    "HoN Wiki",
+    "Icons",
+    "Initial Buys",
+    "Intelligence",
+    "Item Description",
+    "JADE",
+    "Jade",
+    "Jungle",
+    "Kongor Studios",
+    "Learn More",
+    "Learnatorium",
+    "Legendary",
+    "Loading...",
+    "Magic Armor",
+    "Magic Damage",
+    "Mana",
+    "Mana Regen",
+    "Mana Regeneration",
+    "Max Health",
+    "Maximum Health",
+    "Melee",
+    "Mid",
+    "Modifiable",
+    "Movement",
+    "Movement Speed",
+    "Never",
+    "Newerth",
+    "No",
+    "Non-hero",
+    "Offlane",
+    "Other Items",
+    "Passive",
+    "Passive Bonuses",
+    "Physical Damage",
+    "Play For Free",
+    "Plinko",
+    "Popular Item Builds",
+    "Purchase",
+    "Pure Damage",
+    "Radius",
+    "Range",
+    "Ranged",
+    "Recipe",
+    "Recipes",
+    "Remove",
+    "Required Items",
+    "Reset",
+    "Role Ratings",
+    "Search heroes, items, maps, mechanics...",
+    "Show Less",
+    "Show More",
+    "Sign In",
+    "Silence",
+    "Situational Items",
+    "Soft Support",
+    "Soft support",
+    "Solo Offlane",
+    "Starter",
+    "Starting Items",
+    "Statistics",
+    "Strength",
+    "Stun",
+    "Stunned",
+    "Superior Magic Damage",
+    "Support",
+    "Tier",
+    "Toggle",
+    "True Damage",
+    "Ultimate",
+    "Value:",
+    "Vitality",
+    "Walking",
+    "Yes",
+    "icon"
+  ],
+  "naming_policy": "统一非官方中文译名并保留英文对照；美猴王为本次采用的站点规范名，不将孙悟空与齐天大圣判作不同角色，也不虚称已验证历史国服官方译名。"
+}

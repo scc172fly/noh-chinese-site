@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.12.7 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.12.7 版本更新，2026年9月7日：Sacrilege 分三阶段降临。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.12.7 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.12.7 版本更新，2026年9月7日：Sacrilege 分三阶段降临。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-12-7/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.12.7 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-09-07" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.7" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.7" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.12.7" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.12.7" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.12.7 版本更新日志","description":"Heroes of Newerth 0.12.7 版本更新，2026年9月7日：Sacrilege 分三阶段降临。","datePublished":"2026-09-07","dateModified":"2026-09-07","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-12-7/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.7","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.7","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.12.7"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/patch-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/miniprofile-card.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/profile-set-emberforge.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/profile-set-frostbound.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/profile-set-void.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-title.webp"/><link rel="preload" as="image" href="/hon-content/media/img/jade-fc.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-stage-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-stage-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-stage-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-ability-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-ability-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-ability-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-7/sacrilege-ability-4.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.7" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.7" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.7" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.7" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.7" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.7" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.7" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.7" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.7" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.7" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.7" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.7" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.7" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.7" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.7" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.7" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.7" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.7" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.7" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.7" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.7" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.7" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.7" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.7" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.7" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.7" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.7" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.7" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.7" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.7" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.7" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.7" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.7" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.7" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.7" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.7" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.7" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.7" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.7" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.7" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.7" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.7" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.7" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.7" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.7" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.7" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.7" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.7" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.7" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.7" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.7" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.7" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.7" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.7" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-header-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+          }
+
+          .callout {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 10px;
+            padding: 1rem 1.15rem;
+          }
+          .highlights-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+          }
+          .highlights-list li {
+            position: relative;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.55rem;
+            padding: 0.33rem 0 0.33rem 1.9rem;
+          }
+          .hl-star { color: #f0ad4e; line-height: 1.55; }
+          .hl-body { flex: 1; }
+          .jump {
+            position: absolute;
+            left: 0;
+            top: 0.42rem;
+            color: #9aa0a6;
+            transition: color 0.15s ease, transform 0.15s ease;
+          }
+          .jump:hover { color: #f0ad4e; transform: translateX(2px); }
+          .jump-dot svg { width: 14px; height: 14px; display: block; }
+
+          .avatar-title-art {
+            display: block;
+            width: 100%;
+            max-width: 460px;
+            height: auto;
+            margin: 0 auto 0.4rem;
+          }
+          .avatar-meta {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #aaa;
+            margin-bottom: 1.15rem;
+          }
+          .rainbow-text {
+            background: linear-gradient(90deg, #ff5e57, #ffd06b, #5efe57, #3aa6ff, #b34cff, #ff5e57);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: legendaryGlow 3s linear infinite;
+          }
+          @keyframes legendaryGlow {
+            to { background-position: 200% center; }
+          }
+          .dynamic-pill {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.22);
+          }
+          .tier-pill {
+            display: inline-block;
+            margin: 0 0.45rem;
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            font-weight: 700;
+            padding: 0.16rem 0.5rem;
+            border-radius: 4px;
+            vertical-align: 0.1em;
+          }
+          .lore-quote {
+            margin: 0 0 1rem;
+            padding: 0.6rem 0.95rem;
+            border-left: 3px solid #ff7e22;
+            background: rgba(255, 255, 255, 0.03);
+            font-style: italic;
+            color: #d6dade;
+          }
+          .feature-lead {
+            font-size: 1.02rem;
+            line-height: 1.65;
+            margin-bottom: 1.2rem;
+          }
+
+          .stage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1rem;
+            margin: 1.35rem 0 0.4rem;
+          }
+          .stage-card {
+            background: rgba(255, 255, 255, 0.035);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 0.95rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+          }
+          .stage-portrait,
+          .stage-card .art-slot {
+            width: 100%;
+            max-width: 190px;
+            aspect-ratio: 1 / 1;
+            border-radius: 9px;
+            border: 2px solid #ff7e2288;
+            object-fit: cover;
+            display: block;
+          }
+          .stage-level {
+            margin-top: 0.7rem;
+            font-size: 0.72rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: #ff7e22;
+          }
+          .stage-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin: 0.15rem 0 0.4rem;
+          }
+          .stage-body {
+            font-size: 0.9rem;
+            line-height: 1.55;
+            color: #c4c9ce;
+            margin: 0;
+          }
+
+          .fix-subsection {
+            padding-top: 1.5rem;
+            margin-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+          }
+          .fix-subsection:first-child {
+            padding-top: 0;
+            margin-top: 0;
+            border-top: 0;
+          }
+          .fix-subsection h3 {
+            font-size: 1.16rem;
+            margin-bottom: 0.6rem;
+          }
+
+          .hero-head {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            margin-bottom: 0.9rem;
+          }
+          .hero-icon-lg,
+          .hero-head .patch-icon-fallback {
+            width: 62px;
+            height: 62px;
+            flex: 0 0 62px;
+            border-radius: 9px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            object-fit: cover;
+          }
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.07);
+            color: #d6dade;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+          }
+
+          .ladder-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 0.9rem;
+            font-size: 0.93rem;
+          }
+          .ladder-table th,
+          .ladder-table td {
+            padding: 0.5rem 0.7rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+          }
+          .ladder-table th {
+            font-size: 0.72rem;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+            color: #9aa0a6;
+            font-weight: 700;
+          }
+          .ladder-table td:first-child {
+            white-space: nowrap;
+            font-weight: 700;
+          }
+          .ladder-points {
+            color: #f0ad4e;
+          }
+          .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+          }
+
+          .card-showcase {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            margin-top: 1.2rem;
+          }
+          .card-showcase .mp-shot,
+          .card-showcase .art-slot {
+            flex: 0 0 264px;
+            width: 264px;
+          }
+          .card-showcase-side {
+            flex: 1;
+            margin-top: 0;
+          }
+          @media (max-width: 720px) {
+            .card-showcase {
+              flex-direction: column;
+              align-items: center;
+            }
+            .card-showcase .mp-shot,
+            .card-showcase .art-slot {
+              flex: 0 0 auto;
+              width: 100%;
+              max-width: 300px;
+            }
+          }
+
+          .mp-shot {
+            display: block;
+            height: auto;
+            border-radius: 10px;
+          }
+
+          .mp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 1rem;
+            margin-top: 1.35rem;
+          }
+          .mp-grid figure {
+            margin: 0;
+          }
+          .mp-grid .mp-shot,
+          .mp-grid .art-slot {
+            width: 100%;
+          }
+          .mp-grid figcaption {
+            margin-top: 0.5rem;
+            font-size: 0.82rem;
+            color: #b9bec3;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 0.1rem;
+          }
+
+          .note-line {
+            margin: 0.55rem 0 0;
+            font-size: 0.8rem;
+            color: #9aa0a6;
+          }
+
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 1.25rem 0 0.5rem;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+
+          .panel-clip {
+            width: 100%;
+            max-width: 520px;
+            margin: 1.4rem auto 0;
+          }
+
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            width: 100%;
+            max-width: 900px;
+            margin: 1.35rem auto 0;
+          }
+          @media (max-width: 560px) {
+            .ability-grid { grid-template-columns: 1fr; }
+          }
+          .ability-grid figure { margin: 0; }
+          .ability-grid .clip-stage,
+          .ability-grid .art-slot { width: 100%; aspect-ratio: 1 / 1; }
+
+          .ability-grid figcaption {
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            color: #b9bec3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+          }
+          .ability-grid figcaption img {
+            width: 24px;
+            height: 24px;
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+          }
+
+          .clip-stage {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: #0b0b0d;
+          }
+          .clip-stage video {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+          .clip-progress {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.12);
+          }
+          .clip-progress-fill {
+            height: 100%;
+            width: 0;
+            background: #ff7e22;
+          }
+
+          .jade-price {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            margin-right: 0.45rem;
+            font-weight: 700;
+            color: #d6dade;
+          }
+          .jade-icon {
+            width: 1em;
+            height: 1em;
+            object-fit: contain;
+            display: inline-block;
+            vertical-align: middle;
+          }
+
+          .plain-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0.85rem 0 0;
+          }
+          .plain-list li {
+            position: relative;
+            padding: 0.24rem 0 0.24rem 1.15rem;
+          }
+          .plain-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.83rem;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #f0ad4e;
+          }
+
+          .num { color: #f0ad4e; font-weight: 700; }
+          .quote-line {
+            margin: 0.9rem 0 0;
+            padding: 0.6rem 0.9rem;
+            border-left: 3px solid #ff7e22;
+            background: rgba(255, 255, 255, 0.03);
+            font-style: italic;
+            color: #d6dade;
+          }
+
+          .art-slot {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.25rem;
+            text-align: center;
+            padding: 0.8rem;
+            border-radius: 9px;
+            border: 1px dashed rgba(255, 255, 255, 0.22);
+            background: rgba(255, 255, 255, 0.03);
+          }
+          .art-slot-label { font-weight: 700; font-size: 0.9rem; }
+          .art-slot-file {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.7rem;
+            color: #9aa0a6;
+            word-break: break-all;
+          }
+          .art-slot-note { font-size: 0.75rem; color: #9aa0a6; }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-12-7/patch-icon.webp" alt="0.12.7 版本更新" class="patch-header-img box-shadow mb-4"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">0.12.7 版本更新说明</h1><h5 class="fst-italic">分三个阶段降临的 Sacrilege</h5><h6>2026 年 9 月 7 日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>更新亮点</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="callout"><ul class="highlights-list"><li><a class="jump" href="#moderation" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>管理团队正式上线。</strong> 游戏管理员开始审理举报，经确认的违规现在会受到真正的禁言、停赛及其他处罚。</span></li><li><a class="jump" href="#moderation" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>行为准则</strong>正式发布，明确哪些行为可以举报、会受到什么处罚，以及如何申诉。</span></li><li><a class="jump" href="#miniprofile" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>玩家资料卡。</strong> 将鼠标指向聊天、好友列表或房间中的玩家名字，旁边就会弹出对方的评分、近期状态和最常用英雄。</span></li><li><a class="jump" href="#miniprofile" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>资料框、背景和特效</strong> - 商店新增三个分类，用于装扮这张卡片，并可在你自己的资料上实时预览。</span></li><li><a class="jump" href="#sacrilege" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>Sacrilege Witch Slayer</strong> - 一款随等级变化的 Legendary 皮肤。全新模型、全新头像，到最后还有全新语音。</span></li><li><a class="jump" href="#sacrilege" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body">商店和市场面板现在可以在购买前<strong>预览每个阶段</strong>了。</span></li><li><a class="jump" href="#maps" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>Mid Wars</strong> 的绕树走位路线经过重塑，Hellbourne 泉水周围的视野线已重新绘制，地图外不可游玩区域的边界也已彻底封闭。</span></li><li><a class="jump" href="#connectivity" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>修复了导致整个房间被取消的连接失败问题</strong> 该问题会在单个玩家悄无声息地连接游戏服务器失败时出现。</span></li><li><a class="jump" href="#interface" aria-label="跳转到此部分"><span class="jump-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5l6 7-6 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a><span class="hl-star" aria-hidden="true">✦</span><span class="hl-body"><strong>记分板会记住你在敌人身上最后看到的物品</strong> 即使当时记分板处于关闭状态也一样。</span></li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="moderation"><div class="patch-note-header"><h2>管理与行为准则</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><p class="feature-lead">你本来就能自行掌控的工具（禁言、屏蔽、避开、脏话过滤），以及背后的自动化系统，到目前为止承担了大量工作，而且它们会继续保留。但它们都无法判断意图，而恶意捣乱（griefing）恰恰藏在意图之中。</p><p class="feature-lead">所以我们要改变游戏的管理方式。恶意捣乱将被清理，而这一切从这里开始：更严格的管理系统，背后有真正的禁言和游戏封禁；还有一支由游戏管理员组成的专职管理团队，负责处理自动化系统永远无法解决的案例。从本次更新起，经确认的举报将带来真正的后果。</p><p>规则已经白纸黑字写明。 <a href="/zh-hans/rules" data-discover="true">行为准则</a>列明了哪些行为值得举报、每次经确认的违规要付出什么代价、游戏管理员能做什么和不能做什么，以及如何申诉。下次按下举报按钮之前，值得先读一遍。</p></div><div class="fix-subsection"><h3>举报如何裁定</h3><ul class="plain-list"><li>玩家举报会交由一组以<strong>随机且匿名</strong> <!-- -->方式指派的游戏管理员审核。他们各自独立审核，在所有人都提交之前，既看不到小组里还有谁，也看不到其他人的决定。</li><li><strong>每个案例都由不止一名游戏管理员审核</strong> 因此不会由单一意见决定结果，个人偏见也无法左右裁决。处罚越重，生效前经过的审核就越多。</li><li><strong>游戏管理员不决定你的处罚。</strong> 他们只裁定两件事：举报是否成立，以及违规属于轻微还是严重。处罚根据你自己的历史记录计算得出。</li><li><strong>作弊、开小号（smurf）和代练（boosting）另行处理</strong> 将直接交由高级 GM 和官方工作人员调查。</li></ul></div><div class="fix-subsection"><h3>代价是什么</h3><p>经确认的交流类违规会按阶梯禁言，每条违规在你的有效记录中保留的期限为下发后 <span class="num">180 天</span></p><div class="table-scroll"><table class="ladder-table"><thead><tr><th>确认违规次数</th><th>禁言</th></tr></thead><tbody><tr><td>第 1 次</td><td>仅在该场比赛剩余时间内禁言</td></tr><tr><td>第 2 次</td><td>24 小时</td></tr><tr><td>第 3 次</td><td>3 天</td></tr><tr><td>第 4 次</td><td>7 天</td></tr><tr><td>第 5 次</td><td>30 天</td></tr></tbody></table></div><p style="margin-top:1.25rem">送人头、滥用技能和物品、拒绝担任位置、逃避 AFK 判定以及消极比赛，则改用行为积分处理，这样初犯和惯犯不会被同等对待。</p><div class="table-scroll"><table class="ladder-table"><thead><tr><th>积分</th><th>处罚结果</th></tr></thead><tbody><tr><td class="ladder-points">1</td><td>正式警告，无其他影响。</td></tr><tr><td class="ladder-points">2</td><td>排队延迟，接下来 5 场比赛每场延迟 15 分钟。不停赛。</td></tr><tr><td class="ladder-points">3</td><td>所有匹配模式停赛 24 小时。</td></tr><tr><td class="ladder-points">4</td><td>所有匹配模式停赛 2 天。</td></tr><tr><td class="ladder-points">5</td><td>所有匹配模式停赛 3 天。</td></tr><tr><td class="ladder-points">6</td><td>所有匹配模式停赛 5 天。</td></tr><tr><td class="ladder-points">7</td><td>所有匹配模式停赛 7 天。</td></tr><tr><td class="ladder-points">8</td><td>所有匹配模式停赛 14 天，并由高级 GM 复审。</td></tr><tr><td class="ladder-points">9</td><td>所有匹配模式停赛 30 天，并由官方工作人员复审。</td></tr><tr><td class="ladder-points">10+</td><td>所有匹配模式停赛 60 天，并强制由官方工作人员复审。</td></tr></tbody></table></div></div><div class="fix-subsection"><h3>你的举报与申诉</h3><ul class="plain-list"><li><strong>举报的权重取决于你的历史记录。</strong> 被确认的举报会让你以后的举报更有分量；站不住脚的举报则会降低分量。</li><li>你拥有 <strong>每 7 天 5 次举报</strong> 的额度，所有人在相同的日期和时间重置。这不是为了阻止你举报真正的问题，而是为了让举报有意义。随着系统逐步稳定、我们了解实际使用情况，这个数字可能会调整。</li><li><strong>禁言和停赛可以申诉</strong> 请前往<a href="/zh-hans/support" data-discover="true">客服支持</a> 提交。客服始终由我们的官方工作人员和客服团队处理，每一次申诉都会经过全面审核。初犯的单场禁言以及 1-2 分的处罚不在申诉范围内，因为在审核完成之前它们就已经结束了。</li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="miniprofile"><div class="patch-note-header"><h2>玩家资料卡</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><p class="feature-lead">将鼠标指向玩家的名字（在聊天中、好友列表里或房间内），旁边就会弹出一张卡片。对方是谁、评分如何、最近八场打得怎样、实际常玩什么，一目了然。点击即可打开完整资料。</p><div class="card-showcase"><img src="/hon-content/media/img/patch-0-12-7/miniprofile-card.webp" alt="玩家资料卡" class="mp-shot"/><ul class="plain-list card-showcase-side"><li><strong>评分</strong> Caldavar 和 Mid Wars 并排显示。</li><li><strong>胜率、场次、KDA、GPM 和 XPM</strong> 涵盖其全部战绩。</li><li><strong>位置胜率</strong> 显示最常玩的三个位置，并附上每个位置的场次。</li><li><strong>近期状态</strong> - 最近八场比赛以胜/负条显示，最新的在前，旁边附有统计。</li><li><strong>最常用英雄</strong> 附带每个英雄的胜率和 KDA。</li><li>名字颜色、光晕和聊天符号都会如实显示，玩家在这里的样子和在其他任何地方都一样。</li></ul></div><p class="note-line">选项中新增了一项设置 - <strong>Player profile card</strong> - 用于选择资料卡在<strong>鼠标悬停时</strong>还是<strong>点击时</strong> 打开。无论选哪种，点击名字都会打开资料卡；该设置只决定鼠标指向时是否也会打开。</p></div><div class="fix-subsection"><h3>资料卡外观</h3><p>资料卡就是你要装扮的对象。商城的 Account Vanity 下新增了三个分类 - <strong>Profile Frames</strong>, <strong>Profile Backgrounds</strong> 和<!-- --> <strong>Profile Effects</strong> - 它们会直接在你自己的真实资料卡上预览，浏览时资料卡固定在商城上方，而不是在模型上预览。</p><ul class="plain-list"><li><strong>Frames</strong> 是围绕你的头像打造的装饰，绝不是对头像的裁切。包括 Gilded Laurel、Emberforge Ring、Frostbound Crown、Void Halo，以及 Legion 和 Hellbourne 徽记各一款。</li><li><strong>Backgrounds</strong> 用于装饰横幅，附带两种颜色为整张资料卡染色，并配有相配的名牌。在标准背景之外，新增 Ember Sky、Frost Peaks 和 Void Nebula。</li><li><strong>Effects</strong> 在资料卡打开期间全程飘动，每款都有专属的开场特效。包括 Rising Embers、Winterfall、Gilded Shimmer 和 Void Rift。</li><li>当前装备的物品会在商城中标出，想卸下时，点击所装备物品上的同一个按钮即可。</li></ul><p class="note-line">每件都可以单独装备，随你自由搭配，商城中也有组合包出售。以下是三套组合的整体效果：</p><div class="mp-grid"><figure><img src="/hon-content/media/img/patch-0-12-7/profile-set-emberforge.webp" alt="Emberforge Ring, Ember Sky, Rising Embers, Emberforge Plate" class="mp-shot"/><figcaption><span>Emberforge Ring</span><span>Ember Sky</span><span>Rising Embers</span><span>Emberforge Plate</span></figcaption></figure><figure><img src="/hon-content/media/img/patch-0-12-7/profile-set-frostbound.webp" alt="Frostbound Crown, Frost Peaks, Winterfall, Frostbound Plate" class="mp-shot"/><figcaption><span>Frostbound Crown</span><span>Frost Peaks</span><span>Winterfall</span><span>Frostbound Plate</span></figcaption></figure><figure><img src="/hon-content/media/img/patch-0-12-7/profile-set-void.webp" alt="Void Halo, Void Nebula, Void Rift, Void Plate" class="mp-shot"/><figcaption><span>Void Halo</span><span>Void Nebula</span><span>Void Rift</span><span>Void Plate</span></figcaption></figure></div></div></div></div></div></div><div class="patch-note-div w-100" id="sacrilege"><div class="patch-note-header"><h2>新皮肤：Sacrilege Witch Slayer</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><img src="/hon-content/media/img/patch-0-12-7/sacrilege-title.webp" alt="Sacrilege Witch Slayer" class="avatar-title-art"/><div class="avatar-meta">Witch Slayer<span class="tier-pill" style="background:#ff7e2222;border:1px solid #ff7e22;color:#ff7e22">Legendary</span><span class="tier-pill dynamic-pill"><span class="rainbow-text">Dynamic Avatar</span></span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>1250</span>· 不可交易</div><p class="lore-quote">在对 Sol 的虔诚信奉上，没有哪座城市胜过 Arasunia；而在其狂热的市民之中，也没有谁比 Witch Slayer 更加炽诚。</p><p class="feature-lead">他毕生都在猎杀堕落，而这一次，堕落找上了他。Sacrilege 是一款 Dynamic Avatar - 它会随着比赛进行变化两次，而且每一次都对他不利。6 级时水晶从他体内破出，到 11 级时已将他彻底吞噬，夺走他的身体、火枪、Sol 的刃之圣像，最终连他的声音也一并夺走。头像会随每个阶段更换，因此十名玩家都能从记分板上看出他已沦陷到何种地步。</p><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：Sacrilege Witch Slayer 展示"><img src="https://i.ytimg.com/vi_webp/enfzQUDEzRM/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="clip-stage panel-clip" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-7/sacrilege.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="stage-grid"><div class="stage-card"><img src="/hon-content/media/img/patch-0-12-7/sacrilege-stage-1.webp" alt="Sacrilege 阶段 I" class="stage-portrait"/><span class="stage-level">等级 1 - 5</span><span class="stage-title">I<!-- -->. <!-- -->The Zealot</span><p class="stage-body">白金相间，一手持火枪，一手握着 Sol 的刃形圣像。Sol 的信徒，正是他应有的模样。</p></div><div class="stage-card"><img src="/hon-content/media/img/patch-0-12-7/sacrilege-stage-2.webp" alt="Sacrilege 阶段 II" class="stage-portrait"/><span class="stage-level">等级 6</span><span class="stage-title">II<!-- -->. <!-- -->The Crack</span><p class="stage-body">水晶从手臂中破体而出，蔓延过半张脸，连眼睛也一并吞没。新的身躯，新的火枪，新的刀刃。</p></div><div class="stage-card"><img src="/hon-content/media/img/patch-0-12-7/sacrilege-stage-3.webp" alt="Sacrilege 阶段 III" class="stage-portrait"/><span class="stage-level">等级 11</span><span class="stage-title">III<!-- -->. <!-- -->Sacrilege</span><p class="stage-body">皮囊之下已一无所有。最后的身躯，最后的武器，最终连声音也随之消逝。</p></div></div><div class="ability-grid"><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-1.webp" alt="Graveyard"/>Graveyard<span class="slot-pill">Q</span></figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-2.webp" alt="Miniaturization"/>Miniaturization<span class="slot-pill">W</span></figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-3.webp" alt="Power Drain"/>Power Drain<span class="slot-pill">E</span></figcaption></figure><figure><div class="clip-stage" style="aspect-ratio:1 / 1"><video src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption><img src="/hon-content/media/img/patch-0-12-7/sacrilege-ability-4.webp" alt="Silver Bullet"/>Silver Bullet<span class="slot-pill">R</span></figcaption></figure></div></div></div></div></div></div><div class="patch-note-div w-100" id="maps"><div class="patch-note-header"><h2>地图改动</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>Mid Wars</h3><ul class="plain-list"><li>地形与地面重制，移动了 <span class="num">104</span> 棵树。</li><li><strong>两处绕树走位路线重新调整</strong> - Legion 一侧传送出口与上方神符之间的区域，以及 Kongor 坑周围。</li><li><strong>Hellbourne 泉水周围的视野线重新绘制。</strong> 部分以前无法侦察和插眼的区域现在可以了，也有部分区域不再可以。</li><li><strong>地图边缘已正确封闭</strong> ，你不会再跑到可玩区域之外。</li></ul></div><div class="fix-subsection"><h3>Caldavar</h3><ul class="plain-list"><li>地形与地面重制，移动了 <span class="num">233</span> 棵树。</li><li><strong>上方神符区域已重制。</strong> 神符刷新点移动了位置，旁边的一小块区域也被打开 - 其中一部分现在可以行走，一部分可以插眼。这是 Caldavar 上唯一一处移动或插眼规则发生变化的地方。</li></ul></div><div class="fix-subsection"><h3>光照</h3><ul class="plain-list"><li><strong>两张地图的阳光都变得更亮、更白。</strong> 旧光照带有浓重的橙色调；新光照更干净，亮度提升约四分之一，地面能呈现自身的颜色，而不是所有东西都被染成同一种暖色调。</li><li><strong>阴影更深，并保留颜色。</strong> 环境光过去会把所有未受光照的部分拉向平淡的灰色 - 现在环境光更低、更偏蓝，阴影中的地形看起来依然是阴影中的地形。</li><li><strong>Caldavar 的曝光已收敛</strong> ，防止明亮的地面过曝成一片白，同时地图整体仍然更亮。</li><li><strong>Caldavar 的黄昏暖了许多。</strong> 以前它的光照几乎和正午一样；现在随着光线变暗，会真正泛起红色。</li><li><strong>夜晚更容易看清。</strong> Caldavar 的夜晚更亮，不再是那么浓重的蓝色；Mid Wars 的夜间环境光则更暗、更冷。</li><li>Caldavar 的 Hellbourne 基地色调更浅，河道的环境区域也已重新绘制。</li></ul></div></div></div></div></div><div class="patch-note-div w-100" id="gameplay"><div class="patch-note-header"><h2>游戏玩法</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>Witch Slayer - Miniaturization</strong> 现在会将目标缩小至<em>其自身</em> 体型的一半，而不是把所有目标强制缩到同一固定尺寸。大体型英雄在缩小状态下依然明显比小体型英雄大，而少数原本就比该固定尺寸更小的单位，被命中时也不会再变大。该技能的其他部分没有改动。</li><li><strong>Showdown 比赛现在能正常结束。</strong> 击杀两次英雄即获胜，投降即结束，被弃置的比赛也不会再持续好几个小时。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="connectivity"><div class="patch-note-header"><h2>匹配与连接</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>修复了导致整个房间被取消的 bug。</strong> 退出一局后快速重新排队，可能导致你无法连接下一局 - 服务器始终没有检测到你进入，于是整局比赛对十名玩家全部取消。该问题会跟着特定账号出现，因此同一名玩家可能连续多次排队失败，而其他人都能正常进入。</li><li>与大厅通信时的短暂波动，不会再让已在游戏中正常加载的玩家断开连接。</li><li><strong>商城关闭时不再在后台持续运行。</strong> <!-- -->它此前会与比赛加载争抢资源，是卡在加载界面的原因之一。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="interface"><div class="patch-note-header"><h2>界面与体验优化</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>记分板会记住在敌人身上最后看到的物品。</strong> 此前只有在记分板打开时才会记录他们的物品，因此第一次打开时，当时恰好处于战争迷雾中的所有人都显示为空栏。现在会显示他们最后被看到时的物品。</li><li>充能和物品计时器会停留在最后看到的数值，因此在迷雾中购买或消耗的东西都不会泄露。</li><li>记分板的物品和技能刷新改为使用现有的轮询分片，而不是在面板打开时每帧为全部十名玩家重新运行。</li></ul></div></div></div></div><div class="patch-note-div w-100" id="art"><div class="patch-note-header"><h2>美术与打磨</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p>已从 <span class="num">44</span> 个模型中清除了残留的多余形状 - 其中包括 Lodestone、Defiler、Riftwalker、Solstice、Pyromancer、Gemini、Legion 防御塔的死亡特效以及 Double Damage 神符。其中少数在游戏中肉眼可见；其余则一直在悄悄拖累帧率。</p></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.12.7","pages":[484],"inline":{"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

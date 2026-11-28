@@ -1,0 +1,31 @@
+[
+  {
+    "topic": "元素之书补货时间",
+    "status": "同一原页时间说明矛盾",
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/tome-of-elements",
+    "statements": [
+      "Restock Time: 15/12 minutes (Initial/Ongoing)",
+      "10-minute refresh time"
+    ],
+    "action": "分别保留 15/12 分钟（初始/后续）与 10 分钟的原始说明；未自行统一。"
+  },
+  {
+    "topic": "幻影行靴暴击摘要与充能伤害说明",
+    "status": "同一原页效果摘要与详述用词不一致",
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/phantasmal-treads",
+    "statements": [
+      "85 Movement Speed. Use for unitwalking and more speed. Move to deal critical strike.",
+      "Gain 1 charge for every 12.5 units traveled, up to 100. If Phantasmal Treads has at least 50 charges, your next attack against enemy units consumes all charges to deal 1.2 bonus Physical Damage per charge, up to 120 additional Physical Damage."
+    ],
+    "action": "摘要保留“暴击”，详述保留每层充能 1.2 点、最多 120 点额外物理伤害；未将其中一项改写为另一项。"
+  },
+  {
+    "topic": "烬石护腕 II 阶小数格式",
+    "status": "原文使用小数逗号",
+    "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/items/emberstone-bracers-tier-ii",
+    "statements": [
+      "Whenever you deal non-DOT damage, apply a debuff that reduces Movement Speed by 40% tapering over 0,5 seconds. Can proc once per 2 seconds on a given target."
+    ],
+    "action": "译文保留原文的 0,5 秒，未更改为 0.5 或 5 秒。"
+  }
+]

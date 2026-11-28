@@ -1,0 +1,58 @@
+[
+  {
+    "original_english": "Deflection mechanics that redirect or reflect incoming damage.",
+    "corrected_chinese": "伤害格挡触发时，会按固定数值减少受到的普通攻击伤害；详见本条目的计算顺序。",
+    "reason": "原目录将伤害格挡描述为反射/重定向；详情明确为普通攻击的固定数值减伤。",
+    "source_route": "/learnatorium/mechanics/deflection",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/deflection",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Clearvision allows heroes to see through fog of war and detect invisible units.",
+    "corrected_chinese": "无障碍视野不受树木和地形高度阻挡；本身并不等同于反隐效果。",
+    "reason": "原目录声称可探测隐形；详情仅说明视野不被树木或高地阻挡，不能等同反隐。",
+    "source_route": "/learnatorium/mechanics/clearvision",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/clearvision",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Superior magic immunity is a stronger form that blocks even more abilities.",
+    "corrected_chinese": "高阶魔法可穿透魔法免疫；其中的高阶魔法伤害仍会受到魔法护甲减免。",
+    "reason": "原目录误写成更强的魔法免疫；详情说明高阶魔法效果可穿透魔法免疫。",
+    "source_route": "/learnatorium/mechanics/superior-magic",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/superior-magic",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Perplex causes a unit to move in random directions, losing control of movement.",
+    "corrected_chinese": "困惑使单位无法主动使用物品，但不影响英雄技能和物品的被动效果。",
+    "reason": "原目录误写成随机移动；详情说明困惑仅禁用物品主动效果。",
+    "source_route": "/learnatorium/mechanics/perplex",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/perplex",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Walking is a status effect that forces a unit to move in a specific direction.",
+    "corrected_chinese": "穿行是一类允许单位穿过单位、树木、悬崖或建筑等障碍物的状态效果。",
+    "reason": "原目录误写成强制移动；详情说明穿行允许穿过单位、树木、悬崖或建筑。",
+    "source_route": "/learnatorium/mechanics/walking",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/walking",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Evasion provides a chance to completely avoid physical attacks. Multiple sources stack multiplicatively.",
+    "corrected_chinese": "闪避使单位有概率避开普通攻击；同类独占闪避效果取最高值，与未命中概率共同作用时存在递减收益。",
+    "reason": "目录声称多个闪避来源可叠加，但详情明确指出同类闪避属于独占修正、仅采用最高值；与未命中概率共同作用时才有递减收益。",
+    "source_route": "/learnatorium/mechanics/evasion",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/evasion",
+    "affected_route": "/learnatorium/mechanics"
+  },
+  {
+    "original_english": "Fear causes a unit to run away from the source of fear, unable to control movement.",
+    "corrected_chinese": "恐惧使单位失去控制并随机移动，同时限制攻击、技能和物品使用。",
+    "reason": "目录将恐惧描述为逃离恐惧来源；详情说明单位失控并随机移动，同时附带沉默、缴械和困惑。",
+    "source_route": "/learnatorium/mechanics/fear",
+    "source_url": "https://heroesofnewerth.com/learnatorium/mechanics/fear",
+    "affected_route": "/learnatorium/mechanics"
+  }
+]

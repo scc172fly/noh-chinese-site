@@ -1,0 +1,3262 @@
+{
+  "scope": "全站实际译文清单与分组审校清单交叉核对后发现的312个额外键",
+  "reviewed_count": 312,
+  "reviewed_keys": [
+    {
+      "en": "3 Lanes",
+      "zh": [
+        "3 条兵线"
+      ],
+      "routes": [
+        "/learnatorium/maps"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "1 Lanes",
+      "zh": [
+        "1 条兵线"
+      ],
+      "routes": [
+        "/learnatorium/maps"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Magebane",
+      "zh": [
+        "WhaT_YoU_GoT 的法师克星核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/magebane"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Pollywog Priest",
+      "zh": [
+        "WhaT_YoU_GoT 的蝌蚪祭司中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pollywog-priest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core The Gladiator",
+      "zh": [
+        "WhaT_YoU_GoT 的角斗士核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/the-gladiator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Pandamonium",
+      "zh": [
+        "WhaT_YoU_GoT 的熊猫武僧核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pandamonium"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Nomad",
+      "zh": [
+        "WhaT_YoU_GoT 的游牧者核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/nomad"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Demented Shaman",
+      "zh": [
+        "WhaT_YoU_GoT 的癫狂萨满辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/demented-shaman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to roam Rampage",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 游走横冲猛兽"
+      ],
+      "routes": [
+        "/learnatorium/heroes/rampage"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Aluna",
+      "zh": [
+        "WhaT_YoU_GoT 的阿露娜辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/aluna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Blood Hunter",
+      "zh": [
+        "WhaT_YoU_GoT 的嗜血猎手中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/blood-hunter"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Fayde",
+      "zh": [
+        "WhaT_YoU_GoT 的菲德辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/fayde"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Prophet",
+      "zh": [
+        "WhaT_YoU_GoT 的先知辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/prophet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support The Chipper",
+      "zh": [
+        "WhaT_YoU_GoT 的伐木机辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/the-chipper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to offlane Moraxus",
+      "zh": [
+        "WhaT_YoU_GoT 的莫拉克斯劣势路攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/moraxus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo Electrician",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 单人路电能大师"
+      ],
+      "routes": [
+        "/learnatorium/heroes/electrician"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Drunken Master",
+      "zh": [
+        "WhaT_YoU_GoT 的醉拳大师中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/drunken-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Torturer",
+      "zh": [
+        "WhaT_YoU_GoT 的折磨者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/torturer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Gemini",
+      "zh": [
+        "WhaT_YoU_GoT 的双子核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/gemini"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to jungle Solstice",
+      "zh": [
+        "WhaT_YoU_GoT 的至日行者打野攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/solstice"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Voodoo Jester",
+      "zh": [
+        "WhaT_YoU_GoT 的巫毒小丑辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/voodoo-jester"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to offlane Lodestone",
+      "zh": [
+        "WhaT_YoU_GoT 的磁石巨人劣势路攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/lodestone"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Myrmidon",
+      "zh": [
+        "WhaT_YoU_GoT 的米尔米顿辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/myrmidon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Predator",
+      "zh": [
+        "WhaT_YoU_GoT 的掠食者核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/predator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Night Hound",
+      "zh": [
+        "WhaT_YoU_GoT 的暗夜猎犬核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/night-hound"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to jungle Legionnaire",
+      "zh": [
+        "WhaT_YoU_GoT 的军团战士打野攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/legionnaire"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo lane Midas",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 单人路路线迈达斯"
+      ],
+      "routes": [
+        "/learnatorium/heroes/midas"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Accursed",
+      "zh": [
+        "WhaT_YoU_GoT 的诅咒者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/accursed"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Geomancer",
+      "zh": [
+        "WhaT_YoU_GoT 的地卜师辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/geomancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to offlane/support Behemoth",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 劣势路/辅助比蒙巨兽"
+      ],
+      "routes": [
+        "/learnatorium/heroes/behemoth"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Sand Wraith",
+      "zh": [
+        "WhaT_YoU_GoT 的沙漠幽魂核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/sand-wraith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Silhouette",
+      "zh": [
+        "WhaT_YoU_GoT 的剪影核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/silhouette"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Maliken",
+      "zh": [
+        "WhaT_YoU_GoT 的玛利肯核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/maliken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to caster Slither",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 施法者毒蛇"
+      ],
+      "routes": [
+        "/learnatorium/heroes/slither"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to Monkey King",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 孙悟空"
+      ],
+      "routes": [
+        "/learnatorium/heroes/monkey-king"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Scout",
+      "zh": [
+        "WhaT_YoU_GoT 的斥候核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/scout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Kraken",
+      "zh": [
+        "WhaT_YoU_GoT 的深海巨妖核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/kraken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Martyr",
+      "zh": [
+        "WhaT_YoU_GoT 的殉道者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/martyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Hellbringer",
+      "zh": [
+        "WhaT_YoU_GoT 的地狱使者中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/hellbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Defiler",
+      "zh": [
+        "WhaT_YoU_GoT 的亵渎者中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/defiler"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to magic caster Soulstealer",
+      "zh": [
+        "WhaT_YoU_GoT 的窃魂者法术输出攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/soulstealer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Sir Benzington",
+      "zh": [
+        "WhaT_YoU_GoT 的核心本辛顿爵士攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/sir-benzington"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to jungle Tempest",
+      "zh": [
+        "WhaT_YoU_GoT 的暴风元素打野攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/tempest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Puppet Master",
+      "zh": [
+        "WhaT_YoU_GoT 的傀儡师核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/puppet-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Gauntlet",
+      "zh": [
+        "WhaT_YoU_GoT 的铁拳核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/gauntlet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Pestilence",
+      "zh": [
+        "WhaT_YoU_GoT 的瘟疫虫王核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pestilence"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Swiftblade",
+      "zh": [
+        "WhaT_YoU_GoT 的疾风剑客核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/swiftblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Moon Queen",
+      "zh": [
+        "WhaT_YoU_GoT 的月之女王核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/moon-queen"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Gunblade",
+      "zh": [
+        "WhaT_YoU_GoT 的枪刃核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/gunblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Jeraziah",
+      "zh": [
+        "WhaT_YoU_GoT 的杰拉泽亚核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/jeraziah"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Monarch",
+      "zh": [
+        "WhaT_YoU_GoT 的蝶后辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/monarch"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Pyromancer",
+      "zh": [
+        "WhaT_YoU_GoT 的烈焰法师中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pyromancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Devourer",
+      "zh": [
+        "WhaT_YoU_GoT 的吞噬者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/devourer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to Zephyr",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 西风之灵"
+      ],
+      "routes": [
+        "/learnatorium/heroes/zephyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Flux",
+      "zh": [
+        "WhaT_YoU_GoT 的磁力使者核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/flux"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Doctor Repulsor",
+      "zh": [
+        "WhaT_YoU_GoT 的斥力博士核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/doctor-repulsor"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Chronos",
+      "zh": [
+        "WhaT_YoU_GoT 的克罗诺斯核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/chronos"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to jungle Ophelia",
+      "zh": [
+        "WhaT_YoU_GoT 的打野奥菲莉娅攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/ophelia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to magic caster Flint Beastwood",
+      "zh": [
+        "WhaT_YoU_GoT 的弗林特·兽木法术输出攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/flint-beastwood"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Ellonia",
+      "zh": [
+        "WhaT_YoU_GoT 的艾洛妮娅中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/ellonia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Armadon",
+      "zh": [
+        "WhaT_YoU_GoT 的钢背兽核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/armadon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Riftwalker",
+      "zh": [
+        "WhaT_YoU_GoT 的裂隙行者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/riftwalker"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo Pharaoh",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 单人路法老"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pharaoh"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Soul Reaper",
+      "zh": [
+        "WhaT_YoU_GoT 的灵魂收割者核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/soul-reaper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Keeper Of The Forest",
+      "zh": [
+        "WhaT_YoU_GoT 的森林守护者核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/keeper-of-the-forest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core Amun-Ra",
+      "zh": [
+        "WhaT_YoU_GoT 的阿蒙拉核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/amun-ra"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Arachna",
+      "zh": [
+        "WhaT_YoU_GoT 的阿拉克娜中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/arachna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Magmus",
+      "zh": [
+        "WhaT_YoU_GoT 的熔岩巨人辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/magmus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Pebbles",
+      "zh": [
+        "WhaT_YoU_GoT 的小石头中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pebbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Kinesis",
+      "zh": [
+        "WhaT_YoU_GoT 的念动力使者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/kinesis"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Bubbles",
+      "zh": [
+        "WhaT_YoU_GoT 的泡泡中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/bubbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to offlane Plague Rider",
+      "zh": [
+        "WhaT_YoU_GoT 的瘟疫骑士劣势路攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/plague-rider"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Pearl",
+      "zh": [
+        "WhaT_YoU_GoT 的珍珠辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/pearl"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Andromeda",
+      "zh": [
+        "WhaT_YoU_GoT 的仙女座辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/andromeda"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Nymphora",
+      "zh": [
+        "WhaT_YoU_GoT 的宁芙辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/nymphora"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Corrupted Disciple",
+      "zh": [
+        "WhaT_YoU_GoT 的腐化信徒核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/corrupted-disciple"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Glacius",
+      "zh": [
+        "WhaT_YoU_GoT 的冰川法师辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/glacius"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Forsaken Archer",
+      "zh": [
+        "WhaT_YoU_GoT 的被遗忘的弓手核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/forsaken-archer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Rhapsody",
+      "zh": [
+        "WhaT_YoU_GoT 的狂想曲辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/rhapsody"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Madman",
+      "zh": [
+        "WhaT_YoU_GoT 的攻略： 核心狂人"
+      ],
+      "routes": [
+        "/learnatorium/heroes/the-madman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Engineer",
+      "zh": [
+        "WhaT_YoU_GoT 的工程师辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/engineer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Hammerstorm",
+      "zh": [
+        "WhaT_YoU_GoT 的风暴之锤核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/hammerstorm"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Bombardier",
+      "zh": [
+        "WhaT_YoU_GoT 的轰炸手中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/bombardier"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Blacksmith",
+      "zh": [
+        "WhaT_YoU_GoT 的铁匠辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/blacksmith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to core King Klout",
+      "zh": [
+        "WhaT_YoU_GoT 的克劳特国王核心攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/king-klout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to support Empath",
+      "zh": [
+        "WhaT_YoU_GoT 的共感者辅助攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/empath"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to mid Thunderbringer",
+      "zh": [
+        "WhaT_YoU_GoT 的雷霆使者中单攻略"
+      ],
+      "routes": [
+        "/learnatorium/heroes/thunderbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "Pre",
+      "zh": [
+        "减伤前"
+      ],
+      "routes": [
+        "/learnatorium/mechanics/shield"
+      ],
+      "occurrences": 4
+    },
+    {
+      "en": "玩家撰写的 Magebane 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 法师克星 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/magebane"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Magebane 的技能与属性",
+      "zh": [
+        "查看 法师克星 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/magebane"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pollywog Priest 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 蝌蚪祭司 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pollywog-priest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pollywog Priest 的技能与属性",
+      "zh": [
+        "查看 蝌蚪祭司 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pollywog-priest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 The Gladiator 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 角斗士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/the-gladiator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 The Gladiator 的技能与属性",
+      "zh": [
+        "查看 角斗士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/the-gladiator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pandamonium 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 熊猫武僧 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pandamonium"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pandamonium 的技能与属性",
+      "zh": [
+        "查看 熊猫武僧 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pandamonium"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Nomad 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 游牧者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/nomad"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Nomad 的技能与属性",
+      "zh": [
+        "查看 游牧者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/nomad"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Demented Shaman 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 癫狂萨满 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/demented-shaman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Demented Shaman 的技能与属性",
+      "zh": [
+        "查看 癫狂萨满 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/demented-shaman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Rampage 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 横冲猛兽 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/rampage"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Rampage 的技能与属性",
+      "zh": [
+        "查看 横冲猛兽 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/rampage"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Aluna 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 阿露娜 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/aluna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Aluna 的技能与属性",
+      "zh": [
+        "查看 阿露娜 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/aluna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Blood Hunter 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 嗜血猎手 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/blood-hunter"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Blood Hunter 的技能与属性",
+      "zh": [
+        "查看 嗜血猎手 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/blood-hunter"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Fayde 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 菲德 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/fayde"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Fayde 的技能与属性",
+      "zh": [
+        "查看 菲德 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/fayde"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Prophet 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 先知 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/prophet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Prophet 的技能与属性",
+      "zh": [
+        "查看 先知 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/prophet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Bushwack 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 丛林伏击者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/bushwack"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Bushwack 的技能与属性",
+      "zh": [
+        "查看 丛林伏击者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/bushwack"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 The Chipper 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 伐木机 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/the-chipper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 The Chipper 的技能与属性",
+      "zh": [
+        "查看 伐木机 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/the-chipper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Moraxus 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 莫拉克斯 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/moraxus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Moraxus 的技能与属性",
+      "zh": [
+        "查看 莫拉克斯 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/moraxus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Electrician 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 电能大师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/electrician"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Electrician 的技能与属性",
+      "zh": [
+        "查看 电能大师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/electrician"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Drunken Master 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 醉拳大师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/drunken-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Drunken Master 的技能与属性",
+      "zh": [
+        "查看 醉拳大师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/drunken-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Torturer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 折磨者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/torturer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Torturer 的技能与属性",
+      "zh": [
+        "查看 折磨者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/torturer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Gemini 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 双子 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/gemini"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Gemini 的技能与属性",
+      "zh": [
+        "查看 双子 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/gemini"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Solstice 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 至日行者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/solstice"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Solstice 的技能与属性",
+      "zh": [
+        "查看 至日行者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/solstice"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Voodoo Jester 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 巫毒小丑 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/voodoo-jester"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Voodoo Jester 的技能与属性",
+      "zh": [
+        "查看 巫毒小丑 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/voodoo-jester"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Lodestone 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 磁石巨人 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/lodestone"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Lodestone 的技能与属性",
+      "zh": [
+        "查看 磁石巨人 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/lodestone"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Myrmidon 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 米尔米顿 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/myrmidon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Myrmidon 的技能与属性",
+      "zh": [
+        "查看 米尔米顿 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/myrmidon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Predator 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 掠食者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/predator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Predator 的技能与属性",
+      "zh": [
+        "查看 掠食者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/predator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Master Of Arms 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 武器大师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/master-of-arms"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Master Of Arms 的技能与属性",
+      "zh": [
+        "查看 武器大师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/master-of-arms"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Night Hound 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 暗夜猎犬 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/night-hound"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Night Hound 的技能与属性",
+      "zh": [
+        "查看 暗夜猎犬 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/night-hound"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Legionnaire 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 军团战士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/legionnaire"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Legionnaire 的技能与属性",
+      "zh": [
+        "查看 军团战士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/legionnaire"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Prisoner 945 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 囚徒945 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/prisoner-945"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Prisoner 945 的技能与属性",
+      "zh": [
+        "查看 囚徒945 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/prisoner-945"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Midas 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 迈达斯 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/midas"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Midas 的技能与属性",
+      "zh": [
+        "查看 迈达斯 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/midas"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Accursed 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 诅咒者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/accursed"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Accursed 的技能与属性",
+      "zh": [
+        "查看 诅咒者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/accursed"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Geomancer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 地卜师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/geomancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Geomancer 的技能与属性",
+      "zh": [
+        "查看 地卜师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/geomancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Wretched Hag 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 邪恶女巫 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/wretched-hag"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Wretched Hag 的技能与属性",
+      "zh": [
+        "查看 邪恶女巫 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/wretched-hag"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Behemoth 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 比蒙巨兽 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/behemoth"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Behemoth 的技能与属性",
+      "zh": [
+        "查看 比蒙巨兽 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/behemoth"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Sand Wraith 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 沙漠幽魂 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/sand-wraith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Sand Wraith 的技能与属性",
+      "zh": [
+        "查看 沙漠幽魂 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/sand-wraith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Gravekeeper 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 守墓人 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/gravekeeper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Gravekeeper 的技能与属性",
+      "zh": [
+        "查看 守墓人 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/gravekeeper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Silhouette 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 剪影 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/silhouette"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Silhouette 的技能与属性",
+      "zh": [
+        "查看 剪影 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/silhouette"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Maliken 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 玛利肯 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/maliken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Maliken 的技能与属性",
+      "zh": [
+        "查看 玛利肯 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/maliken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Slither 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 毒蛇 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/slither"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Slither 的技能与属性",
+      "zh": [
+        "查看 毒蛇 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/slither"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Monkey King 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 孙悟空 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/monkey-king"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Monkey King 的技能与属性",
+      "zh": [
+        "查看 孙悟空 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/monkey-king"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Scout 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 斥候 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/scout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Scout 的技能与属性",
+      "zh": [
+        "查看 斥候 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/scout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Kraken 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 深海巨妖 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/kraken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Kraken 的技能与属性",
+      "zh": [
+        "查看 深海巨妖 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/kraken"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Martyr 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 殉道者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/martyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Martyr 的技能与属性",
+      "zh": [
+        "查看 殉道者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/martyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Hellbringer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 地狱使者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/hellbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Hellbringer 的技能与属性",
+      "zh": [
+        "查看 地狱使者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/hellbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Defiler 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 亵渎者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/defiler"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Defiler 的技能与属性",
+      "zh": [
+        "查看 亵渎者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/defiler"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "Defiler 888",
+      "zh": [
+        "亵渎者 888"
+      ],
+      "routes": [
+        "/guides/heroes/defiler"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Lord Salforis 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 萨尔弗里斯领主 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/lord-salforis"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Lord Salforis 的技能与属性",
+      "zh": [
+        "查看 萨尔弗里斯领主 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/lord-salforis"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Soulstealer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 窃魂者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/soulstealer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Soulstealer 的技能与属性",
+      "zh": [
+        "查看 窃魂者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/soulstealer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Sir Benzington 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 本辛顿爵士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/sir-benzington"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Sir Benzington 的技能与属性",
+      "zh": [
+        "查看 本辛顿爵士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/sir-benzington"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Tempest 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 暴风元素 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/tempest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Tempest 的技能与属性",
+      "zh": [
+        "查看 暴风元素 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/tempest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Ravenor 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 雷霆战士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/ravenor"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Ravenor 的技能与属性",
+      "zh": [
+        "查看 雷霆战士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/ravenor"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Tundra 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 冻原猎手 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/tundra"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Tundra 的技能与属性",
+      "zh": [
+        "查看 冻原猎手 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/tundra"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Puppet Master 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 傀儡师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/puppet-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Puppet Master 的技能与属性",
+      "zh": [
+        "查看 傀儡师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/puppet-master"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Gauntlet 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 铁拳 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/gauntlet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Gauntlet 的技能与属性",
+      "zh": [
+        "查看 铁拳 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/gauntlet"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pestilence 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 瘟疫虫王 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pestilence"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pestilence 的技能与属性",
+      "zh": [
+        "查看 瘟疫虫王 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pestilence"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Valkyrie 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 女武神 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/valkyrie"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Valkyrie 的技能与属性",
+      "zh": [
+        "查看 女武神 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/valkyrie"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Succubus 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 魅魔 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/succubus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Succubus 的技能与属性",
+      "zh": [
+        "查看 魅魔 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/succubus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Swiftblade 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 疾风剑客 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/swiftblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Swiftblade 的技能与属性",
+      "zh": [
+        "查看 疾风剑客 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/swiftblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Moon Queen 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 月之女王 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/moon-queen"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Moon Queen 的技能与属性",
+      "zh": [
+        "查看 月之女王 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/moon-queen"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Gunblade 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 枪刃 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/gunblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Gunblade 的技能与属性",
+      "zh": [
+        "查看 枪刃 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/gunblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Jeraziah 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 杰拉泽亚 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/jeraziah"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Jeraziah 的技能与属性",
+      "zh": [
+        "查看 杰拉泽亚 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/jeraziah"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Monarch 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 蝶后 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/monarch"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Monarch 的技能与属性",
+      "zh": [
+        "查看 蝶后 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/monarch"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pyromancer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 烈焰法师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pyromancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pyromancer 的技能与属性",
+      "zh": [
+        "查看 烈焰法师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pyromancer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Devourer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 吞噬者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/devourer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Devourer 的技能与属性",
+      "zh": [
+        "查看 吞噬者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/devourer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Zephyr 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 西风之灵 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/zephyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Zephyr 的技能与属性",
+      "zh": [
+        "查看 西风之灵 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/zephyr"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Revenant 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 亡魂 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/revenant"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Revenant 的技能与属性",
+      "zh": [
+        "查看 亡魂 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/revenant"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Flux 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 磁力使者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/flux"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Flux 的技能与属性",
+      "zh": [
+        "查看 磁力使者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/flux"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 War Beast 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 战争巨兽 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/war-beast"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 War Beast 的技能与属性",
+      "zh": [
+        "查看 战争巨兽 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/war-beast"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Doctor Repulsor 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 斥力博士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/doctor-repulsor"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Doctor Repulsor 的技能与属性",
+      "zh": [
+        "查看 斥力博士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/doctor-repulsor"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Chronos 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 克罗诺斯 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/chronos"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Chronos 的技能与属性",
+      "zh": [
+        "查看 克罗诺斯 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/chronos"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Ophelia 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 奥菲莉娅 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/ophelia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Ophelia 的技能与属性",
+      "zh": [
+        "查看 奥菲莉娅 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/ophelia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Flint Beastwood 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 弗林特·兽木 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/flint-beastwood"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Flint Beastwood 的技能与属性",
+      "zh": [
+        "查看 弗林特·兽木 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/flint-beastwood"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Ellonia 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 艾洛妮娅 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/ellonia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Ellonia 的技能与属性",
+      "zh": [
+        "查看 艾洛妮娅 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/ellonia"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Armadon 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 钢背兽 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/armadon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Armadon 的技能与属性",
+      "zh": [
+        "查看 钢背兽 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/armadon"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Riftwalker 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 裂隙行者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/riftwalker"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Riftwalker 的技能与属性",
+      "zh": [
+        "查看 裂隙行者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/riftwalker"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pharaoh 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 法老 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pharaoh"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pharaoh 的技能与属性",
+      "zh": [
+        "查看 法老 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pharaoh"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 The Dark Lady 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 黑暗女王 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/the-dark-lady"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 The Dark Lady 的技能与属性",
+      "zh": [
+        "查看 黑暗女王 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/the-dark-lady"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Soul Reaper 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 灵魂收割者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/soul-reaper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Soul Reaper 的技能与属性",
+      "zh": [
+        "查看 灵魂收割者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/soul-reaper"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Klanx 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 克兰克斯 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/klanx"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Klanx 的技能与属性",
+      "zh": [
+        "查看 克兰克斯 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/klanx"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Berzerker 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 狂战士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/berzerker"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Berzerker 的技能与属性",
+      "zh": [
+        "查看 狂战士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/berzerker"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Keeper of the Forest 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 森林守护者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/keeper-of-the-forest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Keeper of the Forest 的技能与属性",
+      "zh": [
+        "查看 森林守护者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/keeper-of-the-forest"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Amun-Ra 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 阿蒙拉 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/amun-ra"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Amun-Ra 的技能与属性",
+      "zh": [
+        "查看 阿蒙拉 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/amun-ra"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Arachna 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 阿拉克娜 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/arachna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Arachna 的技能与属性",
+      "zh": [
+        "查看 阿拉克娜 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/arachna"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Magmus 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 熔岩巨人 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/magmus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Magmus 的技能与属性",
+      "zh": [
+        "查看 熔岩巨人 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/magmus"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pebbles 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 小石头 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pebbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pebbles 的技能与属性",
+      "zh": [
+        "查看 小石头 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pebbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Kinesis 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 念动力使者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/kinesis"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Kinesis 的技能与属性",
+      "zh": [
+        "查看 念动力使者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/kinesis"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Tarot 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 塔罗 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/tarot"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Tarot 的技能与属性",
+      "zh": [
+        "查看 塔罗 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/tarot"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Bubbles 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 泡泡 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/bubbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Bubbles 的技能与属性",
+      "zh": [
+        "查看 泡泡 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/bubbles"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Plague Rider 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 瘟疫骑士 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/plague-rider"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Plague Rider 的技能与属性",
+      "zh": [
+        "查看 瘟疫骑士 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/plague-rider"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Pearl 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 珍珠 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/pearl"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Pearl 的技能与属性",
+      "zh": [
+        "查看 珍珠 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/pearl"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Andromeda 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 仙女座 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/andromeda"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Andromeda 的技能与属性",
+      "zh": [
+        "查看 仙女座 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/andromeda"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Nymphora 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 宁芙 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/nymphora"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Nymphora 的技能与属性",
+      "zh": [
+        "查看 宁芙 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/nymphora"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Corrupted Disciple 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 腐化信徒 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/corrupted-disciple"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Corrupted Disciple 的技能与属性",
+      "zh": [
+        "查看 腐化信徒 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/corrupted-disciple"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Glacius 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 冰川法师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/glacius"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Glacius 的技能与属性",
+      "zh": [
+        "查看 冰川法师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/glacius"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Forsaken Archer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 被遗忘的弓手 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/forsaken-archer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Forsaken Archer 的技能与属性",
+      "zh": [
+        "查看 被遗忘的弓手 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/forsaken-archer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Rhapsody 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 狂想曲 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/rhapsody"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Rhapsody 的技能与属性",
+      "zh": [
+        "查看 狂想曲 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/rhapsody"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Vindicator 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 裁决者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/vindicator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Vindicator 的技能与属性",
+      "zh": [
+        "查看 裁决者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/vindicator"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Dampeer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 血魔 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/dampeer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Dampeer 的技能与属性",
+      "zh": [
+        "查看 血魔 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/dampeer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Riptide 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 激流 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/riptide"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Riptide 的技能与属性",
+      "zh": [
+        "查看 激流 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/riptide"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 The Madman 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 狂人 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/the-madman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 The Madman 的技能与属性",
+      "zh": [
+        "查看 狂人 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/the-madman"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Engineer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 工程师 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/engineer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Engineer 的技能与属性",
+      "zh": [
+        "查看 工程师 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/engineer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Hammerstorm 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 风暴之锤 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/hammerstorm"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Hammerstorm 的技能与属性",
+      "zh": [
+        "查看 风暴之锤 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/hammerstorm"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Witch Slayer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 巫师杀手 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/witch-slayer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Witch Slayer 的技能与属性",
+      "zh": [
+        "查看 巫师杀手 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/witch-slayer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Shadowblade 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 暗影之刃 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/shadowblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Shadowblade 的技能与属性",
+      "zh": [
+        "查看 暗影之刃 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/shadowblade"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Bombardier 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 轰炸手 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/bombardier"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Bombardier 的技能与属性",
+      "zh": [
+        "查看 轰炸手 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/bombardier"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Parasite 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 寄生者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/parasite"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Parasite 的技能与属性",
+      "zh": [
+        "查看 寄生者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/parasite"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Blacksmith 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 铁匠 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/blacksmith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Blacksmith 的技能与属性",
+      "zh": [
+        "查看 铁匠 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/blacksmith"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 King Klout 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 克劳特国王 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/king-klout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 King Klout 的技能与属性",
+      "zh": [
+        "查看 克劳特国王 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/king-klout"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Kane 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 凯恩 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/kane"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Kane 的技能与属性",
+      "zh": [
+        "查看 凯恩 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/kane"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Cthulhuphant 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 克苏鲁巨象 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/cthulhuphant"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Cthulhuphant 的技能与属性",
+      "zh": [
+        "查看 克苏鲁巨象 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/cthulhuphant"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "version:PICA",
+      "zh": [
+        "版本 : PICA"
+      ],
+      "routes": [
+        "/guides/heroes/cthulhuphant"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Empath 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 共感者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/empath"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Empath 的技能与属性",
+      "zh": [
+        "查看 共感者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/empath"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Deadwood 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 枯木 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/deadwood"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Deadwood 的技能与属性",
+      "zh": [
+        "查看 枯木 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/deadwood"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Thunderbringer 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 雷霆使者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/thunderbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Thunderbringer 的技能与属性",
+      "zh": [
+        "查看 雷霆使者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/thunderbringer"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "玩家撰写的 Emerald Warden 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。",
+      "zh": [
+        "玩家撰写的 翡翠守望者 攻略，涵盖出装、加点顺序与实用技巧，按玩家投票排名。"
+      ],
+      "routes": [
+        "/guides/heroes/emerald-warden"
+      ],
+      "occurrences": 1
+    },
+    {
+      "en": "查看 Emerald Warden 的技能与属性",
+      "zh": [
+        "查看 翡翠守望者 的技能与属性"
+      ],
+      "routes": [
+        "/guides/heroes/emerald-warden"
+      ],
+      "occurrences": 1
+    }
+  ],
+  "corrections": [
+    {
+      "en": "WhaT_YoU_GoT's guide to roam Rampage",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 游走横冲猛兽"
+      ],
+      "after": "WhaT_YoU_GoT 的横冲猛兽游走攻略",
+      "routes": [
+        "/learnatorium/heroes/rampage"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo Electrician",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 单人路电能大师"
+      ],
+      "after": "WhaT_YoU_GoT 的电能大师单人路攻略",
+      "routes": [
+        "/learnatorium/heroes/electrician"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo lane Midas",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 单人路路线迈达斯"
+      ],
+      "after": "WhaT_YoU_GoT 的迈达斯单人路攻略",
+      "routes": [
+        "/learnatorium/heroes/midas"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to offlane/support Behemoth",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 劣势路/辅助比蒙巨兽"
+      ],
+      "after": "WhaT_YoU_GoT 的比蒙巨兽劣势路／辅助攻略",
+      "routes": [
+        "/learnatorium/heroes/behemoth"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to caster Slither",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 施法者毒蛇"
+      ],
+      "after": "WhaT_YoU_GoT 的毒蛇法术输出攻略",
+      "routes": [
+        "/learnatorium/heroes/slither"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to Monkey King",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 孙悟空"
+      ],
+      "after": "WhaT_YoU_GoT 的美猴王攻略",
+      "routes": [
+        "/learnatorium/heroes/monkey-king"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Sir Benzington",
+      "before": [
+        "WhaT_YoU_GoT 的核心本辛顿爵士攻略"
+      ],
+      "after": "WhaT_YoU_GoT 的本辛顿爵士核心攻略",
+      "routes": [
+        "/learnatorium/heroes/sir-benzington"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to Zephyr",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 西风之灵"
+      ],
+      "after": "WhaT_YoU_GoT 的西风之灵攻略",
+      "routes": [
+        "/learnatorium/heroes/zephyr"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to jungle Ophelia",
+      "before": [
+        "WhaT_YoU_GoT 的打野奥菲莉娅攻略"
+      ],
+      "after": "WhaT_YoU_GoT 的奥菲莉娅打野攻略",
+      "routes": [
+        "/learnatorium/heroes/ophelia"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to solo Pharaoh",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 单人路法老"
+      ],
+      "after": "WhaT_YoU_GoT 的法老单人路攻略",
+      "routes": [
+        "/learnatorium/heroes/pharaoh"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "WhaT_YoU_GoT's guide to carry Madman",
+      "before": [
+        "WhaT_YoU_GoT 的攻略： 核心狂人"
+      ],
+      "after": "WhaT_YoU_GoT 的狂人核心攻略",
+      "routes": [
+        "/learnatorium/heroes/the-madman"
+      ],
+      "reason": "英雄页内嵌攻略标题与独立攻略标题不同，补审其完整键；统一词序、角色名及法术输出定位。"
+    },
+    {
+      "en": "Damage determines how much damage a unit deals with an autoattack, as well as certain abilities. Base Damage is the base amount of Damage an unit starts out with, plus the amount of its primary attribute if it's a hero.",
+      "before": [
+        "攻击伤害决定单位普通攻击及部分技能造成的伤害。基础伤害是单位初始自带的伤害值；若为英雄，还包括其主属性提供的伤害。"
+      ],
+      "after": "攻击力决定单位普通攻击及部分技能造成的伤害。基础攻击力是单位初始自带的数值；若为英雄，还包括其主属性提供的攻击力。",
+      "routes": [
+        "/learnatorium/mechanics/damage"
+      ],
+      "reason": "该条目讲述普通攻击属性值，将基础伤害明确为基础攻击力，避免与伤害结算混淆。"
+    }
+  ],
+  "correction_count": 12,
+  "method": "逐项阅读所有312对原文/中文，包括85条英雄页内嵌攻略标题、222条英雄攻略目录模板、地图兵线数量、技能计算阶段及版本文字；Pre结合护盾表的减伤阶段列核验。"
+}

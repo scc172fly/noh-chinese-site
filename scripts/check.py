@@ -1,0 +1,107 @@
+"""Meaningful static-site checks, also usable before a Pages push."""
+from __future__ import annotations
+import collections, json, re, sys
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from lxml import html
+from content import ROOT, load_json, save_json, normalized, EN
+from translate import numeric_signature, glossary, replace_terms
+
+DIST=ROOT/'dist'
+MONTHS=dict(zip('January February March April May June July August September October November December'.split(),range(1,13)))
+
+def values(text):
+    text=re.sub(r'^\s*[-–—]\s+(?=\d)','',text)
+    text=re.sub(r'([+-])\s+(?=\d)',r'\1',text)
+    return collections.Counter(numeric_signature(text))
+
+def date_values(text):
+    """Normalize a written English month only in a complete calendar date."""
+    pattern=r'\b(\d{1,2}) ('+'|'.join(MONTHS)+r') (\d{4})\b'
+    return values(re.sub(pattern,lambda m:f'{m.group(1)} {MONTHS[m.group(2)]} {m.group(3)}',text))
+
+def main():
+    failures=[];links=0;assets=0;external=set();numbers={};missing_imgs=set();runtime_scripts=set();terms=glossary();number_names=set()
+    lexical={x['en']:x for p in ('guide-numeric-lexical-review.json','numeric-lexical-review.json','accuracy-numeric-semantic-review.json') for x in load_json(ROOT/'reports'/p,[])}
+    lexical_used={};rendered_videos=collections.Counter()
+    pages=sorted(DIST.rglob('*.html'))
+    for page in pages:
+        tree=html.fromstring(page.read_bytes())
+        route=tree.xpath('string(//body/@data-route)')
+        for trigger in tree.xpath('//*[@data-youtube-id]'):
+            video_id=trigger.get('data-youtube-id')
+            rendered_videos[(route,video_id)]+=1
+            if trigger.tag!='a' or trigger.get('href')!='https://www.youtube.com/watch?v='+video_id or not trigger.xpath('.//img[@src]'):
+                failures.append({'page':str(page.relative_to(DIST)),'error':'video missing usable watch link or thumbnail','video_id':video_id})
+        if tree.get('lang')!='zh-CN':failures.append({'page':str(page.relative_to(DIST)),'error':'missing zh-CN lang'})
+        if tree.xpath('//form|//input[@type="password"]'):failures.append({'page':str(page.relative_to(DIST)),'error':'unexpected authentication/submission form'})
+        for node in tree.xpath('//*[@href]|//*[@src]|//*[@poster]'):
+            for key in ('href','src','poster'):
+                url=node.get(key)
+                if not url:continue
+                p=urlsplit(url)
+                if p.scheme or p.netloc:
+                    if p.scheme in ('http','https'):external.add(url)
+                    continue
+                if not p.path:continue
+                target=(page.parent/unquote(p.path)).resolve()
+                if p.path.startswith('/'):
+                    failures.append({'page':str(page.relative_to(DIST)),'error':'root absolute local path','url':url});continue
+                if not target.is_relative_to(DIST.resolve()):failures.append({'page':str(page.relative_to(DIST)),'error':'local path escapes dist','url':url});continue
+                if not target.exists():failures.append({'page':str(page.relative_to(DIST)),'error':'missing local target','url':url})
+                if node.tag=='a':links+=1
+                else:assets+=1
+        for node in tree.xpath('//script[@src]'):
+            runtime_scripts.add(node.get('src').split('/')[-1])
+            if node.get('src').split('/')[-1] not in ('site.js','search-index.js'):
+                failures.append({'page':str(page.relative_to(DIST)),'error':'unexpected runtime script','url':node.get('src')})
+        for node in tree.xpath('//*[@data-en and @data-zh]'):
+            en=node.get('data-en');zh=node.get('data-zh')
+            if en in lexical and lexical[en]['zh']==zh and values(en)!=values(zh):
+                lexical_used[en]=lexical[en];continue
+            # Named skills and ordinal labels may spell numbers in Chinese. This
+            # is accepted only for the exact, reviewed glossary transformation.
+            if values(en)!=values(zh) and (replace_terms(en,terms)==zh or date_values(en)==values(zh)):
+                number_names.add(en);continue
+            if values(en)!=values(zh):
+                entry=numbers.setdefault(en,{'en':en,'zh':zh,'source_numbers':numeric_signature(en),'translated_numbers':numeric_signature(zh),'pages':[]})
+                if len(entry['pages'])<3:entry['pages'].append(str(page.relative_to(DIST)))
+    # Compare output against original facade thumbnails, not the generated
+    # manifest: this catches accidentally converting a player back to a link.
+    source_videos=collections.Counter()
+    source_records={r['route']:r for r in load_json(ROOT/'reports/crawl-manifest.json').get('pages',[]) if r.get('status')==200 and r.get('content_available',True)}
+    for route,record in source_records.items():
+        path=ROOT/record.get('file','')
+        if not path.is_file():continue
+        raw=path.read_text()
+        if 'youtube-facade' not in raw:continue
+        original=html.fromstring(raw)
+        for trigger in original.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," youtube-facade ")]'):
+            source=trigger.xpath('string(.//img/@src)')
+            parts=urlsplit(source).path.split('/')
+            if len(parts)>=4 and parts[1] in ('vi','vi_webp'):
+                source_videos[(route,parts[2])]+=1
+    if rendered_videos!=source_videos:
+        failures.append({'error':'source video coverage mismatch','missing':[list(k)+[n] for k,n in (source_videos-rendered_videos).items()],'unexpected':[list(k)+[n] for k,n in (rendered_videos-source_videos).items()]})
+    video_check={'source_videos':sum(source_videos.values()),'restored_videos':sum(rendered_videos.values()),'video_pages':len({route for route,video_id in source_videos}),'passed':rendered_videos==source_videos}
+    save_json(ROOT/'reports/video-validation.json',video_check)
+    index=(DIST/'assets/search-index.js').read_text()
+    records=json.loads(index.removeprefix('window.HON_SEARCH_INDEX=').strip().removesuffix(';'))
+    byroute=collections.Counter(x['route'] for x in records)
+    for route,count in byroute.items():
+        if count!=1:failures.append({'error':'duplicate search route','route':route})
+    expected={'heroes':111,'items':196}
+    counts={kind:len([r for r in byroute if re.fullmatch('/learnatorium/'+kind+'/[^/]+',r)]) for kind in expected}
+    for kind,n in expected.items():
+        if counts[kind]!=n:failures.append({'error':'coverage mismatch','kind':kind,'expected':n,'actual':counts[kind]})
+    report={'html_pages':len(pages),'indexed_pages':len(records),'internal_links_checked':links,'local_assets_checked':assets,'runtime_scripts':sorted(runtime_scripts),'core_detail_counts':counts,'structural_errors':failures,'numeric_mismatches':list(numbers.values()),'reviewed_number_name_translations':sorted(number_names),'reviewed_numeric_lexical_exceptions':list(lexical_used.values()),'external_url_count':len(external),'video_coverage':video_check}
+    save_json(ROOT/'reports/validation.json',report)
+    save_json(ROOT/'reports/numeric-final-review.json',list(numbers.values()))
+    print(json.dumps({k:v for k,v in report.items() if k not in ('structural_errors','numeric_mismatches')},ensure_ascii=False))
+    print(json.dumps({'structural_errors':len(failures),'numeric_review_required':len(numbers)},ensure_ascii=False))
+    if failures:
+        print(json.dumps(failures[:10],ensure_ascii=False,indent=2));return 1
+    if numbers:return 1
+    return 0
+
+if __name__=='__main__':sys.exit(main())

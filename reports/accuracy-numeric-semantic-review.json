@@ -1,0 +1,38 @@
+[
+  {
+    "en": "Supporting 101",
+    "zh": "辅助入门",
+    "reason": "101 是入门课程的惯用标题写法，不是游戏数值，译为辅助入门。",
+    "reviewed_exact_pair": true
+  },
+  {
+    "en": "Note that your Q (like autos) can be evaded, not proccing 3 point strike - making Savage Mace situational",
+    "zh": "注意，Q 和普攻一样会被闪避，从而无法触发 三点连击，因此野蛮之槌要按局势选择。",
+    "reason": "3 point strike 是技能 Three Point Strike（三点连击）的写法；数字已在专名中写成汉字，未更改技能次数。",
+    "reviewed_exact_pair": true
+  },
+  {
+    "en": "Doom if need 2 throw geyme. Potl key sometime gud",
+    "zh": "想送掉比赛就出末日之刃；传送之钥有时也不错。",
+    "reason": "2 是聊天缩写 to，不是两件装备或技能等级。",
+    "reviewed_exact_pair": true
+  },
+  {
+    "en": "Deals 1/2 damage in Magic Damage",
+    "zh": "一半伤害为魔法伤害",
+    "reason": "1/2 是分数二分之一，准确译为一半；未省略伤害比例。",
+    "reviewed_exact_pair": true
+  },
+  {
+    "en": "Staff of the Master Changes damage type to Superior Magic, increases damage done to 750 / 950 / 1150 and the bullet pierces the main target dealing -15% less damage per target in a line.",
+    "zh": "大师之杖将伤害类型改为高阶魔法，伤害提高至 750 / 950 / 1150。银弹穿透主目标，沿直线继续命中后续目标，对每个后续目标的伤害递减 15%。",
+    "reason": "英文 -15% less 以负号及less表示降幅；中文递减15%保留同一方向与幅度，不能机械保留负号成为双重否定。",
+    "reviewed_exact_pair": true
+  },
+  {
+    "en": "Over the next 5 seconds, afflicted targets regain 40% of the damage done as health regen but receive -50% reduced healing.",
+    "zh": "在接下来的5秒内，受影响目标会通过生命恢复重新获得所受伤害的40%，但受到的治疗效果降低50%。",
+    "reason": "英文 -50% reduced healing 表示治疗效果降低50%；中文降低已经表达负向，不能写成受到的治疗效果为-50%。",
+    "reviewed_exact_pair": true
+  }
+]

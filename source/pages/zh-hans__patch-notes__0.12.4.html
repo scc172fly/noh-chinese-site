@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HoN Reborn 0.12.4 版本更新日志 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 0.12.4 版本更新，2026年8月15日：匹配系统全面重做，Kane 加入英雄阵容，所有 HTML 界面均采用全新渲染器。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="article" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="HoN Reborn 0.12.4 版本更新日志 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 0.12.4 版本更新，2026年8月15日：匹配系统全面重做，Kane 加入英雄阵容，所有 HTML 界面均采用全新渲染器。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/patch-0-12-4/patch-icon.webp" data-seo />
+    <meta property="og:image:alt" content="0.12.4 版本图标" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="article:published_time" content="2026-08-15" data-seo />
+    <link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/patch-icon.webp" fetchpriority="high" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.4" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.4" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/patch-notes/0.12.4" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/patch-notes/0.12.4" data-seo />
+    <script type="application/ld+json" data-seo>{"@context":"https://schema.org","@type":"NewsArticle","headline":"HoN Reborn 0.12.4 版本更新日志","description":"Heroes of Newerth 0.12.4 版本更新，2026年8月15日：匹配系统全面重做，Kane 加入英雄阵容，所有 HTML 界面均采用全新渲染器。","datePublished":"2026-08-15","dateModified":"2026-08-15","articleSection":"Patch notes","image":["https://heroesofnewerth.com/hon-content/media/img/patch-0-12-4/patch-icon.webp"],"url":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.4","mainEntityOfPage":"https://heroesofnewerth.com/zh-hans/patch-notes/0.12.4","author":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/"},"publisher":{"@type":"Organization","name":"Kongor Studios","url":"https://kongorstudios.com/","logo":{"@type":"ImageObject","url":"https://kongorstudios.com/icon-512.png","width":512,"height":512}},"about":{"@id":"https://heroesofnewerth.com/#game"},"inLanguage":"zh-Hans"}</script>
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-D7y9mV0n.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CCn2gk2a.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/index-O1OAsLES.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DGruFWvd.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-CKgKKji8.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-UGNptk7S.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/patch-notes/0.12.4"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/patch-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/kane-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/kane-ability-1.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/kane-ability-2.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/kane-ability-3.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/kane-ability-4.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/items/2586/icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/lion-nighthound-icon.webp"/><link rel="preload" as="image" href="/hon-content/media/img/jade-fc.png"/><link rel="preload" as="image" href="/hon-content/media/img/patch-0-12-4/katana-kane-icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/4043/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/3159/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/700/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/1851/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/599/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/342/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/446/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/532/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/618/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/3588/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/784/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/1077/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/1701/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/2013/icon.webp"/><link rel="preload" as="image" href="https://gamestorage.juvio.com/heroes/982/icon.webp"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link active" href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.4" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.4" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.4" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.4" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.4" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.4" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.4" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.4" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.4" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.4" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.4" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.4" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.4" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.4" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.4" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.4" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.4" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.4" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.4" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.4" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.4" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.4" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.4" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.4" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.4" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.4" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.4" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/patch-notes/0.12.4" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/patch-notes/0.12.4" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/patch-notes/0.12.4" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/patch-notes/0.12.4" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/patch-notes/0.12.4" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/patch-notes/0.12.4" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/patch-notes/0.12.4" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/patch-notes/0.12.4" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/patch-notes/0.12.4" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/patch-notes/0.12.4" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/patch-notes/0.12.4" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/patch-notes/0.12.4" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/patch-notes/0.12.4" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/patch-notes/0.12.4" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/patch-notes/0.12.4" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/patch-notes/0.12.4" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/patch-notes/0.12.4" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/patch-notes/0.12.4" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/patch-notes/0.12.4" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/patch-notes/0.12.4" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/patch-notes/0.12.4" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/patch-notes/0.12.4" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/patch-notes/0.12.4" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/patch-notes/0.12.4" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/patch-notes/0.12.4" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/patch-notes/0.12.4" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/patch-notes/0.12.4" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><div class="page-container"><style>
+          .patch-icon-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            color: #f4f4f4;
+            font-weight: 700;
+            font-size: 0.9rem;
+          }
+          .highlights-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+          }
+          .highlights-list li {
+            position: relative;
+            padding-left: 1.6rem;
+            margin-bottom: 0.6rem;
+          }
+          .highlights-list li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: #f0ad4e;
+            font-weight: 700;
+          }
+          .feature-lead { font-size: 1.08rem; line-height: 1.6; }
+
+          .balance-hero {
+            padding: 0.85rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+          }
+          .balance-hero:first-child { border-top: none; padding-top: 0.35rem; }
+          .balance-hero-head {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 0.45rem;
+          }
+          .hero-balance-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .balance-hero-name {
+            margin: 0;
+            font-size: 1.12rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+          }
+          .balance-hero-changes { padding-left: calc(46px + 0.75rem); }
+          .balance-change-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            padding: 0.18rem 0;
+          }
+          .balance-bullet {
+            flex: 0 0 auto;
+            width: 5px;
+            height: 5px;
+            margin-top: 0.55em;
+            border-radius: 50%;
+            background: #43cd2c;
+          }
+          .balance-change-text { flex: 1; min-width: 0; }
+          .change-lead { font-weight: 700; color: #f0ad4e; }
+          .fix-pill {
+            font-size: 0.62rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            border-radius: 999px;
+            padding: 0.1rem 0.55rem;
+          }
+          .fix-pill-gameplay {
+            color: #43cd2c;
+            background: rgba(67, 205, 44, 0.14);
+            border: 1px solid #43cd2c;
+          }
+          .fix-pill-visual {
+            color: #57a6ff;
+            background: rgba(87, 166, 255, 0.14);
+            border: 1px solid #57a6ff;
+          }
+          .fix-pill-audio {
+            color: #f0ad4e;
+            background: rgba(240, 173, 78, 0.14);
+            border: 1px solid #f0ad4e;
+          }
+          .fix-pill-tooltip {
+            color: #c08fff;
+            background: rgba(192, 143, 255, 0.14);
+            border: 1px solid #c08fff;
+          }
+          @media (max-width: 480px) {
+            .balance-hero-changes { padding-left: 0; }
+          }
+
+          .header-art-slot { max-width: 840px; margin: 0 auto 1.5rem; }
+          .art-slot {
+            width: 100%;
+            border: 1px dashed rgba(255, 255, 255, 0.28);
+            border-radius: 10px;
+            background:
+              repeating-linear-gradient(
+                45deg,
+                rgba(255, 255, 255, 0.02),
+                rgba(255, 255, 255, 0.02) 12px,
+                rgba(255, 255, 255, 0.045) 12px,
+                rgba(255, 255, 255, 0.045) 24px
+              );
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #9aa0a6;
+            padding: 1.5rem;
+          }
+          .art-slot .art-slot-label { font-weight: 700; color: #c7ccd1; }
+          .art-slot .art-slot-file {
+            margin-top: 0.3rem;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.8rem;
+            color: #7f868c;
+            word-break: break-all;
+          }
+          .art-slot .art-slot-note {
+            margin-top: 0.5rem;
+            font-size: 0.75rem;
+            color: #6f767c;
+            max-width: 34ch;
+          }
+
+          .fix-subsection {
+            margin-top: 1.75rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+          }
+          .fix-subsection:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+          .fix-subsection > h3 { font-size: 1.1rem; color: #6fd85f; margin: 0 0 0.65rem; }
+
+          .hero-icon-lg {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            border: 2px solid #555;
+            object-fit: cover;
+          }
+          .staff-icon {
+            height: 1.4em;
+            width: auto;
+            vertical-align: middle;
+            margin: 0 3px;
+            border-radius: 3px;
+          }
+
+          .tier-pill {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            border-radius: 999px;
+            padding: 0.12rem 0.6rem;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+            background: rgba(255, 126, 34, 0.13);
+            border: 1px solid #ff7e22;
+            color: #ff7e22;
+          }
+          .tier-pill-epic {
+            background: rgba(179, 76, 255, 0.13);
+            border-color: #b34cff;
+            color: #b34cff;
+          }
+          .legendary-product-name {
+            background: linear-gradient(90deg, #ff7e22, #ffd7a8, #ff7e22);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: nameShimmer 3s linear infinite;
+          }
+          .legendary-text {
+            color: #ffc48a;
+            font-weight: 700;
+            animation: legendaryGlow 2.4s ease-in-out infinite;
+          }
+          .epic-text { color: #cf9bff; font-weight: 700; }
+          .jade-price {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #d6dade;
+            margin-left: 0.6rem;
+            vertical-align: middle;
+          }
+          .jade-icon {
+            width: 1.1em;
+            height: 1.1em;
+            object-fit: contain;
+            display: inline-block;
+          }
+          @keyframes nameShimmer { to { background-position: 200% center; } }
+          @keyframes legendaryGlow {
+            0%, 100% {
+              text-shadow: 0 0 4px rgba(255, 126, 34, 0.45), 0 0 9px rgba(255, 126, 34, 0.3);
+            }
+            50% {
+              text-shadow: 0 0 8px rgba(255, 126, 34, 0.95), 0 0 20px rgba(255, 126, 34, 0.6);
+            }
+          }
+
+          .clip-stage { position: relative; width: 100%; }
+          .clip-stage video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+          }
+          .clip-progress {
+            position: absolute;
+            left: 8px;
+            right: 8px;
+            bottom: 8px;
+            height: 3px;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.45);
+            overflow: hidden;
+          }
+          .clip-progress-fill {
+            height: 100%;
+            width: 0%;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.8);
+          }
+
+          .hero-stage { margin-top: 1.25rem; }
+          .hero-stage-row {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            flex-wrap: wrap;
+          }
+          .hero-stage-video { flex: 0 0 420px; max-width: 420px; aspect-ratio: 1 / 1; }
+          .hero-stage-side { flex: 1 1 340px; min-width: 0; }
+          @media (max-width: 760px) {
+            .hero-stage-video { flex-basis: 100%; max-width: 100%; }
+          }
+
+          .yt-embed-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            margin: 1.25rem 0 1.5rem;
+          }
+          .yt-embed-wrapper iframe,
+          .yt-embed-wrapper .youtube-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.55);
+          }
+          .clip-note {
+            margin: 1.5rem 0 0;
+            font-size: 0.88rem;
+            color: #9aa0a6;
+            font-style: italic;
+          }
+
+          .stat-table {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 0 1.5rem;
+            margin: 0;
+          }
+          .stat-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.4rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+          }
+          .stat-row-label {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #8b9198;
+          }
+          .stat-row-value { font-weight: 700; color: #f4f4f4; }
+
+          .kane-ability {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 10px;
+            padding: 1rem 1.1rem;
+            margin-top: 1rem;
+          }
+          .kane-ability-head {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            margin-bottom: 0.75rem;
+          }
+          .kane-ability-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            flex-shrink: 0;
+          }
+          .kane-ability-name {
+            margin: 0 0 0.4rem;
+            font-size: 1.15rem;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            flex-wrap: wrap;
+          }
+          .slot-pill {
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            border-radius: 999px;
+            padding: 0.1rem 0.5rem;
+            color: #57a6ff;
+            background: rgba(87, 166, 255, 0.14);
+            border: 1px solid #57a6ff;
+          }
+          .kane-ability-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.5rem;
+          }
+          .kane-stat {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.35rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 5px;
+            padding: 0.12rem 0.45rem;
+            white-space: nowrap;
+          }
+          .kane-stat-label {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #8b9198;
+          }
+          .kane-stat-value { font-size: 0.82rem; font-weight: 700; color: #e8e8e8; }
+          .kane-ability-body p { margin-bottom: 0.6rem; }
+          .kane-ability-body p:last-child { margin-bottom: 0; }
+          .num { color: #f0ad4e; font-weight: 700; }
+          .staff-block {
+            margin-top: 0.75rem;
+            padding: 0.6rem 0.8rem;
+            border-left: 3px solid #43cd2c;
+            background: rgba(67, 205, 44, 0.07);
+            border-radius: 0 6px 6px 0;
+          }
+
+          .ability-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: 1.25rem;
+          }
+          .ability-grid figure { margin: 0; }
+          .ability-grid .clip-stage,
+          .ability-grid .art-slot {
+            aspect-ratio: 1 / 1;
+            border-radius: 8px;
+          }
+          .ability-grid video { aspect-ratio: 1 / 1; }
+          .ability-grid figcaption {
+            margin-top: 0.35rem;
+            font-size: 0.78rem;
+            color: #aaa;
+            text-align: center;
+          }
+
+          .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 0.85rem;
+            margin-top: 1.1rem;
+          }
+          .feature-card {
+            background: rgba(255, 255, 255, 0.045);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 0.85rem 1rem;
+          }
+          .feature-card-title {
+            font-weight: 700;
+            color: #6fd85f;
+            font-size: 0.95rem;
+            margin-bottom: 0.3rem;
+          }
+          .feature-card-body { font-size: 0.9rem; color: #b9bec3; line-height: 1.5; }
+
+          .panel-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin: 0.9rem 0 0;
+          }
+          .panel-chip {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #d6dade;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 999px;
+            padding: 0.18rem 0.7rem;
+          }
+
+          .cosmetic-card {
+            display: flex;
+            gap: 1.1rem;
+            align-items: flex-start;
+            padding: 1rem 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            flex-wrap: wrap;
+          }
+          .cosmetic-card:first-child { border-top: none; padding-top: 0.25rem; }
+          .cosmetic-card .clip-stage,
+          .cosmetic-card .art-slot {
+            flex: 0 0 220px;
+            max-width: 220px;
+            aspect-ratio: 1 / 1;
+          }
+          .cosmetic-body { flex: 1 1 300px; min-width: 0; }
+          .cosmetic-body h3 { font-size: 1.1rem; margin: 0 0 0.4rem; }
+          @media (max-width: 600px) {
+            .cosmetic-card .clip-stage,
+            .cosmetic-card .art-slot { flex-basis: 100%; max-width: 100%; }
+          }
+
+          .plain-list { margin: 0; padding-left: 1.2rem; }
+          .plain-list li { margin-bottom: 0.5rem; }
+          .plain-list li:last-child { margin-bottom: 0; }
+          .plain-list + p { margin-top: 1rem; }
+
+          .mm-stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 0.85rem;
+            margin: 1.5rem 0 0.5rem;
+          }
+          .mm-stat {
+            background: rgba(67, 205, 44, 0.06);
+            border: 1px solid rgba(67, 205, 44, 0.28);
+            border-radius: 10px;
+            padding: 0.95rem 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+          }
+          .mm-stat-figures {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            flex-wrap: wrap;
+          }
+          .mm-stat-before {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #8b9198;
+            text-decoration: line-through;
+            text-decoration-thickness: 1px;
+          }
+          .mm-stat-arrow { color: #6fd85f; font-weight: 700; }
+          .mm-stat-after {
+            font-size: 1.6rem;
+            font-weight: 800;
+            line-height: 1.1;
+            color: #6fd85f;
+          }
+          .mm-stat-label {
+            font-size: 0.82rem;
+            line-height: 1.45;
+            color: #b9bec3;
+          }
+          .mm-closing {
+            margin: 1.75rem 0 0;
+            padding-top: 1.1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #b9bec3;
+            font-style: italic;
+          }
+
+          .lore-quote {
+            margin: 1rem 0 0;
+            padding-left: 1rem;
+            border-left: 3px solid rgba(255, 255, 255, 0.18);
+            font-style: italic;
+            color: #b9bec3;
+          }
+        </style><div class="patch-notes-container"><div class="text-center mb-5"><img src="/hon-content/media/img/patch-0-12-4/patch-icon.webp" alt="版本 0.12.4" class="patch-header-img box-shadow mb-4"/><h1 style="text-shadow:0 2px 5px rgba(0, 0, 0, 0.8)">0.12.4 版本更新日志</h1><h5 class="fst-italic">匹配系统大规模重做，Kane 加入英雄阵容，所有 HTML 面板换上全新渲染器</h5><h6>2026年8月15日</h6></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>要点</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="callout"><ul class="highlights-list"><li><strong>匹配系统大规模重做。</strong> 匹配系统不再满足于第一个能凑成的对局，而是会不断优化匹配，直到池中确实没有更好的选择。各分段对局更加势均力敌，保证位置覆盖，也不会再无休止地排队。</li><li><strong>Kane 加入英雄阵容。</strong> The Usurper 带来一把可以掷出并把你拽回来的剑、两种可以切换的光环，以及一场谁也逃不掉的决斗。</li><li><strong>全新 Legendary 皮肤： </strong><span class="legendary-text">Lion Nighthound</span><strong>.</strong> 拥有专属模型、贴图、语音包和商店展台，Night Hound 的全部四个技能均配有定制特效。</li><li><strong>全新 Epic 皮肤 - </strong><span class="epic-text">Katana Kane</span><strong>,</strong> 与英雄本体同步推出。</li><li><strong>Origami：我们全新的游戏内 HTML 渲染器。</strong> 个人资料、更新日志、新闻、 大厅自定义和比赛统计现在全部由它渲染：打开更快、重绘更少， 终于可以使用现代 CSS 和内嵌视频。</li><li><strong>Mid Wars 平衡性调整。</strong> 九位英雄仅针对该模式重新调整： Accursed、Armadon、Chipper、Demented Shaman、Engineer、Flint Beastwood、Jeraziah、 Rampage 和 Thunderbringer。这些改动完全不影响 Forests of Caldavar。</li><li><strong>修复了发生次数最多的三个客户端崩溃。</strong> 两周内它们合计产生了远超 1,600 份崩溃报告。</li><li><strong>全资源树美术修复。</strong> 修复了约 1,450 处损坏的资源引用， 并将 82 个英雄、播报员、物品和场景道具上的 194 个材质重新指向当前贴图集， 此前悄然失效的特效、队伍颜色和环境光遮蔽现已恢复。</li><li><strong>Tarot 的 Bound by Fate 不再无视魔法免疫生效。</strong></li><li><strong>全新表情内容：</strong> Firecracker 动作和 R.I.P. 击杀特效。</li><li><strong>新玩家账号现在会被告知英雄池为何被锁定</strong> ，提示就显示在排队按钮正上方。</li></ul></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>匹配系统大改版</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">本次更新对匹配系统进行了重大改版。核心改动说来简单，做来很难：<!-- --> <strong>匹配系统不再将就</strong> <!-- -->。它会持续优化对局，直到匹配池里确实没有更好的选择为止。</p><div class="mm-stat-grid"><div class="mm-stat"><div class="mm-stat-figures"><span class="mm-stat-before">4 场中 1 场</span><span class="mm-stat-arrow" aria-hidden="true">→</span><span class="mm-stat-after">25 场中 1 场</span></div><div class="mm-stat-label">1000 分以下时，匹配到远高于自身水平对局的几率</div></div><div class="mm-stat"><div class="mm-stat-figures"><span class="mm-stat-before">10 场中 1 场</span><span class="mm-stat-arrow" aria-hidden="true">→</span><span class="mm-stat-after">90 场中 1 场</span></div><div class="mm-stat-label">实力差距悬殊的 Mid Wars 对局</div></div><div class="mm-stat"><div class="mm-stat-figures"><span class="mm-stat-after">1,300 个位置中 1 个</span></div><div class="mm-stat-label">无正当理由被分配到分段之外的位置，约为原来的一半</div></div><div class="mm-stat"><div class="mm-stat-figures"><span class="mm-stat-after">+25pp</span></div><div class="mm-stat-label">顶尖 Mid Wars 匹配成功率</div></div></div><div class="fix-subsection"><h3>队列</h3><ul class="plain-list"><li>加入和离开队列现在都是<strong>即时的</strong> ，即使匹配系统正在搜索中也一样。</li><li>在线人数实时更新，不会再在高负载下卡住。</li></ul></div><div class="fix-subsection"><h3>各分段对局质量全面提升</h3><ul class="plain-list"><li><strong>分数低于 1000：</strong> 你被匹配进远超自身水平对局的概率，从约<!-- --> <span class="num">1/4</span> 降至约<!-- --> <span class="num">1/25</span></li><li><strong>1800+ 分玩家</strong> 在在线人数足够时，会与同水平玩家匹配到一起。</li><li>现在只有在确有原因时（匹配池人数稀少或等待过久） 才会进行跨分段匹配。不必要的错配已降至约<!-- --> <span class="num">1/1,300 的席位</span> ，约为原来的一半。</li></ul></div><div class="fix-subsection"><h3>Forests of Caldavar</h3><ul class="plain-list"><li>高峰时段的对局明显更加势均力敌。匹配池充足时，极其接近的对局占比<!-- --> <strong>几乎翻倍</strong></li><li>每场排位赛都保证合理的位置分配，双方都有能打 Hard Support 的玩家。</li><li>在玩家众多的日子里，技术差距悬殊的大厅减少了超过<!-- --> <span class="num">10%</span> 。</li></ul></div><div class="fix-subsection"><h3>Mid Wars</h3><ul class="plain-list"><li>一边倒的碾压局几乎消失。技术差距悬殊的对局从约<!-- --> <span class="num">1/10</span> 降至约 <span class="num">1/90</span> <!-- -->，且等待时间没有变化。</li><li>匹配范围会随实时在线人数自适应调整：高峰期更窄，冷清时更宽， 非高峰时段的玩家不会被晾在一边。</li><li>在我们的测试中，排位 Mid Wars 对局总体增加了约 <span class="num">17 至 20%</span></li></ul></div><div class="fix-subsection"><h3>位置</h3><ul class="plain-list"><li>你设定的位置偏好顺序现在会被<strong>完全遵守</strong>。 被分到最后志愿的情况明显减少，第一志愿的命中率也有所提升。</li><li>从未保存过位置偏好？现在的默认顺序为<!-- --> <strong>Carry, Mid, Offlane, Soft Support, Hard Support, Jungle, Solo Offlane</strong> <!-- -->，与游戏内界面一致。此前默认将 Hard Support 排在第一位。</li><li>当有同水平的对局正在为辅助玩家组建时，他们不会再被拉进别人的大范围匹配中。</li></ul></div><div class="fix-subsection"><h3>天梯顶端</h3><ul class="plain-list"><li>分数高于 <span class="num">2200</span> 的玩家在匹配时将按 2200 计算。 这一分段的分数在设计上本就存在膨胀，若按实际数值计算，天梯顶端的玩家几乎不可能被匹配到一起。<!-- --> <strong>你的分数不会改变</strong> ，这只是为了让最强的玩家真正能找到彼此。</li><li>排队卡住的高分玩家，现在只要有可能成局就保证能进入对局。 如果没有势均力敌的对局，匹配系统会分阶段放宽范围，只有在万不得已时才接受不平衡的对局。</li><li>除非所有更严格的选项都已失败，放宽后的对局绝不会低于我们的质量底线， 而且放宽只影响那些符合条件的玩家。</li><li>精英 Mid Wars 的匹配成功率提升了约<!-- --> <span class="num">25 个百分点</span></li></ul></div><div class="fix-subsection"><h3>告别无尽排队</h3><p>如果你所在的匹配池确实无法在正常范围内为你安排席位，几分钟后你会获得更宽的搜索范围： 恰好够用，绝不多放。大范围对局只是作为“没有对局”的替代方案而存在。<!-- --> <strong>只要能匹配到势均力敌的对局，你就会得到势均力敌的对局。</strong></p></div><p class="mm-closing">这只是基础，而非终点。更多改进已在开发中，计划于 8 月底 / 9 月初推出。 欢迎继续反馈，上线后我们会密切关注数据。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>新英雄：Kane</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-4/kane-icon.webp" alt="Kane" class="hero-icon-lg me-3"/><div><h3 class="mb-0">Kane, the Usurper</h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Hellbourne · Strength · 近战 · Initiator</div></div></div><p class="lore-quote">Kane the Usurper 是一名混血孤儿战士，由 Maliken 抚养长大，被教导憎恶一切形式的王权与权威。 他心中的理想国是一个没有王冠的 Newerth，只有最强大、最野蛮的人才能统治他人。</p><p class="feature-lead" style="margin-top:1rem">前排团战英雄。Kane 擅长率先冲锋、锁定敌方 Carry，同时增强己方团队的力量。</p><div class="yt-embed-wrapper"><button type="button" class="youtube-facade" aria-label="播放视频：Kane 英雄聚焦"><img src="https://i.ytimg.com/vi_webp/MsNDyExSVcM/maxresdefault.webp" alt="" loading="lazy" decoding="async"/><span class="youtube-facade-play" aria-hidden="true"></span></button></div><div class="stat-table"><div class="stat-row"><span class="stat-row-label">阵营</span><span class="stat-row-value">Hellbourne</span></div><div class="stat-row"><span class="stat-row-label">攻击</span><span class="stat-row-value">近战，150 射程</span></div><div class="stat-row"><span class="stat-row-label">主属性</span><span class="stat-row-value">Strength</span></div><div class="stat-row"><span class="stat-row-label">Strength</span><span class="stat-row-value">22 (+2.7)</span></div><div class="stat-row"><span class="stat-row-label">Agility</span><span class="stat-row-value">17 (+1.5)</span></div><div class="stat-row"><span class="stat-row-label">Intelligence</span><span class="stat-row-value">18 (+1.7)</span></div><div class="stat-row"><span class="stat-row-label">基础伤害</span><span class="stat-row-value">29 - 37</span></div><div class="stat-row"><span class="stat-row-label">基础攻击间隔</span><span class="stat-row-value">1.7秒</span></div><div class="stat-row"><span class="stat-row-label">移动速度</span><span class="stat-row-value">305</span></div><div class="stat-row"><span class="stat-row-label">护甲</span><span class="stat-row-value">1.6</span></div><div class="stat-row"><span class="stat-row-label">魔法护甲</span><span class="stat-row-value">5</span></div><div class="stat-row"><span class="stat-row-label">视野范围</span><span class="stat-row-value">1800 / 800</span></div></div><div class="kane-ability"><div class="kane-ability-head"><img src="/hon-content/media/img/patch-0-12-4/kane-ability-1.webp" alt="Waylay" class="kane-ability-icon"/><div><h4 class="kane-ability-name">Waylay<span class="slot-pill">Q</span></h4><div class="kane-ability-stats"><span class="kane-stat"><span class="kane-stat-label">施法距离</span><span class="kane-stat-value">440</span></span><span class="kane-stat"><span class="kane-stat-label">宽度</span><span class="kane-stat-value">110</span></span><span class="kane-stat"><span class="kane-stat-label">魔法消耗</span><span class="kane-stat-value">90 / 100 / 110 / 120</span></span><span class="kane-stat"><span class="kane-stat-label">冷却时间</span><span class="kane-stat-value">16 / 14 / 12 / 10 秒</span></span></div></div></div><div class="kane-ability-body"><p>将剑掷向目标位置，造成<!-- --> <span class="num">110 / 185 / 260 / 335 点物理伤害</span> ，施加<!-- --> <span class="num">20%</span> 移动速度减速，持续<!-- --> <span class="num">4 秒</span> ，并将命中的敌人拉回你身边。</p><p>同时会为命中的所有单位附加一层 Kane&#x27;s Anguish。</p></div></div><div class="kane-ability"><div class="kane-ability-head"><img src="/hon-content/media/img/patch-0-12-4/kane-ability-2.webp" alt="Balance of Power" class="kane-ability-icon"/><div><h4 class="kane-ability-name">Balance of Power<span class="slot-pill">W</span></h4><div class="kane-ability-stats"><span class="kane-stat"><span class="kane-stat-label">半径</span><span class="kane-stat-value">800</span></span><span class="kane-stat"><span class="kane-stat-label">魔法消耗</span><span class="kane-stat-value">15</span></span><span class="kane-stat"><span class="kane-stat-label">冷却时间</span><span class="kane-stat-value">2 秒</span></span></div></div></div><div class="kane-ability-body"><p>在两种光环之间切换，切换有 <span class="num">2 秒</span> 延迟。两种光环均作用于 Kane 及范围内的友方英雄。</p><ul class="plain-list"><li><strong>Offensive Force:</strong> 有<!-- --> <span class="num">10 / 20 / 30 / 40%</span> 几率暴击，造成<!-- --> <span class="num">1.5 倍</span> 伤害；每秒恢复已损失魔法值的<!-- --> <span class="num">1 / 1.5 / 2 / 2.5%</span> （需持续 8 秒未受到伤害）。</li><li><strong>Defensive Might:</strong> 增加 <span class="num">2 / 3 / 4 / 5</span> <!-- -->点护甲；每秒恢复已损失生命值的 <span class="num">1 / 1.5 / 2 / 2.5%</span> <!-- -->（需持续 8 秒未受到伤害）。</li></ul><p style="margin-top:0.6rem">Kane 的姿态、模型和动作组会随光环切换而改变。</p></div></div><div class="kane-ability"><div class="kane-ability-head"><img src="/hon-content/media/img/patch-0-12-4/kane-ability-3.webp" alt="Steel Resolve" class="kane-ability-icon"/><div><h4 class="kane-ability-name">Steel Resolve<span class="slot-pill">E</span></h4><div class="kane-ability-stats"><span class="kane-stat"><span class="kane-stat-label">类型</span><span class="kane-stat-value">被动</span></span><span class="kane-stat"><span class="kane-stat-label">持续时间</span><span class="kane-stat-value">4 秒</span></span><span class="kane-stat"><span class="kane-stat-label">最大层数</span><span class="kane-stat-value">1 / 2 / 3 / 4</span></span></div></div></div><div class="kane-ability-body"><p>你的普通攻击和 <strong>Waylay</strong> 会为敌人和防御塔附加一层<!-- --> <strong>Kane&#x27;s Anguish</strong> ，持续<!-- --> <span class="num">4 秒</span></p><ul class="plain-list"><li>每层使目标造成的攻击伤害<span class="num">降低 20%</span></li><li>每层会使目标额外承受相当于<!-- --> <span class="num">其自身攻击伤害 5%</span> 的伤害，在 Kane 攻击它时生效。</li><li>对防御塔同样有效。</li></ul></div></div><div class="kane-ability"><div class="kane-ability-head"><img src="/hon-content/media/img/patch-0-12-4/kane-ability-4.webp" alt="Face Off" class="kane-ability-icon"/><div><h4 class="kane-ability-name">Face Off<span class="slot-pill">R</span></h4><div class="kane-ability-stats"><span class="kane-stat"><span class="kane-stat-label">距离</span><span class="kane-stat-value">650</span></span><span class="kane-stat"><span class="kane-stat-label">持续时间</span><span class="kane-stat-value">3.5 / 4.25 / 5 秒</span></span><span class="kane-stat"><span class="kane-stat-label">魔法</span><span class="kane-stat-value">100 / 125 / 150</span></span><span class="kane-stat"><span class="kane-stat-label">冷却时间</span><span class="kane-stat-value">70 / 65 / 60 秒</span></span></div></div></div><div class="kane-ability-body"><p>指定一名敌方英雄或防御塔，强制你与目标互相攻击，持续<!-- --> <span class="num">3.5 / 4.25 / 5</span> 秒。</p><ul class="plain-list"><li>双方单位均处于 Sighted 和 Revealed 状态，并以最大速度移动；目标被沉默并陷入 Perplexed 状态。</li><li>Kane 在持续期间获得 <span class="num">25 / 50 / 75</span> 点攻击速度，并对目标施加一层 Kane&#x27;s Anguish。</li><li>若对<strong>防御塔</strong> 使用，冷却时间将改为<!-- --> <span class="num">20 秒</span> 。</li><li>若你的决斗目标在 Face Off 生效期间死亡，Face Off 将永久获得<!-- --> <span class="num">4 / 6 / 8 层充能</span>。每层充能提供<!-- --> <span class="num">1 点攻击力</span> ，但在 Staff of the Master 生效前处于休眠状态。</li></ul><div class="staff-block"><img src="https://gamestorage.juvio.com/items/2586/icon.webp" alt="Staff of the Master" class="staff-icon"/><strong>Staff of the Master:</strong> 唤醒休眠的充能，提供<!-- --> <span class="num">每层 1 点攻击力</span> 。Face Off 期间，Kane 受到来自除目标以外所有来源的伤害<span class="num">降低 50%</span> 。</div></div></div><p class="clip-note">下方影像使用 Katana 皮肤录制，技能效果均为 Kane 本体技能。</p><div class="ability-grid"><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Waylay</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Balance of Power</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-2-stance.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Offensive / Defensive 姿态</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Steel Resolve</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Face Off</figcaption></figure></div><p style="margin-top:1.25rem"><strong>推荐装备：</strong> 出门 Mana Potion、Minor Totem、Runes of the Blight、Health Potion 和 Homecoming Stone，之后转出 Bottle、Plated Greaves、Astrolabe、Nome&#x27;s Wisdom、Replenish、Barrier Idol 和 Behemoth&#x27;s Heart。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>Origami：每个 HTML 面板背后的全新渲染器</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">客户端中以网页形式构建的面板，过去一直运行在第三方嵌入式浏览器上。现在它已被替换为<!-- --> <strong>Origami</strong> ，这是我们自研的渲染器，基于上游 WebKit 构建，并针对游戏客户端进行了调优。</p><div class="panel-chips"><span class="panel-chip">个人资料</span><span class="panel-chip">更新日志</span><span class="panel-chip">新闻 / MOTD</span><span class="panel-chip">大厅自定义</span><span class="panel-chip">比赛数据</span><span class="panel-chip">Ladder</span></div><div class="feature-grid"><div class="feature-card"><div class="feature-card-title">面板打开更快、运行更流畅</div><div class="feature-card-body">默认开启 GPU 光栅化，面板只会重绘实际发生变化的区域，而不是每帧重绘整个页面。</div></div><div class="feature-card"><div class="feature-card-title">再次打开几乎瞬间完成</div><div class="feature-card-body">面板现在会在会话之间保留真正的磁盘缓存和持久 Cookie，已打开过的面板无需重新获取全部内容。</div></div><div class="feature-card"><div class="feature-card-title">面板内可播放视频</div><div class="feature-card-body">更新日志和新闻可以内嵌播放视频与音频，采用原生解码，编解码器已随客户端附带。无需额外安装任何东西。</div></div><div class="feature-card"><div class="feature-card-title">现代 CSS</div><div class="feature-card-body">面板可以使用当前的 CSS 特性，这意味着游戏内的更新日志能够忠实还原本页面，而不是简化版的重制。</div></div></div><p style="margin-top:1.25rem">在此基础上， <strong>客户端内的每一页更新日志都已从本网站重新移植</strong> ，共 23 页，一直追溯到 0.7.0，而不仅是当前这一页。过去只显示静态图片甚至什么都不显示的片段，现在在客户端中的播放效果与这里完全一致。</p><p>面板也恢复了鼠标滚轮滚动，动图不再卡在单帧上，关闭面板时也不会再留下一堆积压任务在你下次打开面板时一次性执行，而这正是之前重新打开面板会崩溃的原因。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>新皮肤</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-4/lion-nighthound-icon.webp" alt="Lion Nighthound" class="hero-icon-lg me-3"/><div><h3 class="mb-0"><span class="legendary-product-name">Lion Nighthound</span><span class="tier-pill">Legendary</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>1000</span></h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Night Hound · 不可在市场交易</div></div></div><p class="feature-lead">这是一次彻底的重新构想，而非简单换色：拥有专属模型、贴图和材质，带定制灯光的商店展台，动态市场标题，以及完整的语音包，涵盖选择、闲聊、移动、攻击、魔法不足、冷却和嘲讽语音。</p><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video"><video src="/hon-content/media/img/patch-0-12-4/lion-nighthound.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="hero-stage-side"><ul class="plain-list"><li><strong>Smoke Bomb (Q):</strong> 全新的施法、弹道、拖尾和命中特效，以及专属的装置与状态美术。</li><li><strong>Pounce (W):</strong> 全新的飞扑特效，配有专属的瞬移进入与瞬移离开美术，还包括专属的<img src="https://gamestorage.juvio.com/items/2586/icon.webp" alt="Staff of the Master" class="staff-icon"/>Staff of the Master 状态。</li><li><strong>Backstab (E):</strong> 全新的命中与打击特效，以及专属的背刺特效。</li><li><strong>Invisibility (R):</strong> 全新的状态与重生特效。</li><li>全新的视觉特效、语音、动画与技能图标。</li></ul></div></div></div><div class="ability-grid"><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/lion-nighthound-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Smoke Bomb</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/lion-nighthound-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Pounce</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/lion-nighthound-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Backstab</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/lion-nighthound-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Invisibility</figcaption></figure></div></div><div class="fix-subsection"><div class="d-flex align-items-center mb-3"><img src="/hon-content/media/img/patch-0-12-4/katana-kane-icon.webp" alt="Katana Kane" class="hero-icon-lg me-3"/><div><h3 class="mb-0"><span class="epic-text">Katana Kane</span><span class="tier-pill tier-pill-epic">Epic</span><span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>600</span></h3><div style="font-size:0.9rem;color:#aaa;margin-top:0.2rem">Kane · 不可在市场交易</div></div></div><p class="feature-lead">Kane 的替代皮肤随英雄一同登场。浪人之刃、盾牌与面具拥有专属模型和材质，配有专属商店展台、独立语音包，以及四个技能全部重制的特效。</p><div class="hero-stage"><div class="hero-stage-row"><div class="clip-stage hero-stage-video"><video src="/hon-content/media/img/patch-0-12-4/katana-kane.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div></div></div><div class="ability-grid"><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-1.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Waylay</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-2.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Balance of Power</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-2-stance.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Offensive / Defensive 姿态</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-3.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Steel Resolve</figcaption></figure><figure><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/kane-ability-4.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><figcaption>Face Off</figcaption></figure></div></div><div class="fix-subsection"><h3>商店与市场</h3><ul class="plain-list"><li>商店首页的推荐横幅轮播现在包含<!-- --> <strong>四</strong>张轮换横幅：Lion Nighthound、Katana Kane、Demon Emerald Warden 和 Harlequin Tarot，并相应增加了第四个分页圆点。</li><li>Dark Mana Magebane 移至推荐网格中。</li><li>新皮肤的商店模型展台附带专属灯光设置，并修正了缩放比例。</li></ul></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>英雄与物品修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/4043/icon.webp" alt="TA" class="hero-balance-icon"/><h4 class="balance-hero-name">Tarot<span class="fix-pill fix-pill-gameplay">玩法</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Bound by Fate (E)</span> <!-- -->减速和牵引效果不再无视魔法免疫生效。以前在投射物飞行途中开启 Shrunken Head、Protective Charm、Stone Hide 或 Blade Frenzy，技能依然会完整命中。对已处于免疫状态的目标施放本来就会被正确阻挡，漏洞只存在于投射物飞行期间。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/3159/icon.webp" alt="NH" class="hero-balance-icon"/><h4 class="balance-hero-name">Night Hound<span class="fix-pill fix-pill-visual">视觉</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Smoke Bomb (Q)</span> <!-- -->投掷出的烟雾弹现在可见了。投射物、拖尾和命中效果都会正常显示，取消施法时投掷动画也会被正确清除。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/700/icon.webp" alt="EL" class="hero-balance-icon"/><h4 class="balance-hero-name">Electrician<span class="fix-pill fix-pill-visual">视觉</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">他的基础模型现在默认使用高精度网格，不再退回到标准网格。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/1851/icon.webp" alt="SB" class="hero-balance-icon"/><h4 class="balance-hero-name">Sir Benzington<span class="fix-pill fix-pill-audio">音效</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Sir Benzalot</span> <!-- -->大招落地时的台词现在使用该皮肤自己的配音。以前只有施法台词区分皮肤，所以 Benzalot 每次落地说的都是原版 Sir Benzington 的语音。这段配音从皮肤移植时就已经在游戏里了，只是一直没有接上。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/599/icon.webp" alt="DE" class="hero-balance-icon"/><h4 class="balance-hero-name">Defiler<span class="fix-pill fix-pill-gameplay">玩法</span></h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Master’s Legacy</span> <!-- -->将其交给 Defiler 后，她的 Staff of the Master 灵魂现在会生成在 Defiler 身上，而不是给她物品的英雄身上。以前给予者会明显获得大招升级，而 Defiler 什么也得不到。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">之后丢弃或出售该物品时，这些灵魂也不会再在效果结束后继续存在。</span></div></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>Mid Wars 平衡性调整</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">一次专门针对 Mid Wars 的平衡性调整。以下所有改动仅作用于该模式，完全不影响 Forests of Caldavar。</p><div class="fix-subsection"><h3>英雄改动</h3><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/342/icon.webp" alt="AC" class="hero-balance-icon"/><h4 class="balance-hero-name">Accursed</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Fire Shield (W)</span> <!-- -->护盾持续时间从 15 秒降至 12 秒。冷却时间从 18 / 15 / 12 / 9 秒改为 16 / 15 / 14 / 13 秒。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/446/icon.webp" alt="AR" class="hero-balance-icon"/><h4 class="balance-hero-name">Armadon</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Armordillo (E)</span> <!-- -->背后伤害减免从 16 / 24 / 32 / 40% 降至 8 / 16 / 24 / 32%。Spine Burst 的触发阈值不变，仍为格挡 130 点伤害，Staff of the Master 仍减免 40%。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/532/icon.webp" alt="CH" class="hero-balance-icon"/><h4 class="balance-hero-name">Chipper</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Rocket Barrage (Q)</span> <!-- -->远距离加成从目标最大生命值的 7% 降至 4%，且现在需要飞行 2250 码而非 2000 码。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">持有 Staff of the Master 时，火箭不会再对直接命中的单位施加两次 Tar Toss 灼烧。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/618/icon.webp" alt="DS" class="hero-balance-icon"/><h4 class="balance-hero-name">Demented Shaman</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Unbreakable (E)</span> <!-- -->受到致命伤害时，生命值现在设为 80 / 150 / 220 / 290 加最大生命值的 2 / 3 / 4 / 5%，原为 100 / 180 / 260 / 340 加 3 / 4 / 5 / 6%。冷却时间从 50 / 40 / 30 / 20 秒增加到 60 / 50 / 40 / 30 秒。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/3588/icon.webp" alt="EN" class="hero-balance-icon"/><h4 class="balance-hero-name">Engineer</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Steam Turret (W)</span> <!-- -->Engineer 离炮塔超过 800 码时，炮塔将停止工作，他回到该范围内后重新激活。他在地图其他地方时，炮塔不能再独自守住一条线。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/784/icon.webp" alt="FB" class="hero-balance-icon"/><h4 class="balance-hero-name">Flint Beastwood</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Hollowpoint Shells (W)</span> <!-- -->触发几率从 40% 降至 30%，眩晕时间从 0.05 / 0.1 / 0.15 / 0.2 秒降至 0.04 / 0.08 / 0.12 / 0.16 秒。额外伤害不变。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Dead Eye (E)</span> <!-- -->额外攻击距离从 75 / 150 / 225 / 300 降至 50 / 100 / 150 / 200。视野加成不变。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/1077/icon.webp" alt="JE" class="hero-balance-icon"/><h4 class="balance-hero-name">Jeraziah</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Protective Charm (W)</span> <!-- -->冷却时间从 24 秒增加到 30 秒，增益持续时间从 6 秒缩短为 5 秒。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/1701/icon.webp" alt="RA" class="hero-balance-icon"/><h4 class="balance-hero-name">Rampage</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text">基础生命值提高 120，护甲提高 1，魔法护甲提高 2。</span></div><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Stampede (Q)</span> <!-- -->冲锋期间现在获得 35% 闪避，冲锋速度为 900。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/2013/icon.webp" alt="TB" class="hero-balance-icon"/><h4 class="balance-hero-name">Thunderbringer</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Chain Lightning (Q)</span> <!-- -->每次弹射的搜索半径从 300 增加到 400，团战中闪电链的连锁稳定得多。</span></div></div></div></div><div class="fix-subsection"><h3>一直在误导你的技能提示</h3><p>长期以来，有几个技能在 Mid Wars 中的实际效果与 Forests of Caldavar 不同，但技能提示仍显示 Forests of Caldavar 的数值。现在这些提示已改为显示 Mid Wars 数值。</p><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/982/icon.webp" alt="GL" class="hero-balance-icon"/><h4 class="balance-hero-name">Glacius</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Tundra Blast (Q)</span> <!-- -->提示显示的伤害为 110 / 160 / 210 / 260。Mid Wars 中实际一直是 170 / 200 / 230 / 260，现在提示也如实显示了。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/2013/icon.webp" alt="TB" class="hero-balance-icon"/><h4 class="balance-hero-name">Thunderbringer</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Thunderstorm (R)</span> <!-- -->Mid Wars 的数值（持续 9 秒，4 / 5 / 6 次雷击，150 / 175 / 200 伤害）现已写入提示。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/532/icon.webp" alt="CH" class="hero-balance-icon"/><h4 class="balance-hero-name">Chipper</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Rocket Barrage (Q)</span> <!-- -->以前持有 Staff of the Master 时，提示会切换到一个完全没有 Mid Wars 数值的版本，因此显示的是 2000 码 7%，而火箭实际是 2250 码 4%。现在两个 Staff 提示都带有 Mid Wars 数值。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/618/icon.webp" alt="DS" class="hero-balance-icon"/><h4 class="balance-hero-name">Demented Shaman</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Unbreakable (E)</span> <!-- -->同样的问题，同样的修复：基础提示和 Staff 提示现在都标明 Mid Wars 的回复量。泰语提示的数值也曾跑偏，既不符合技能本身也不符合英文文本，现在已恢复一致。</span></div></div></div><div class="balance-hero"><div class="balance-hero-head"><img src="https://gamestorage.juvio.com/heroes/784/icon.webp" alt="FB" class="hero-balance-icon"/><h4 class="balance-hero-name">Flint Beastwood</h4></div><div class="balance-hero-changes"><div class="balance-change-row"><span class="balance-bullet"></span><span class="balance-change-text"><span class="change-lead">Dead Eye (E)</span> <!-- -->提示称 Mid Wars 中视野加成会随攻击距离一起降低。实际上只有攻击距离变了。</span></div></div></div><p style="margin-top:1rem"><strong>Icon of the Goddess</strong> 现在也会标明其在 Mid Wars 中每秒回复 7.5 点生命值。</p></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>英雄材质</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p>英雄材质上的反射、环境补光和边缘光现在会在阴影中变暗，而不再始终保持全亮，因此站在树林中的英雄不会再像被阳光照着一样发光。直射光保持不变。</p></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>美术与特效修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">对内容树进行了一次大规模排查，找出已停止加载的美术资源。损坏的资源引用从约<!-- --> <span class="num">1,500</span> 减少到<!-- --> <span class="num">49</span> ，剩下的也已加入防护机制，确保问题不会再次出现。</p><div class="fix-subsection"><h3>材质恢复使用正确贴图</h3><p>82 名英雄、播报员、物品、NPC、场景道具和商店展台中共有 194 个材质仍在请求重制前的贴图路径。其中 58 个绑定的通道已不复存在，导致它们渲染时缺失环境光遮蔽、队伍颜色或自发光效果。因此，许多悄然失去队伍颜色和发光效果的英雄现在已全部恢复。</p><p>找回了 27 张缺失的特效贴图，三个写好却从未发布的着色器也已回归： <strong>Predator Frostfield</strong> 的技能折射与<!-- --> <strong>Behemoth</strong> 的 Frostfield Twitch 冰霜效果此前都完全无法加载。</p></div><div class="fix-subsection"><h3>从未播放过的特效</h3><ul class="plain-list"><li><strong>Dark Lady</strong> 及其 <strong>Vampira</strong> 皮肤：攻击命中特效指向一个不存在的文件夹，因此从未显示过。现在两者都会播放各自的美术效果。</li><li><strong>Glacius</strong> 和 <strong>Tempest</strong>：它们的冰霜特效绑定的法线贴图指向一个从未存在的文件，现在已与标准冰霜材质保持一致。</li><li><strong>Legionnaire Divine</strong>：终极武器重新使用赋予其金色质感的着色器。</li><li><strong>Engineer Briar</strong>：水花飞溅特效恢复正常显示。</li><li><strong>防御塔、兵营与居所</strong>：两个阵营的死亡动画、残骸模型和命中音效均已恢复。</li><li><strong>Kongor</strong>, <strong>Phoenix</strong> 以及大象首领：尸体淡出、重生和命中美术均已修复。</li></ul></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>新外观内容</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="cosmetic-card"><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/firecracker.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="cosmetic-body"><h3>Firecracker<span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>125</span></h3><div style="font-size:0.85rem;color:#aaa;margin-bottom:0.5rem">动作</div><p>指定另一名英雄（或一块墓碑），在其脚下点燃一枚爆竹。<!-- --> <em>“Have a blast!”</em></p></div></div><div class="cosmetic-card"><div class="clip-stage"><video src="/hon-content/media/img/patch-0-12-4/rip-kill-effect.webm" autoPlay="" loop="" muted="" playsInline=""></video><div class="clip-progress" aria-hidden="true"><div class="clip-progress-fill"></div></div></div><div class="cosmetic-body"><h3>R.I.P.<span class="jade-price"><img src="/hon-content/media/img/jade-fc.png" alt="Jade" class="jade-icon"/>500</span></h3><div style="font-size:0.85rem;color:#aaa;margin-bottom:0.5rem">击杀特效</div><p>被你击杀的目标会在击杀四秒后被立上一块墓碑，并配有专属音效。</p></div></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>用户界面与体验优化</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><div class="fix-subsection"><h3>新玩家账号会被告知原因</h3><p>现在 <strong>Enter Queue</strong> 按钮上方会显示提示：新玩家账号只能选择所分配位置的英雄，完成 100 场比赛后即可解锁全部英雄，拥有 Veteran Status 则可提前解锁。当 Veteran Status 正在出售且你尚未拥有时，提示中会附带购买按钮，点击即可打开商店自带的确认对话框。</p><p>此前唯一的提示只有你名字旁的嫩芽图标，而其他玩家名字旁也会出现这个图标，所以大家只会把它当成名字装饰，而不是对你即将排队的比赛的限制。</p><p>当排队提示（封禁、分数差距过大或四人组队警告）需要显示空间时，该提示会自动让位。</p></div><div class="fix-subsection"><h3>装备失败不再毫无提示</h3><p>过去在商店中装备或卸下物品时，如果服务器拒绝了操作，界面上什么也不会发生。现在会弹出 <em>Could not equip</em> /<!-- --> <em>Could not unequip</em> 对话框，提示你重新打开商店后再试一次。</p><p>表情轮盘也不会再保留被服务器拒绝的槽位。被拒绝的放置操作会被回滚，轮盘不会再显示你并未装备的表情。</p></div></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>稳定性与崩溃修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了数量最多的致命崩溃，两周内报告超过 1,000 次。游戏模块排队的任务在模块卸载后仍可能被执行，并在下一帧立即出错。每局本地游戏、练习赛和录像结束时都会触发。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了小地图上的崩溃。界面线程和游戏线程会通过同一个共享临时缓冲区同时追踪游戏世界，任意一方都可能把缓冲区从另一方手里抽走。两周内报告 405 次。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了一系列语音聊天崩溃。音频混音器可能读取主线程已销毁的语音流，语音清理也可能在音频系统已关闭后执行。加入、离开、静音甚至只是说话都可能触发。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了客户端关闭或重启时的崩溃。启动失败或关闭后，聊天、匹配和语音回调仍在运行，背后却已没有客户端。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了关闭时由残留注册项比游戏模块存活更久导致的崩溃，包括 HTML 面板桥接和机器人脚本回调。两周内报告 216 次。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->修复了播报员音效系统中的崩溃，重新加载可能会让仍在使用的句柄指向空对象。</li><li><strong style="color:#57a6ff">[<!-- -->客户端<!-- -->]</strong> <!-- -->崩溃报告现在会附带你的账号、客户端当时所处的阶段以及版本号，加载时的崩溃不会再和网络故障混为一谈。</li><li><strong style="color:#ff5e57">[<!-- -->服务器<!-- -->]</strong> <!-- -->中止的比赛现在会连同未能连接的玩家一起记录，不必再在 27 台主机上手动翻日志来还原。</li></ul></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>Launcher 与更新</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><p class="feature-lead">修复了多种导致更新失败或永远无法完成的问题。如果你一直卡在反复下载同一个补丁，这次更新就能帮你解决。</p><ul class="plain-list"><li><strong>永远结束不了的更新。</strong> 更新程序会扫描安装目录来确定还缺哪些文件，但从未检查存放新渲染器运行时文件的文件夹。这些文件因此始终不被视为已安装，客户端完整应用补丁后又立刻提示下载同样的内容，而且没有任何报错。</li><li><strong>还没开始就中止的更新。</strong> 顶层文件是按内容而不是按文件名匹配的，因此两个字节完全相同的文件会指向同一个条目。第二个文件与第一个冲突，更新失败，所有已被替换的文件都变成了空文件。</li><li><strong>5 GB 的重复下载。</strong> 一次哈希库升级改变了我们自家工具对相同字节的计算结果，导致客户端无法识别磁盘上已有的内容，Launcher 也可能陷入自我更新的死循环。补丁协议现在使用固定版本的实现，已经发布出去的压缩包和清单文件仍能正常匹配。</li><li><strong>Visual C++ 运行库现已随客户端一同提供，</strong> 不再在你的电脑上进行检查。旧的检查机制可能卡在一种状态：必须先修复某个它无法访问的系统组件才允许更新，结果损坏的文件始终得不到替换，每次启动都会重复同样的问题。</li></ul></div></div></div></div><div class="patch-note-div w-100"><div class="patch-note-header"><h2>其他修复</h2></div><div class="patch-note-content"><div class="patch-note-entry"><div class="patch-note-entry-info"><ul class="plain-list"><li><strong>Force Casting From Current Position</strong> 不再对<!-- --> <strong>Ward of Sight</strong> 和 <strong>Ward of Revelation</strong> 生效。该选项会把超出施法距离的施法限制到最大距离并立即施放，对守卫来说就意味着插在你点击位置的旁边，而不是点击处。其他技能均不受影响。</li><li><strong>加载界面会显示实际所处的阶段。</strong> 在着色器预缓存期间，界面显示的只是字面上的 “loading”，而不是真正的阶段名称，并且每个资源都会在控制台刷出一条错误。</li><li><strong>物品商店的分类图标回来了。</strong> 旧版商店标签页中的所有分类以及标准标签页中的部分分类，都指向了不存在的图标路径，导致标签页一片空白。</li><li>隐藏状态（例如 Bottle 的补充、近战建筑的攻击范围标记）不再尝试绘制它们本就没有的状态图标， <strong>Kiss</strong> 表情的状态图标也恢复正常显示。</li></ul></div></div></div></div></div></div><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/patch-notes/0.12.4","pages":[403],"inline":{"gamedata:entities":{"heroes":{"Hero_Accursed":{"id":342,"name":"Hero_Accursed","translatedName":"Accursed","iconUrl":"https://gamestorage.juvio.com/heroes/342/icon.webp","primaryAttribute":0,"raw":{}},"Hero_Armadon":{"id":446,"name":"Hero_Armadon","translatedName":"Armadon","iconUrl":"https://gamestorage.juvio.com/heroes/446/icon.webp","primaryAttribute":0,"raw":{}},"Hero_Chipper":{"id":532,"name":"Hero_Chipper","translatedName":"The Chipper","iconUrl":"https://gamestorage.juvio.com/heroes/532/icon.webp","primaryAttribute":2,"raw":{}},"Hero_Defiler":{"id":599,"name":"Hero_Defiler","translatedName":"Defiler","iconUrl":"https://gamestorage.juvio.com/heroes/599/icon.webp","primaryAttribute":2,"raw":{}},"Hero_DementedShaman":{"id":618,"name":"Hero_DementedShaman","translatedName":"Demented Shaman","iconUrl":"https://gamestorage.juvio.com/heroes/618/icon.webp","primaryAttribute":2,"raw":{}},"Hero_Electrician":{"id":700,"name":"Hero_Electrician","translatedName":"Electrician","iconUrl":"https://gamestorage.juvio.com/heroes/700/icon.webp","primaryAttribute":0,"raw":{}},"Hero_Engineer":{"id":3588,"name":"Hero_Engineer","translatedName":"Engineer","iconUrl":"https://gamestorage.juvio.com/heroes/3588/icon.webp","primaryAttribute":1,"raw":{}},"Hero_FlintBeastwood":{"id":784,"name":"Hero_FlintBeastwood","translatedName":"Flint Beastwood","iconUrl":"https://gamestorage.juvio.com/heroes/784/icon.webp","primaryAttribute":1,"raw":{}},"Hero_Glacius":{"id":982,"name":"Hero_Glacius","translatedName":"Glacius","iconUrl":"https://gamestorage.juvio.com/heroes/982/icon.webp","primaryAttribute":2,"raw":{}},"Hero_Jeraziah":{"id":1077,"name":"Hero_Jeraziah","translatedName":"Jeraziah","iconUrl":"https://gamestorage.juvio.com/heroes/1077/icon.webp","primaryAttribute":0,"raw":{}},"Hero_NightHound":{"id":3159,"name":"Hero_NightHound","translatedName":"Night Hound","iconUrl":"https://gamestorage.juvio.com/heroes/3159/icon.webp","primaryAttribute":1,"raw":{}},"Hero_Rampage":{"id":1701,"name":"Hero_Rampage","translatedName":"Rampage","iconUrl":"https://gamestorage.juvio.com/heroes/1701/icon.webp","primaryAttribute":0,"raw":{}},"Hero_SirBenzington":{"id":1851,"name":"Hero_SirBenzington","translatedName":"Sir Benzington","iconUrl":"https://gamestorage.juvio.com/heroes/1851/icon.webp","primaryAttribute":1,"raw":{}},"Hero_Tarot":{"id":4043,"name":"Hero_Tarot","translatedName":"Tarot","iconUrl":"https://gamestorage.juvio.com/heroes/4043/icon.webp","primaryAttribute":1,"raw":{}},"Hero_Thunderbringer":{"id":2013,"name":"Hero_Thunderbringer","translatedName":"Thunderbringer","iconUrl":"https://gamestorage.juvio.com/heroes/2013/icon.webp","primaryAttribute":2,"raw":{}}},"abilities":{},"items":{}},"renderYear":2026},"files":{}}</script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3f3fcc50f924953a4d99f0325eb4452","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-11-28T02:55:28.678865+00:00",
+  "scope": "Actual content-bearing non-guide manifest routes only; actual body/attributes and used meta descriptions. Unused original HTML titles excluded.",
+  "actual_non_guide_routes_scanned": 460,
+  "baseline_unique_strings_including_original_titles": 10200,
+  "baseline_machine_strings": 310,
+  "unused_source_title_strings_excluded": 39,
+  "actual_machine_strings_reviewed_across_team": 271,
+  "assets_agent_manual_corrections": 120,
+  "assets_agent_correct_existing_machine_strings_retained": [
+    {
+      "en": "Toggleable",
+      "zh": "可切换",
+      "method": "machine",
+      "routes": [
+        "/learnatorium/heroes/devourer",
+        "/learnatorium/heroes/scout",
+        "/learnatorium/heroes/torturer"
+      ],
+      "body_used": true,
+      "meta_description_used": false,
+      "source_title_only": false
+    },
+    {
+      "en": "+1 per soul",
+      "zh": "每个灵魂+1",
+      "method": "machine",
+      "routes": [
+        "/learnatorium/mechanics/attack-speed"
+      ],
+      "body_used": true,
+      "meta_description_used": false,
+      "source_title_only": false
+    },
+    {
+      "en": "50 Magic Damage per second",
+      "zh": "50 魔法伤害每秒",
+      "method": "machine",
+      "routes": [
+        "/learnatorium/mechanics/aura"
+      ],
+      "body_used": true,
+      "meta_description_used": false,
+      "source_title_only": false
+    },
+    {
+      "en": "0.4 seconds per bounce",
+      "zh": "每弹跳0.4秒",
+      "method": "machine",
+      "routes": [
+        "/learnatorium/mechanics/invulnerability"
+      ],
+      "body_used": true,
+      "meta_description_used": false,
+      "source_title_only": false
+    },
+    {
+      "en": "25/50/75/100 per second",
+      "zh": "25/50/75/100每秒钟",
+      "method": "machine",
+      "routes": [
+        "/learnatorium/mechanics/mana"
+      ],
+      "body_used": true,
+      "meta_description_used": false,
+      "source_title_only": false
+    }
+  ],
+  "effective_translation_mismatches": [],
+  "numeric_differences": [],
+  "other_owners": {
+    "indices_164_to_309": "content/overrides-final-polish-inventory.json",
+    "original_chinese_glossary_collisions": "content/overrides-final-polish-root.json"
+  },
+  "opaque_source_codes_preserved": [
+    {
+      "en": "muc",
+      "zh": "MUC",
+      "reason": "Original hero-category code lacks an expanded definition in cached source; preserved rather than keeping the unrelated machine translation."
+    }
+  ],
+  "notes": [
+    "The one Mid Wars occurrence in the long-guide dictionary was unified to 中路大乱斗.",
+    "The source already contains abbreviated meta descriptions ending in an ellipsis; the Chinese snippets preserve that abbreviated scope."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-28T02:51:35.773169+00:00",
+  "guide_files": 2591,
+  "rendered_guides": 2591,
+  "human_translation_entries": 68,
+  "memory_languages": {
+    "ru": 26,
+    "es": 10,
+    "th": 23,
+    "pt": 5,
+    "en": 1,
+    "sv": 3
+  },
+  "classified_foreign_unique_strings": 68,
+  "classified_languages": {
+    "ru": 26,
+    "th": 23,
+    "es": 10,
+    "pt": 6,
+    "sv": 3
+  },
+  "remaining_classified_foreign_strings": [],
+  "effective_translation_mismatches": [],
+  "numeric_differences": [],
+  "foreign_models_downloaded": [],
+  "foreign_models_used": [],
+  "notes": [
+    "All meaningful detected foreign prose was translated manually; ambiguous short labels and romanized titles were reviewed in the separate short-text dictionaries.",
+    "Language detection scores are heuristic signals rather than calibrated probabilities."
+  ],
+  "accepted_priority_results": [
+    {
+      "en": "PREDATOR VS ЧУЖОЙ",
+      "expected": "掠食者对决异形",
+      "actual": "掠食者大战异形",
+      "reason": "The dedicated manual guide-title dictionary has priority; both Chinese translations express Predator versus Alien."
+    },
+    {
+      "en": "อีอี",
+      "expected": "咿咿",
+      "actual": "อีอี",
+      "reason": "The title is also an exact author nickname. The builder preserves the original identity rather than replacing it with phonetic Chinese."
+    },
+    {
+      "en": "คนโหดเขาเล่นกัน",
+      "expected": "高手都这么玩",
+      "actual": "狠人们都在玩",
+      "reason": "The dedicated manual guide-title dictionary has priority; both Chinese translations retain the meaning of strong players using this build."
+    }
+  ]
+}

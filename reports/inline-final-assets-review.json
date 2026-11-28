@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-11-28T03:01:10.233709+00:00",
+  "frozen_source": "../hon-research/inline-final-terms.json",
+  "ids": [
+    127,
+    253
+  ],
+  "assigned": 127,
+  "written": 127,
+  "missing": [],
+  "retained_source_tokens": [
+    {
+      "en": "Chaca",
+      "zh": "Chaca"
+    },
+    {
+      "en": "Cookie",
+      "zh": "Cookie"
+    },
+    {
+      "en": "EHP",
+      "zh": "EHP"
+    },
+    {
+      "en": "Esc",
+      "zh": "Esc"
+    },
+    {
+      "en": "II",
+      "zh": "II"
+    },
+    {
+      "en": "III",
+      "zh": "III"
+    }
+  ],
+  "compound_phrase_note": "Ball is one frozen token of Ball & Chain; root was asked to prioritize the complete skill phrase Ball & Chain → 链球 before token replacement.",
+  "consistency_notes": [
+    "Frostfield cosmetic prefixes use 霜原, matching existing skin translations.",
+    "Arasunia, Coeurl and Disciples of the Way reuse the existing lore or guide names 阿拉苏尼亚, 科尔兽 and 道之门徒."
+  ]
+}
