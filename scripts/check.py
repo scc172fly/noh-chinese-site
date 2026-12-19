@@ -68,6 +68,14 @@ def main():
         tree=html.fromstring(page.read_bytes())
         route=tree.xpath('string(//body/@data-route)')
         if route=='/':
+            styles=''.join(tree.xpath('//head/style/text()'))
+            if '.video-hero' not in styles or tree.xpath('//head/link[@rel="stylesheet"]'):
+                failures.append({'error':'homepage trailer styles must be available at first paint'})
+            for url in set(re.findall(r"""url\(["']?([^"')]+)""",styles)):
+                if url.startswith('data:'):continue
+                if not url.startswith('assets/') or not (DIST/url).is_file():
+                    failures.append({'error':'missing inline homepage style asset','url':url})
+                assets+=1
             videos=tree.xpath('//video[@muted and @playsinline and @loop]')
             if len(tree.xpath('//video[@autoplay and @preload="auto"]'))!=1 or len(tree.xpath('//video[@data-preview and not(@autoplay) and @preload="none"]'))!=2:
                 failures.append({'error':'only the homepage trailer should load on startup'})

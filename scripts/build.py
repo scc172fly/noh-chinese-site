@@ -1,4 +1,4 @@
-"""Build the fully static Chinese snapshot. Requires Python 3.10+ and lxml.
+"""Build the fully static Chinese snapshot. Requires Python 3.10+ and the packages in requirements.txt.
 
 No original React bundle, tracker, authentication form or live API is shipped.
 All URLs are relative, including under GitHub project Pages subdirectories.
@@ -150,10 +150,15 @@ class Builder:
 
     def shell(self,body,title,page,route,source_url=None,summary=''):
         page_date=(self.records.get(route,{}).get('fetched_at') or DATE)[:10]
-        css=[]
-        for original in ['/assets/bootstrap.min-CcYoYf_H.css','/assets/style-UGNptk7S.css']:
-            css.append(f'<link rel="stylesheet" href="{esc(self.asset(original,page))}">')
-        css.append(f'<link rel="stylesheet" href="{relative(DIST/"assets/site.css",page)}">')
+        styles=['/assets/bootstrap.min-CcYoYf_H.css','/assets/style-UGNptk7S.css']
+        if route=='/':
+            # Keep the trailer independent of render-blocking stylesheet requests.
+            from home_css import home_styles
+            paths=[ROOT/self.assets[ORIGIN+url]['source_path'] for url in styles]
+            css=['<style>',home_styles(body+self.header(page,route),paths,ROOT/'content/site.css'),'</style>']
+        else:
+            css=[f'<link rel="stylesheet" href="{esc(self.asset(url,page))}">' for url in styles]
+            css.append(f'<link rel="stylesheet" href="{relative(DIST/"assets/site.css",page)}">')
         footer=f'''<footer class="zh-footer"><div class="zh-footer-inner"><div><strong>HoN 重生 · 中文资料站</strong><p>非官方中文翻译快照 · {page_date}。游戏名称、原文和美术素材归原权利人所有。</p><p>Heroes of Newerth © Garena Online · 原站运营：Kongor Studios</p><a href="{href('/about-translation',page)}">译名与翻译说明</a><a href="{href('/site-map',page)}">全站目录</a><a href="https://heroesofnewerth.com/zh-hans/" target="_blank" rel="noopener noreferrer">官方网站</a></div></div></footer>'''
         source=f'<a href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">查看官方原页</a>' if source_url else f'<a href="{href("/about-translation",page)}">查看汉化说明</a>'
         # The homepage has no search input. Keep its first requests for the trailer.
