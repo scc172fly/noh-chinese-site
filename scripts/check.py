@@ -2,13 +2,14 @@
 from __future__ import annotations
 import collections, json, re, sys
 from pathlib import Path
-from urllib.parse import urlsplit, unquote
+from urllib.parse import urlsplit, unquote, urljoin
 from lxml import html
-from content import ROOT, load_json, save_json, normalized, route_of
+from content import ROOT, ORIGIN, load_json, save_json, normalized, route_of
 from translate import numeric_signature, glossary, replace_terms
 
 DIST=ROOT/'dist'
 STAT_PAGE=re.compile(r'/learnatorium/(?:heroes|bosses|mobs)/[^/]+')
+ITEM_PAGE=re.compile(r'/learnatorium/items(?:/[^/]+)?')
 MONTHS=dict(zip('January February March April May June July August September October November December'.split(),range(1,13)))
 
 def values(text):
@@ -36,15 +37,37 @@ def check_stat_help(tree,route,failures):
         failures.append({'route':route,'error':'missing or invalid stat tooltip','stat':normalized(label.text_content())})
     return len(labels)
 
+def item_snapshot(tree,asset_map=None):
+    # Compare prices and icon identities in order, including repeated components.
+    areas=tree.xpath('//*[@id="items-grid" or @class="item-detail-view"]')
+    if len(areas)!=1:return None
+    area=areas[0]
+    images=area.xpath('.//img/@src')
+    if asset_map is not None:
+        images=[asset_map.get(urljoin(ORIGIN,url),{}).get('local_path','') for url in images]
+    costs=area.find_class('item-detail-cost')+area.find_class('wiki-item-cost')
+    return {
+        'images':[url.rsplit('/',1)[-1] for url in images],
+        'prices':[numeric_signature(n.text_content()) for n in costs],
+        'icons':collections.Counter(c for classes in area.xpath('.//@class') for c in classes.split()
+                                    if c.startswith('bi-') or c=='fa-coins'),
+    }
+
 def main():
     failures=[];links=0;assets=0;external=set();numbers={};missing_imgs=set();runtime_scripts=set();terms=glossary();number_names=set()
     lexical={x['en']:x for p in ('guide-numeric-lexical-review.json','numeric-lexical-review.json','accuracy-numeric-semantic-review.json') for x in load_json(ROOT/'reports'/p,[])}
     lexical_used={};rendered_videos=collections.Counter();rendered_stats={}
+    rendered_items={};asset_map=load_json(ROOT/'reports/asset-manifest.json')['assets']
+    for filename in ('fa-solid-900.woff2','fontawesome-LICENSE.txt'):
+        target=DIST/'assets'/filename
+        if not target.is_file() or target.read_bytes()!=(ROOT/'content'/filename).read_bytes():
+            failures.append({'error':'missing or incorrect coin font asset','file':filename})
     pages=sorted(DIST.rglob('*.html'))
     for page in pages:
         tree=html.fromstring(page.read_bytes())
         route=tree.xpath('string(//body/@data-route)')
         if STAT_PAGE.fullmatch(route):rendered_stats[route]=check_stat_help(tree,route,failures)
+        if ITEM_PAGE.fullmatch(route):rendered_items[route]=item_snapshot(tree)
         for trigger in tree.xpath('//*[@data-youtube-id]'):
             video_id=trigger.get('data-youtube-id')
             rendered_videos[(route,video_id)]+=1
@@ -85,7 +108,7 @@ def main():
                 if len(entry['pages'])<3:entry['pages'].append(str(page.relative_to(DIST)))
     # Compare output against original facade thumbnails, not the generated
     # manifest: this catches accidentally converting a player back to a link.
-    source_videos=collections.Counter();source_heroes=set()
+    source_videos=collections.Counter();source_heroes=set();source_items=set()
     source_records={r['route']:r for r in load_json(ROOT/'reports/crawl-manifest.json').get('pages',[]) if r.get('status')==200 and r.get('content_available',True)}
     for route,record in source_records.items():
         path=ROOT/record.get('file','')
@@ -94,6 +117,13 @@ def main():
         if route=='/learnatorium/heroes':
             source_heroes={route_of(url) for url in html.fromstring(raw).xpath('//*[@id="heroes-grid"]/a/@href')}
             source_heroes.discard(None)
+        if ITEM_PAGE.fullmatch(route):
+            original=html.fromstring(raw)
+            if route=='/learnatorium/items':
+                source_items={route_of(url) for url in original.xpath('//*[@id="items-grid"]/a/@href')}
+            expected=item_snapshot(original,asset_map)
+            if not expected or rendered_items.get(route)!=expected:
+                failures.append({'route':route,'error':'item image, price or icon mismatch'})
         if STAT_PAGE.fullmatch(route):
             expected=raw.count('fa-circle-info')
             if rendered_stats.get(route,0)!=expected:
@@ -120,8 +150,9 @@ def main():
         failures.append({'error':'incomplete source hero list','minimum':112,'actual':len(source_heroes)})
     if heroes!=source_heroes:
         failures.append({'error':'hero coverage mismatch','missing':sorted(source_heroes-heroes),'unexpected':sorted(heroes-source_heroes)})
-    if counts['items']!=196:
-        failures.append({'error':'coverage mismatch','kind':'items','expected':196,'actual':counts['items']})
+    items={r for r in byroute if r.startswith('/learnatorium/items/')}
+    if len(source_items)<196 or items!=source_items:
+        failures.append({'error':'item coverage mismatch','minimum':196,'actual':len(items),'missing':sorted(source_items-items),'unexpected':sorted(items-source_items)})
     report={'html_pages':len(pages),'indexed_pages':len(records),'internal_links_checked':links,'local_assets_checked':assets,'runtime_scripts':sorted(runtime_scripts),'core_detail_counts':counts,'structural_errors':failures,'numeric_mismatches':list(numbers.values()),'reviewed_number_name_translations':sorted(number_names),'reviewed_numeric_lexical_exceptions':list(lexical_used.values()),'external_url_count':len(external),'video_coverage':video_check}
     save_json(ROOT/'reports/validation.json',report)
     save_json(ROOT/'reports/numeric-final-review.json',list(numbers.values()))

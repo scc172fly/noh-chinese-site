@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-12-19T06:07:16+00:00",
+  "compared_to": "481bf0a",
+  "official_catalog": "https://heroesofnewerth.com/zh-hans/learnatorium/items",
+  "official_sitemap": "https://heroesofnewerth.com/sitemap-items.xml",
+  "official_data": "https://heroesofnewerth.com/assets/gamedata-fd402de4803b.json",
+  "official_data_sha256": "fd402de4803b085e2d2f097a9972cfe63d465e7335aaddd6d5b4cb1ac0f9085f",
+  "catalog": {
+    "entries": 196,
+    "new": [],
+    "removed": [],
+    "priced": 175,
+    "tier_badges": 20,
+    "cost_changes": 0,
+    "icon_url_changes": 0
+  },
+  "detail_pages": {
+    "matched": 196,
+    "changed": [],
+    "compared": "Complete item-detail-view HTML after source_tree cleanup, including stats, effects, recipes, prices and upgrades.",
+    "sha256_of_sorted_slug_to_content_hash": "c5d7db4343e5cfc3adc1ea1699f4199d3248bf94bc5050c93976125d0e3104e8"
+  },
+  "item_data": {
+    "records": 210,
+    "structured_changes": 0,
+    "category_changes": 0,
+    "description_updates": [
+      {
+        "key": "Item_ShamansHeaddress_description_simple",
+        "before": "8 Health/s",
+        "after": "5 Health/s",
+        "source": "https://heroesofnewerth.com/zh-hans/learnatorium/items/shamans-headdress",
+        "detail_already_correct": true
+      }
+    ]
+  },
+  "image_file_sha256_checks": {
+    "listed_items": 196,
+    "canonical_image_files": 202,
+    "listed_images_verified": 196,
+    "other_images_verified": 6,
+    "changed_images": 0,
+    "references": {
+      "thumbnail": 196,
+      "main_icon": 196,
+      "linked_item": 468,
+      "recipe_icon": 82
+    },
+    "total_references": 942,
+    "verified_urls": 392,
+    "error_count": 0
+  },
+  "recipe_overlay": {
+    "https://heroesofnewerth.com/hon-content/media/img/scroll_overlay.png": {
+      "references": 82,
+      "sha256": "9c341a348f35f3a6e9e3fb462b0f4c1c5d79471e86e1bc09174372bb40e1dc3a",
+      "match": true
+    }
+  },
+  "browser_checks": {
+    "environment": "Local static build in Edge, one viewport per detail page, widths 390, 768, 1120 and 1280.",
+    "detail_pages": {
+      "count": 196,
+      "icons": 583,
+      "images": 828,
+      "coins": 175,
+      "errors": []
+    },
+    "catalog_images": 196,
+    "catalog_coins": 175,
+    "catalog_tier_badges": 20,
+    "checked_search_and_back_link": true
+  },
+  "coin_font": {
+    "asset": "content/fa-solid-900.woff2",
+    "source": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/webfonts/fa-solid-900.woff2",
+    "sha256": "bdd7887ef769948024a5cc37a018f19da6a9b355b4a09973836115e0d31ead55",
+    "license": "content/fontawesome-LICENSE.txt"
+  }
+}

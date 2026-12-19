@@ -22,7 +22,6 @@ ICONS={
  'fa-trophy':'<path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v4a4 4 0 0 0 4 4M17 5h4v4a4 4 0 0 1-4 4M12 15v6M7 22h10"/>',
  'fa-shield-halved':'<path d="m12 2 9 4-1 9-8 7-8-7-1-9 9-4Z"/><path d="M12 2v20"/>',
  'fa-circle-info':'<path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 0a12 12 0 1 0 0 24 12 12 0 1 0 0-24Zm0 5.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4ZM9 10.5h4.5V16H15v2H9v-2h1.5v-3.5H9Z"/>',
- 'fa-coins':'<ellipse cx="12" cy="6" rx="9" ry="4"/><path d="M3 6v6c0 5 18 5 18 0V6M3 12v6c0 5 18 5 18 0v-6"/>',
  'fa-thumbtack':'<path d="m9 3 6 0 0 5 4 4v2H5v-2l4-4V3ZM12 14v8"/>',
  'fa-star':'<path d="m12 2 3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7Z"/>',
  'fa-heart':'<path d="M12 21 3 12C-2 4 8-1 12 6c4-7 14-2 9 6l-9 9Z"/>',
@@ -289,7 +288,11 @@ class Builder:
             text=normalized(button.text_content())
             original=' '.join(button.xpath('.//*[@data-en]/@data-en')) or text
             if original.startswith('Back to') or text.startswith('返回'):
-                target='/'.join(route.split('/')[:-1]) or '/';a=html.Element('a',href=href(target if target in self.routes else '/',page));a.set('class',button.get('class',''));a.text=text;button.getparent().replace(button,a)
+                target='/'.join(route.split('/')[:-1]) or '/'
+                # Preserve the original back arrow and bilingual label.
+                button.tag='a'
+                button.attrib.pop('type',None)
+                button.set('href',href(target if target in self.routes else '/',page))
             elif text=='浏览市场' or original in ('Browse Market','Browse Marketplace'):
                 a=html.Element('a',href=href('/marketplace',page));a.set('class',button.get('class',''));a.text='浏览官方市场';button.getparent().replace(button,a)
             elif button.get('data-bs-target') and button.get('data-bs-toggle')=='collapse':
@@ -500,7 +503,8 @@ class Builder:
         DIST.mkdir(exist_ok=True);(DIST/'assets').mkdir(exist_ok=True)
         for p in (ROOT/'source/assets').glob('*'):
             if p.is_file():shutil.copy2(p,DIST/'assets'/p.name)
-        for name in ('site.css','site.js'):shutil.copy2(ROOT/'content'/name,DIST/'assets'/name)
+        for name in ('site.css','site.js','fa-solid-900.woff2','fontawesome-LICENSE.txt'):
+            shutil.copy2(ROOT/'content'/name,DIST/'assets'/name)
         blank=[]
         for route,record in sorted(self.records.items()):
             if route in self.bridges:continue
@@ -525,7 +529,7 @@ class Builder:
 
     def build_about(self,blank):
         page=path_for('/about-translation')
-        counts=collections.Counter(x['kind'] for x in self.report if x.get('kind'))
+        items=sum(bool(re.fullmatch(r'/learnatorium/items/[^/]+',x['route'])) for x in self.report)
         guides=sum(bool(re.fullmatch(r'/guides/[0-9a-f-]{36}',x['route'])) for x in self.report)
         fixes=load_json(ROOT/'reports/source-corrections.json',[])
         issues=load_json(ROOT/'reports/source-discrepancies.json',[])+load_json(ROOT/'reports/item-source-discrepancies.json',[])+load_json(ROOT/'reports/guide-source-discrepancies.json',[])+load_json(ROOT/'reports/translation-accuracy-source-issues.json',[])
@@ -533,14 +537,16 @@ class Builder:
         fix_html=''.join(f'<li>{esc(x["reason"])} <a href="{esc(x["source_url"])}" target="_blank" rel="noopener noreferrer">核对原页</a></li>' for x in fixes)
         body=f'''<section class="zh-panel"><h1>中文站与翻译说明</h1>
 <p>本站是 Heroes of Newerth（超神英雄）重生官网公开资料的非官方中文快照。基础资料采集于 {DATE}。2026-12-19 补充了英雄属性说明、阿特西娅的资料和攻略，并更新了熔岩巨人的终极技能说明。保留原站主要布局、图片、数值与来源链接，供中文玩家阅读和对照。</p>
-<h2>翻译范围与译名</h2><p>学习中心的 {len(self.hero_roles)} 位英雄、196 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则和 34 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
+<h2>翻译范围与译名</h2><p>学习中心的 {len(self.hero_roles)} 位英雄、{items} 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则和 34 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
 <p>英雄、物品和技能采用统一中文译名，保留英文别名用于检索；这些译名不宣称等同于历史国服官方译名。玩家昵称、品牌名、按键、代码和网址按用途保留原样。</p>
 <p>本版已按全站译文清单逐项对照核验，范围包括英雄、技能、物品、机制、地图与单位资料、更新公告、攻略正文与标题，以及界面和文本属性。经上下文确认的译错已修订，原文自身的冲突、旧版信息和含义不明的简称单列记录。这是 AI 辅助对照审校，不是官方中文术语认证，也不等同于逐项游戏客户端实测。右上角“中英对照”可切换原文，也可打开官方原页核实。</p>
 <h2>数值与资料版本</h2><p>资料对应采集时的公开站点。原文缺失、占位符和矛盾之处保留核对记录，不能据此推定其他版本的实际数值。玩家攻略可能描述旧版本，作者署名、攻略版本、日期和已提供的加点顺序保持原始信息。</p>
+<p>2026-12-19 已逐项复核官网物品目录及详情页的图标、售价、属性、合成材料和升级路径。内容未变的页面保留首次采集日期。</p>
 <details class="zh-source-issues"><summary>查看原站资料差异与校订记录</summary><h3>目录摘要校订</h3><p>以下摘要依据同站详情修正，原始英文仍可切换查看。</p><ul>{fix_html}</ul><h3>尚未裁定的来源差异</h3><ul>{issue_html}</ul></details>
 <h2>玩家攻略与实时服务</h2><p>本地攻略来源于采集时公开列表可见的条目。公开目录是一个时间点的快照，不代表持续变化的完整投稿数据库，也不含隐藏、删除或需要登录才能访问的内容。投票、收藏、编辑和投稿请使用官方原页。</p>
 <p>登录、注册、购买、兑换、举报与客服由官方系统处理。站内相关入口会明确跳转至官网。</p>
 <h2>素材来源</h2><p>游戏文字和美术素材来自 heroesofnewerth.com 及其公开资源服务。Heroes of Newerth、HoN 与相关标识归原权利人所有，原站运营为 Kongor Studios。图片和影片内嵌文字、影片语音未重新制作。</p>
+<p>金币图标使用 Font Awesome Free 7.1.0 字体，版权归 Fonticons, Inc. 所有，遵循 <a href="{relative(DIST/'assets/fontawesome-LICENSE.txt',page)}">SIL Open Font License 1.1</a>。</p>
 <h2>浏览与部署</h2><p>页面、搜索和筛选在静态文件中运行，支持 GitHub Pages 仓库子路径。主要图片、字体和样式已随站点保存；原始视频及实时服务使用官方外链。部署只需发布工程中的 dist 目录。</p>
 <a class="zh-button" href="{href('/learnatorium/heroes',page)}">开始浏览英雄</a></section>'''
         self.write('/about-translation',self.shell(body,'中文站与翻译说明',page,'/about-translation'))
