@@ -29,7 +29,7 @@ def main():
     dictionary_rows='\n'.join(f'| `{name}` | {count:,} |' for name,count in dictionaries.items())
     report=f'''# HoN 重生中文资料站：翻译与交付报告
 
-基础快照采集于 {build.get('snapshot_date','2026-11-28')}。2026-12-19 对照[官网英雄目录](https://heroesofnewerth.com/zh-hans/learnatorium/heroes)补充阿特西娅和 13 篇攻略，更新熔岩巨人的终极技能说明，并恢复属性提示。各资料页标明其来源采集日期。
+基础快照采集于 {build.get('snapshot_date','2026-11-28')}。2026-12-19 对照[官网英雄目录](https://heroesofnewerth.com/zh-hans/learnatorium/heroes)补充阿特西娅和 13 篇攻略，更新熔岩巨人的终极技能说明，并恢复属性提示。同步至 0.13.7，补充公平游戏与反作弊说明及 135 篇攻略，保留 122 篇历史攻略。各资料页标明其来源采集日期。
 
 ## 交付结果
 
@@ -77,7 +77,7 @@ def main():
 - GitHub Actions 工作流直接发布已构建的 `dist/`，不会在部署时抓取官网或重新翻译。
 - 已提供404页面、来源说明与官方服务入口。
 
-恢复了原站 {videos.get('page_count',0)} 个页面中的 {videos.get('video_count',0)} 个视频封面及点击播放功能。使用 HTTP(S) 访问时点击封面加载 YouTube 播放器；直接打开本地 HTML 时点击封面前往原视频，并有明确提示。视频仍由 YouTube 在线提供，需要联网，不包含离线视频文件。本地直接双击 `dist/index.html` 即可阅读和打开原视频链接，无需安装预览环境或启动服务。\n\nGitHub部署步骤及修改翻译的方法见 `README.md`。本次交付没有创建GitHub仓库，也没有进行公开发布。
+恢复了原站 {videos.get('page_count',0)} 个页面中的 {videos.get('video_count',0)} 个视频封面及点击播放功能。使用 HTTP(S) 访问时点击封面加载 YouTube 播放器；直接打开本地 HTML 时点击封面前往原视频，并有明确提示。这些视频由 YouTube 在线提供。首页另有 9 段本地视频，更新公告的 53 段 WebM 演示由官网在线提供。本地直接双击 `dist/index.html` 即可阅读和打开原视频链接，无需安装预览环境或启动服务。\n\nGitHub部署步骤及修改翻译的方法见 `README.md`。
 
 ## 核验结果
 
@@ -107,7 +107,7 @@ def main():
 
 相关文件：`source-discrepancies.json`、`item-source-discrepancies.json` 及 `guide-source-discrepancies.json`（若有）。
 
-登录、注册、交易、兑换、举报、客服、投稿、攻略投票/收藏和实时账号资料由官网处理，本地仅提供明确入口。隐藏、已删除或需要登录的攻略不纳入公开采集。图片与影片中的内嵌文字、影片语音没有重新制作；原始视频保持官方外链。
+登录、注册、交易、兑换、举报、客服、投稿、攻略投票/收藏和实时账号资料由官网处理，本地仅提供明确入口。仅采集公开攻略，其中 1 篇复查返回 404，保留原有快照并标注历史状态。图片与影片中的内嵌文字、影片语音没有重新制作；首页的 9 段背景与演示视频随站点提供，其余视频使用官方外链。
 
 ## 素材与权利
 

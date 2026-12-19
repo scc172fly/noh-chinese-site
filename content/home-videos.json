@@ -1,0 +1,15 @@
+{
+  "trailer": "hon_announcement_trailer",
+  "roles": {
+    "carry": "hon-chronos",
+    "mid": "hon-pyromancer",
+    "hard-support": "hon-voodoo-jester",
+    "soft-support": "hon-behemoth",
+    "offlane": "hon-jereziah",
+    "jungle": "hon-legionnaire"
+  },
+  "bosses": {
+    "phoenix": "hon-phoenix-merged",
+    "kongor": "hon-kongor-merged"
+  }
+}

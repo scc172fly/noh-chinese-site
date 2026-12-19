@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <!-- Required for the push service worker; the site is not an installable PWA. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>公平游戏与反作弊 | Heroes of Newerth</title>
+    <meta name="description" content="Heroes of Newerth 使用自主研发的反作弊系统 Truesight。了解它在你玩游戏时做什么、绝不触碰什么，以及有所发现时会发生什么。" data-seo />
+    <meta property="og:site_name" content="Heroes of Newerth" data-seo />
+    <meta property="og:type" content="website" data-seo />
+    <meta property="og:locale" content="zh_CN" data-seo />
+    <meta property="og:title" content="公平游戏与反作弊 | Heroes of Newerth" data-seo />
+    <meta property="og:description" content="Heroes of Newerth 使用自主研发的反作弊系统 Truesight。了解它在你玩游戏时做什么、绝不触碰什么，以及有所发现时会发生什么。" data-seo />
+    <meta property="og:image" content="https://heroesofnewerth.com/hon-content/media/img/og-hon-reborn.jpg" data-seo />
+    <meta property="og:image:alt" content="Heroes of Newerth 凤凰标志" data-seo />
+    <meta name="twitter:card" content="summary_large_image" data-seo />
+    <link rel="alternate" type="application/rss+xml" title="Heroes of Newerth patch notes" href="https://heroesofnewerth.com/patch-notes/feed.xml" data-seo />
+    <meta property="og:image:width" content="1200" data-seo />
+    <meta property="og:image:height" content="630" data-seo />
+    <link rel="canonical" href="https://heroesofnewerth.com/zh-hans/fair-play" data-seo />
+    <meta property="og:url" content="https://heroesofnewerth.com/zh-hans/fair-play" data-seo />
+    <meta name="robots" content="max-image-preview:large" data-seo />
+    <link rel="alternate" hreflang="en" href="https://heroesofnewerth.com/fair-play" data-seo />
+    <link rel="alternate" hreflang="th" href="https://heroesofnewerth.com/th/fair-play" data-seo />
+    <link rel="alternate" hreflang="tl" href="https://heroesofnewerth.com/fil/fair-play" data-seo />
+    <link rel="alternate" hreflang="id" href="https://heroesofnewerth.com/id/fair-play" data-seo />
+    <link rel="alternate" hreflang="ms" href="https://heroesofnewerth.com/ms/fair-play" data-seo />
+    <link rel="alternate" hreflang="vi" href="https://heroesofnewerth.com/vi/fair-play" data-seo />
+    <link rel="alternate" hreflang="my" href="https://heroesofnewerth.com/my/fair-play" data-seo />
+    <link rel="alternate" hreflang="lo" href="https://heroesofnewerth.com/lo/fair-play" data-seo />
+    <link rel="alternate" hreflang="km" href="https://heroesofnewerth.com/km/fair-play" data-seo />
+    <link rel="alternate" hreflang="ko" href="https://heroesofnewerth.com/ko/fair-play" data-seo />
+    <link rel="alternate" hreflang="zh-Hans" href="https://heroesofnewerth.com/zh-hans/fair-play" data-seo />
+    <link rel="alternate" hreflang="zh-Hant" href="https://heroesofnewerth.com/zh-hant/fair-play" data-seo />
+    <link rel="alternate" hreflang="ja" href="https://heroesofnewerth.com/ja/fair-play" data-seo />
+    <link rel="alternate" hreflang="ru" href="https://heroesofnewerth.com/ru/fair-play" data-seo />
+    <link rel="alternate" hreflang="uk" href="https://heroesofnewerth.com/uk/fair-play" data-seo />
+    <link rel="alternate" hreflang="es" href="https://heroesofnewerth.com/es/fair-play" data-seo />
+    <link rel="alternate" hreflang="pt-BR" href="https://heroesofnewerth.com/pt-br/fair-play" data-seo />
+    <link rel="alternate" hreflang="de" href="https://heroesofnewerth.com/de/fair-play" data-seo />
+    <link rel="alternate" hreflang="tr" href="https://heroesofnewerth.com/tr/fair-play" data-seo />
+    <link rel="alternate" hreflang="fr" href="https://heroesofnewerth.com/fr/fair-play" data-seo />
+    <link rel="alternate" hreflang="pl" href="https://heroesofnewerth.com/pl/fair-play" data-seo />
+    <link rel="alternate" hreflang="el" href="https://heroesofnewerth.com/el/fair-play" data-seo />
+    <link rel="alternate" hreflang="sv" href="https://heroesofnewerth.com/sv/fair-play" data-seo />
+    <link rel="alternate" hreflang="fi" href="https://heroesofnewerth.com/fi/fair-play" data-seo />
+    <link rel="alternate" hreflang="da" href="https://heroesofnewerth.com/da/fair-play" data-seo />
+    <link rel="alternate" hreflang="no" href="https://heroesofnewerth.com/no/fair-play" data-seo />
+    <link rel="alternate" hreflang="nl" href="https://heroesofnewerth.com/nl/fair-play" data-seo />
+    <link rel="alternate" hreflang="x-default" href="https://heroesofnewerth.com/fair-play" data-seo />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-_QFOMcbi.js" />
+    <link rel="modulepreload" crossorigin href="/assets/zh-Hans-CTMB3IRh.js" />
+    <link rel="stylesheet" href="/assets/bootstrap.min-CcYoYf_H.css" media="all">
+    <!-- FontAwesome Pro Kit -->
+    <script src="https://kit.fontawesome.com/2848a55d1c.js" crossorigin="anonymous" async></script>
+
+    <!-- The verification link carries the account id and a live one-time code in its query,
+         and the tags below report the page URL as they load. Both values are moved into session
+         storage first (the landing page reads them from there: src/utils/verifyEmailLink.ts)
+         and the URL is rewritten without them before any tag runs. Kept ahead of every other
+         script on purpose. -->
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?verify-email$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('id') && !params.has('otp')) return;
+        try {
+          sessionStorage.setItem('hon_verify_email_link', JSON.stringify({ id: params.get('id'), otp: params.get('otp') }));
+        } catch (e) {
+          return;
+        }
+        params.delete('id');
+        params.delete('otp');
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!/^\/(?:(?:th|fil|id|ms|vi|my|lo|km|ko|zh-hans|zh-hant|ja|ru|uk|es|pt-br|de|tr|fr|pl|el|sv|fi|da|no|nl)\/)?account\/twitch$/.test(location.pathname) || !location.search) return;
+        var params = new URLSearchParams(location.search);
+        if (!params.has('code') && !params.has('state') && !params.has('error')) return;
+        try {
+          sessionStorage.setItem('hon_twitch_callback', JSON.stringify({ code: params.get('code'), state: params.get('state'), error: params.get('error') }));
+        } catch (e) {
+          return;
+        }
+        ['code', 'state', 'scope', 'error', 'error_description'].forEach(function (name) { params.delete(name); });
+        var rest = params.toString();
+        history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+      })();
+    </script>
+    <!-- The page being replaced must not boot the app (it would run one-time callbacks twice), and the
+         visitor's real referrer is handed to the next page, which would otherwise see this site as it. -->
+    <script>
+      (function () {
+        if (/bot|crawl|spider|slurp|google|lighthouse|headless|prerender|bingbot|yandex|baiduspider|duckduckbot|facebookexternalhit|discordbot|twitterbot|slackbot|telegrambot|whatsapp|linkedinbot|applebot|petalbot/i.test(navigator.userAgent)) return;
+        var saved = null;
+        try {
+          saved = localStorage.getItem('hon_language');
+        } catch (e) {
+          return;
+        }
+        var languages = [{"code":"en","segment":"","browser":["en"]},{"code":"th","segment":"th","browser":["th"]},{"code":"fil","segment":"fil","browser":["fil","tl"]},{"code":"id","segment":"id","browser":["id","in"]},{"code":"ms","segment":"ms","browser":["ms"]},{"code":"vi","segment":"vi","browser":["vi"]},{"code":"my","segment":"my","browser":["my"]},{"code":"lo","segment":"lo","browser":["lo"]},{"code":"km","segment":"km","browser":["km"]},{"code":"ko","segment":"ko","browser":["ko"]},{"code":"zh-Hans","segment":"zh-hans","browser":["zh-hans","zh-cn","zh-sg","zh"]},{"code":"zh-Hant","segment":"zh-hant","browser":["zh-hant","zh-tw","zh-hk","zh-mo"]},{"code":"ja","segment":"ja","browser":["ja"]},{"code":"ru","segment":"ru","browser":["ru"]},{"code":"uk","segment":"uk","browser":["uk"]},{"code":"es","segment":"es","browser":["es"]},{"code":"pt-BR","segment":"pt-br","browser":["pt"]},{"code":"de","segment":"de","browser":["de"]},{"code":"tr","segment":"tr","browser":["tr"]},{"code":"fr","segment":"fr","browser":["fr"]},{"code":"pl","segment":"pl","browser":["pl"]},{"code":"el","segment":"el","browser":["el"]},{"code":"sv","segment":"sv","browser":["sv"]},{"code":"fi","segment":"fi","browser":["fi"]},{"code":"da","segment":"da","browser":["da"]},{"code":"no","segment":"no","browser":["no","nb","nn"]},{"code":"nl","segment":"nl","browser":["nl"]}];
+        var path = location.pathname;
+        var current = languages[0];
+        var wanted = null;
+        var i;
+        var j;
+        for (i = 0; i < languages.length; i++) {
+          if (languages[i].segment && (path === '/' + languages[i].segment || path.indexOf('/' + languages[i].segment + '/') === 0)) current = languages[i];
+          if (saved === languages[i].code) wanted = languages[i];
+        }
+        if (!saved && current === languages[0]) {
+          var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+          for (i = 0; i < tags.length && !wanted; i++) {
+            var parts = String(tags[i]).toLowerCase().split(/[-_]/);
+            for (var k = parts.length; k > 0 && !wanted; k--) {
+              var candidate = parts.slice(0, k).join('-');
+              for (j = 0; j < languages.length && !wanted; j++) {
+                if (languages[j].code.toLowerCase() === candidate || languages[j].browser.indexOf(candidate) !== -1) wanted = languages[j];
+              }
+            }
+          }
+        }
+        if (!wanted || wanted === current) return;
+        var rest = current.segment ? path.slice(current.segment.length + 1).replace(/^[\/\\]+/, '/') || '/' : path;
+        var target = wanted.segment ? '/' + wanted.segment + (rest === '/' ? '' : rest) : rest;
+        window.honLanguageRedirect = true;
+        try {
+          sessionStorage.setItem('hon_entry_referrer', JSON.stringify({ path: target, referrer: document.referrer }));
+        } catch (e) {}
+        location.replace(target + location.search + location.hash);
+      })();
+      (function () {
+        window.honEntryReferrer = document.referrer;
+        if (window.honLanguageRedirect) return;
+        try {
+          var stashed = JSON.parse(sessionStorage.getItem('hon_entry_referrer') || 'null');
+          sessionStorage.removeItem('hon_entry_referrer');
+          if (stashed && stashed.path === location.pathname && typeof stashed.referrer === 'string') window.honEntryReferrer = stashed.referrer;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google tag (gtag.js) and Meta Pixel: calls queue straight away, the scripts load once the page has. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VWTVYN3LQ9', window.honEntryReferrer === document.referrer ? {} : { page_referrer: window.honEntryReferrer });
+      gtag('config', 'AW-18223888662');
+
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[]}(window);
+      fbq('init', '37324794763777987');
+      fbq('track', 'PageView');
+
+      (function () {
+        function loadTags() {
+          ['https://www.googletagmanager.com/gtag/js?id=G-VWTVYN3LQ9', 'https://connect.facebook.net/en_US/fbevents.js'].forEach(function (src) {
+            var script = document.createElement('script');
+            script.async = true;
+            script.src = src;
+            document.head.appendChild(script);
+          });
+        }
+        if (document.readyState === 'complete') loadTags();
+        else window.addEventListener('load', loadTags, { once: true });
+      })();
+    </script>
+
+
+    <script type="module" crossorigin src="/assets/main-BQs9cdpe.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-DU1IzU_H.js">
+    <link rel="modulepreload" crossorigin href="/assets/stripe-Bchu_X5k.js">
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-Bg36xPkY.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DBL70PYq.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DJG6--QH.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18next-B8mQyUBm.js">
+    <link rel="modulepreload" crossorigin href="/assets/useTranslation-BnDr07vX.js">
+    <link rel="modulepreload" crossorigin href="/assets/Trans-FZuN66kz.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-wMHhBzA9.js">
+    <link rel="modulepreload" crossorigin href="/assets/chunk-KS7C4IRE-BIP_5xBB.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-CpmtSLTA.js">
+    <link rel="modulepreload" crossorigin href="/assets/jwt-BPZAfzM9.js">
+    <link rel="modulepreload" crossorigin href="/assets/tokenRefresh-A2xDC7hc.js">
+    <link rel="modulepreload" crossorigin href="/assets/apiRequest-BTG4CXjo.js">
+    <link rel="modulepreload" crossorigin href="/assets/walletRefresh-cO6A_t-D.js">
+    <link rel="modulepreload" crossorigin href="/assets/account-QJsHagYs.js">
+    <link rel="modulepreload" crossorigin href="/assets/profile-CFaaYQ3d.js">
+    <link rel="modulepreload" crossorigin href="/assets/auth-OaiAayJ7.js">
+    <link rel="modulepreload" crossorigin href="/assets/rng-DY3qpOXE.js">
+    <link rel="modulepreload" crossorigin href="/assets/v7-FIfzwFd5.js">
+    <link rel="modulepreload" crossorigin href="/assets/tradeDeviceModal-DxbRp4l6.js">
+    <link rel="modulepreload" crossorigin href="/assets/EmailAddressProblemText-B7dYGBLu.js">
+    <link rel="modulepreload" crossorigin href="/assets/links-BYE2fkff.js">
+    <link rel="modulepreload" crossorigin href="/assets/AuthContext-Bm9v_2R_.js">
+    <link rel="modulepreload" crossorigin href="/assets/languages-C1epEpiW.js">
+    <link rel="modulepreload" crossorigin href="/assets/urlLanguage-Dk3xqVfH.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-DeloNjpt.js">
+    <link rel="modulepreload" crossorigin href="/assets/GameHero-DAh9SAdM.js">
+    <link rel="modulepreload" crossorigin href="/assets/hydration-BtZMCeuz.js">
+    <link rel="modulepreload" crossorigin href="/assets/LazyVideo-kbWoNhUA.js">
+    <link rel="modulepreload" crossorigin href="/assets/YouTubeFacade-COpCR2m8.js">
+    <link rel="modulepreload" crossorigin href="/assets/useCategoryProductData-1DCqc1ip.js">
+    <link rel="modulepreload" crossorigin href="/assets/dateUtils-DcHz8E2m.js">
+    <link rel="modulepreload" crossorigin href="/assets/useRemainingShort-lCDxm0Uc.js">
+    <link rel="modulepreload" crossorigin href="/assets/wallet-C4Mo_mMt.js">
+    <link rel="modulepreload" crossorigin href="/assets/userUserWallet-CETVDQRZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/marketplaceUtils-B_A2eGTR.js">
+    <link rel="modulepreload" crossorigin href="/assets/learnatoriumHelpers-BOGRUpIt.js">
+    <link rel="modulepreload" crossorigin href="/assets/learnatorium-C3M0pSoE.js">
+    <link rel="modulepreload" crossorigin href="/assets/activeSeo-DFlgWRRU.js">
+    <link rel="modulepreload" crossorigin href="/assets/headContext-DzH0E4ns.js">
+    <link rel="modulepreload" crossorigin href="/assets/authedClient-TQTPqY3x.js">
+    <link rel="modulepreload" crossorigin href="/assets/pushSubscription-BO1LAzY0.js">
+    <link rel="modulepreload" crossorigin href="/assets/attribution-DIEgHTQF.js">
+    <link rel="modulepreload" crossorigin href="/assets/verifyEmailCooldown-42XevVAa.js">
+    <link rel="modulepreload" crossorigin href="/assets/emailStateRead-DFLIRz5n.js">
+    <link rel="modulepreload" crossorigin href="/assets/imageUrl-jKDl5Xgm.js">
+    <link rel="modulepreload" crossorigin href="/assets/marketplaceLockRead-CzNNeMRI.js">
+    <link rel="modulepreload" crossorigin href="/assets/verifyEmailModal-kcR05J3t.js">
+    <link rel="modulepreload" crossorigin href="/assets/main-C0k0pv35.js">
+    <link rel="modulepreload" crossorigin href="/assets/bootstrap-C8g51-ys.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-COLLXFJX.css">
+    <style>.hon-ssr-hidden #root{visibility:hidden}</style>
+    <script>(function(){var d=document.documentElement;try{if(window.honLanguageRedirect||location.pathname!=="/zh-hans/fair-play"||(localStorage.getItem('hon_user')&&localStorage.getItem('hon_token')))d.classList.add('hon-ssr-hidden')}catch(e){}})()</script>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=37324794763777987&ev=PageView&noscript=1"
+    /></noscript>
+    <div id="root"><link rel="preload" as="image" imageSrcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x"/><!--$--><div class="d-flex flex-column min-vh-100"><div class="navbar-opaque"><nav class="navbar navbar-expand-xxl navbar-dark fixed-top py-2"><div class="container-fluid navbar-row"><a class="navbar-brand d-flex align-items-center me-2" href="/zh-hans" data-discover="true"><img src="/hon-content/media/img/hon_icon-96.webp" srcSet="/hon-content/media/img/hon_icon-96.webp 2x, /hon-content/media/img/hon_icon-192.webp 4x" alt="HoN Reborn Logo" width="48" height="48" class="me-2"/></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link " href="/zh-hans" data-discover="true">首页</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/patch-notes" data-discover="true">更新日志</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/learnatorium/heroes" data-discover="true">Learnatorium</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/guides" data-discover="true">攻略</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/bugs" data-discover="true">Bug 反馈</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/support" data-discover="true">客服支持</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/marketplace" data-discover="true">市场</a></li><li class="nav-item"><a class="nav-link " href="/zh-hans/custom-icons" data-discover="true">自定义图标</a></li><li class="nav-item dropdown"><a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">志愿者招募<i class="bi bi-chevron-down ms-1 small" aria-hidden="true"></i></a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/zh-hans/sbt" data-discover="true">成为测试员</a></li><li><a class="dropdown-item" href="/zh-hans/become-a-gm" data-discover="true">成为游戏管理员</a></li></ul></li><li class="nav-item d-xxl-none mt-2"><div class="language-selector language-selector-mobile"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_561_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_561_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/fair-play" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/fair-play" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/fair-play" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/fair-play" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/fair-play" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/fair-play" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/fair-play" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/fair-play" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/fair-play" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/fair-play" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/fair-play" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/fair-play" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/fair-play" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/fair-play" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/fair-play" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/fair-play" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/fair-play" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/fair-play" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/fair-play" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/fair-play" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/fair-play" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/fair-play" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/fair-play" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/fair-play" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/fair-play" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/fair-play" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/fair-play" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div></li></ul><div class="navbar-controls d-flex align-items-center ms-auto ms-xxl-0 me-0 me-xxl-3 mt-3 mt-xxl-0"><div class="language-selector d-none d-xxl-inline-flex"><button type="button" class="language-selector-toggle" aria-expanded="false" aria-controls="_R_q1_" aria-label="选择语言: 简体中文"><i class="bi bi-globe" aria-hidden="true"></i><span class="language-selector-current" lang="zh-Hans">简中</span><i class="bi bi-chevron-down language-selector-caret" aria-hidden="true"></i></button><ul id="_R_q1_" class="language-selector-menu" aria-label="选择语言" hidden=""><li><a href="/fair-play" hrefLang="en" lang="en" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>English</span></a></li><li><a href="/th/fair-play" hrefLang="th" lang="th" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ไทย</span></a></li><li><a href="/fil/fair-play" hrefLang="tl" lang="fil" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Filipino</span></a></li><li><a href="/id/fair-play" hrefLang="id" lang="id" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Indonesia</span></a></li><li><a href="/ms/fair-play" hrefLang="ms" lang="ms" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Bahasa Melayu</span></a></li><li><a href="/vi/fair-play" hrefLang="vi" lang="vi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Tiếng Việt</span></a></li><li><a href="/my/fair-play" hrefLang="my" lang="my" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>မြန်မာ</span></a></li><li><a href="/lo/fair-play" hrefLang="lo" lang="lo" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ລາວ</span></a></li><li><a href="/km/fair-play" hrefLang="km" lang="km" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>ខ្មែរ</span></a></li><li><a href="/ko/fair-play" hrefLang="ko" lang="ko" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>한국어</span></a></li><li><a href="/zh-hans/fair-play" hrefLang="zh-Hans" lang="zh-Hans" aria-current="true" class="language-selector-option is-active"><i class="bi bi-check2 language-selector-check" aria-hidden="true"></i><span>简体中文</span></a></li><li><a href="/zh-hant/fair-play" hrefLang="zh-Hant" lang="zh-Hant" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>繁體中文</span></a></li><li><a href="/ja/fair-play" hrefLang="ja" lang="ja" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>日本語</span></a></li><li><a href="/ru/fair-play" hrefLang="ru" lang="ru" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Русский</span></a></li><li><a href="/uk/fair-play" hrefLang="uk" lang="uk" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Українська</span></a></li><li><a href="/es/fair-play" hrefLang="es" lang="es" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Español</span></a></li><li><a href="/pt-br/fair-play" hrefLang="pt-BR" lang="pt-BR" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Português (Brasil)</span></a></li><li><a href="/de/fair-play" hrefLang="de" lang="de" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Deutsch</span></a></li><li><a href="/tr/fair-play" hrefLang="tr" lang="tr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Türkçe</span></a></li><li><a href="/fr/fair-play" hrefLang="fr" lang="fr" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Français</span></a></li><li><a href="/pl/fair-play" hrefLang="pl" lang="pl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Polski</span></a></li><li><a href="/el/fair-play" hrefLang="el" lang="el" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Ελληνικά</span></a></li><li><a href="/sv/fair-play" hrefLang="sv" lang="sv" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Svenska</span></a></li><li><a href="/fi/fair-play" hrefLang="fi" lang="fi" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Suomi</span></a></li><li><a href="/da/fair-play" hrefLang="da" lang="da" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Dansk</span></a></li><li><a href="/no/fair-play" hrefLang="no" lang="no" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Norsk</span></a></li><li><a href="/nl/fair-play" hrefLang="nl" lang="nl" class="language-selector-option"><i class="bi bi-check2 language-selector-check is-hidden" aria-hidden="true"></i><span>Nederlands</span></a></li></ul></div><div class="d-flex align-items-center gap-2 mt-3 mt-xxl-0"><button class="btn btn-main" data-bs-toggle="modal" data-bs-target="#loginModal">登录</button><a class="btn navbar-signup" href="/zh-hans/signup" data-discover="true">免费畅玩</a></div></div></div></div></nav></div><div style="height:75px"></div><!--$--><main class="fp-page"><header class="fp-hero"><div class="fp-hero-inner"><p class="fp-kicker">Heroes of Newerth</p><h1>公平游戏与反作弊</h1><p class="fp-lead">Heroes of Newerth 使用我们自主研发的反作弊系统 Truesight。本页将说明它在你玩游戏时会做什么、绝不会触碰什么，以及有所发现时会发生什么。</p><ul class="fp-facts"><li><i class="bi bi-check2" aria-hidden="true"></i>扫描仅在对局期间运行</li><li><i class="bi bi-check2" aria-hidden="true"></i>在游戏内部以用户模式运行</li><li><i class="bi bi-check2" aria-hidden="true"></i>无驱动程序，不留下任何仍在运行的程序</li></ul></div></header><div class="fp-body"><nav class="fp-toc" aria-label="跳转到章节"><div class="fp-toc-inner"><a href="#why">为什么需要它</a><a href="#what-runs">运行什么，何时运行</a><a href="#what-is-checked">检查内容</a><a href="#never-touched">绝不触碰的内容</a><a href="#what-is-kept">保留哪些数据</a><a href="#detections">检测后的处理</a><a href="#contact">疑问</a></div></nav><div class="fp-content"><section id="why" class="fp-section"><h2>为什么需要它</h2><div class="fp-prose"><p>只有当对局中的每个人都按同一套规则来玩时，这场对局才值得一玩。作弊会让同一对局中的其他九名玩家失去这一点，而这并不是他们靠静音按钮或举报就能自行解决的问题。</p><p>Truesight 是我们为解决这一问题而打造的反作弊系统。我们在此完整介绍它，因为在你玩游戏时对游戏进行检查的软件，不应该是你只能盲目信任的东西。</p></div></section><section id="what-runs" class="fp-section"><h2>运行什么，何时运行</h2><div class="fp-prose"><p>扫描模块仅在你处于对局中时运行。当游戏服务器告知你的客户端要加载哪个完整性模块时，它便开始运行；当对局结束或你离开对局时，它便停止。此外，另有一项轻量级的只读自检，只要游戏处于打开状态就会运行；相关说明见下方“检查内容”部分。</p><p>该模块是一个使用 Heroes of Newerth 自有密钥签名的小型程序。你的客户端会在加载前验证其签名，并拒绝任何未经我们签名的内容。</p><p>如果签名验证失败，则不会加载任何模块。你的游戏会继续正常运行，而且签名验证失败本身绝不会成为处罚的理由。</p><p>游戏关闭期间，不会运行任何内容。Truesight 不安装任何驱动程序或后台服务，也不会添加任何随电脑启动的内容。</p></div></section><section id="what-is-checked" class="fp-section"><h2>检查内容</h2><div class="fp-prose"><p>在对局进行期间，服务器可以要求你的客户端回答由已签名模块定义的一组问题。目前的问题如下：</p></div><ul class="fp-checks"><li class="fp-check"><i class="bi bi-cpu" aria-hidden="true"></i><h3>游戏自身的代码</h3><p>内存中游戏可执行代码若干小片段的哈希值。被篡改的游戏代码会由此暴露。</p></li><li class="fp-check"><i class="bi bi-plug" aria-hidden="true"></i><h3>已知作弊模块</h3><p>特定的已知作弊模块或作弊驱动程序是否已加载。名称以哈希值的形式进行比对，因此答案只能说明某一个特定的已知作弊程序是否存在，关于你正在运行的程序，不会透露其他任何信息。</p></li><li class="fp-check"><i class="bi bi-file-earmark-code" aria-hidden="true"></i><h3>已知作弊脚本</h3><p>游戏自身的 Lua 环境中是否存在特定的已知作弊脚本。</p></li><li class="fp-check"><i class="bi bi-stopwatch" aria-hidden="true"></i><h3>计时</h3><p>在游戏内部进行的简单计时测量。加速外挂会由此暴露。</p></li><li class="fp-check"><i class="bi bi-archive" aria-hidden="true"></i><h3>游戏文件</h3><p>游戏自身资源包的哈希值。</p></li></ul><div class="fp-prose"><p>这些答案都是原始数据。游戏客户端不会对其作出任何判断，也绝不会得出你在作弊的结论。判断是事后在我们这边进行的。</p><p>此外，只要游戏在运行，客户端就会监视自身进程中是否存在调试器和被篡改的游戏代码。这些监视结果会与其他任何答案一样被记录和上报，客户端绝不会在本地据此采取任何行动。</p></div></section><section id="never-touched" class="fp-section"><h2>Truesight 绝不触碰的内容</h2><div class="fp-prose"><p>这一部分值得准确说明，因为这正是大家有理由追问的地方：</p></div><ul class="fp-never"><li><i class="bi bi-x-circle-fill" aria-hidden="true"></i><span>不会读取游戏自身文件夹以外的文件。</span></li><li><i class="bi bi-x-circle-fill" aria-hidden="true"></i><span>不会扫描你的文档、浏览器、聊天内容或任何其他应用程序。</span></li><li><i class="bi bi-x-circle-fill" aria-hidden="true"></i><span>不会捕获你的键盘输入、屏幕画面或音频。</span></li><li><i class="bi bi-x-circle-fill" aria-hidden="true"></i><span>游戏关闭时不会运行。</span></li><li><i class="bi bi-x-circle-fill" aria-hidden="true"></i><span>不会安装任何驱动程序或后台服务。</span></li></ul><p class="fp-note"><i class="bi bi-shield-check" aria-hidden="true"></i><span>Truesight 在游戏自身的进程内以用户模式运行。它对你电脑的访问权限不会超过 Heroes of Newerth 本身。</span></p></section><section id="what-is-kept" class="fp-section"><h2>保留哪些数据，保留多久</h2><div class="fp-prose"><p>我们会将检查的答案与其来源的账号、对局和会话一并存储。这些答案只会保留一段有限的时间，随后即被删除，并且仅用于一个目的：检测作弊。我们的隐私政策涵盖了我们所持有的与你相关的数据。</p><p>你的客户端在登录时发送的硬件快照中，也包含同样的篡改迹象。隐私政策已涵盖该快照。</p><p><a class="fp-inline-link" href="https://app.termly.io/policy-viewer/policy.html?policyUUID=943fb72a-b9be-44fb-ad20-128bff942344" target="_blank" rel="noopener noreferrer">阅读隐私政策</a></p><p><a class="fp-inline-link" href="https://app.termly.io/policy-viewer/policy.html?policyUUID=8a1b065e-6978-4015-bf32-83090a922fd5" target="_blank" rel="noopener noreferrer">阅读服务条款</a></p><p><a class="fp-inline-link" href="https://app.termly.io/policy-viewer/policy.html?policyUUID=43685ebb-b0b4-45db-a2b9-f194a1d255e6" target="_blank" rel="noopener noreferrer">阅读最终用户许可协议</a></p></div></section><section id="detections" class="fp-section"><h2>有所发现时会怎样</h2><div class="fp-prose"><p>检测结果并不等于封禁。它是一个信号，会被送入我们现有的违规处理流程：案件由工作人员审核，经确认的作弊行为会分批集中处理，而不是每发现一个账号就处理一个。</p><p>你的客户端绝不会封禁任何人。任何处罚都绝不会从你自己的电脑上发出。</p><p>如果你认为某项处罚有误，请通过客服支持提出申诉。申诉由真人阅读，而不是重新交给自动检查再判定一遍。</p></div><a class="fp-btn fp-btn--primary" href="/zh-hans/support" data-discover="true">申诉处罚</a></section><section id="contact" class="fp-section"><h2>疑问</h2><div class="fp-prose"><p>如果本页有任何不清楚的地方，或者你认为 Truesight 正在以本页未描述的方式运行，请提交客服工单告诉我们。我们宁愿回答你的问题，也不愿让你自己猜测。</p><p>行为规范本身以及举报和处罚的运作方式，请参阅<a class="fp-inline-link" href="/zh-hans/rules" data-discover="true">行为准则</a>。</p></div><a class="fp-btn fp-btn--secondary" href="/zh-hans/support" data-discover="true">联系客服</a></section><p class="fp-updated">最后更新：2026年11月6日</p></div></div></main><!--/$--><footer class="footer mt-auto"><div class="container text-center"><div class="text-uppercase small mb-2">关注我们</div><div class="social d-flex justify-content-center gap-3 fs-4 mb-3"><a href="https://www.facebook.com/heroesofnewerth/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="https://x.com/heroesofnewerth" target="_blank" aria-label="X"><i class="bi bi-twitter-x"></i></a><a href="https://www.youtube.com/@heroesofnewerth" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a><a href="https://discord.gg/HoNReborn" target="_blank" aria-label="Discord"><i class="bi bi-discord"></i></a></div><div class="small">需要帮助？<!-- --> <a class="text-green" href="/zh-hans/support" data-discover="true">客服支持</a><br/> <!-- -->想了解更多？<!-- --> <a class="text-green" href="/zh-hans/more-information" data-discover="true">关于 HoN Reborn</a><br/> <!-- -->熟悉规则吗？<!-- --> <a class="text-green" href="/zh-hans/rules" data-discover="true">行为准则</a><br/> <!-- -->想知道我们如何维护对局公平吗？<!-- --> <a class="text-green" href="/zh-hans/fair-play" data-discover="true">公平游戏与反作弊</a><br/> <!-- -->打出了精彩操作？<!-- --> <a class="text-green" href="/zh-hans/submissions" data-discover="true">提交高光时刻</a><br/>© 2026 <a class="text-green" href="https://kongorstudios.com/">Kongor Studios</a>。保留所有权利。<br/>Heroes of Newerth 版权所有 © Garena Online。保留所有权利。</div></div></footer><div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-md"><div class="modal-content text-center bg-dark text-white border-0"><button type="button" class="d-none btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="关闭" id="loginModalCloseBtn"></button><div class="modal-body pt-4 px-4 pb-4"><h3 class="text-uppercase fw-bold fst-italic mt-2 mb-3" id="loginModalLabel"><span class="text-highlight">登录</span> <!-- -->后继续</h3><div class="d-flex justify-content-around mb-4 border-bottom border-secondary"><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-highlight border-bottom border-3 border-warning" style="border-radius:0">用户名</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">邮箱</button><button class="btn btn-link w-100 text-decoration-none text-uppercase fw-bold border-0 px-3 pb-2 text-secondary" style="border-radius:0">手机</button></div><p class="text-secondary small mb-4">使用你的 Heroes of Newerth 账号登录。</p><form class="mx-auto text-start" style="max-width:420px"><div class="mb-3"><label for="usernameInput" class="form-label">用户名</label><input type="text" class="form-control bg-dark text-light border-secondary" id="usernameInput" required="" value=""/></div><div class="mb-1"><label for="passwordInput" class="form-label">密码</label><input type="password" class="form-control bg-dark text-light border-secondary" id="passwordInput" required="" value=""/></div><div class="text-end mb-4"><button type="button" class="btn btn-link p-0 align-baseline small text-green text-decoration-none">忘记密码？</button></div><div class="d-grid"><button type="submit" class="btn btn-download px-5 py-3 fw-bold text-uppercase">登录</button></div></form><p class="small mt-4 mb-0">还没有账号？<!-- --> <button type="button" data-bs-dismiss="modal" class="btn btn-link p-0 align-baseline text-green text-decoration-none">立即注册</button></p></div></div></div></div><div data-rht-toaster="" style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div></div><!--/$--></div>
+    <script type="application/json" id="hon-ssr">{"path":"/zh-hans/fair-play","pages":[1046],"inline":{"renderYear":2026},"files":{}}</script>
+  </body>
+</html>

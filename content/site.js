@@ -205,9 +205,57 @@
   function selectRole(tab){
     roleTabs.forEach(other=>{const active=other===tab;other.classList.toggle('is-active',active);other.setAttribute('aria-selected',String(active));});
     $$('[data-home-hero]').forEach(hero=>{hero.hidden=!(hero.dataset.homeRoles||'').split('|').includes(tab.dataset.homeRole);});
-    const preview=$('.zh-role-preview');
-    if(preview){preview.replaceChildren();const h=document.createElement('h3'),p=document.createElement('p'),link=document.createElement('a');h.textContent=$('h5',tab)?.textContent||'战斗位置';p.textContent=$('p',tab)?.textContent||'';link.href=linkFor('/learnatorium/heroes');link.className='zh-button';link.textContent='浏览英雄技能';preview.append(h,p,link);}
+    previewVideo('role',tab);
   }
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const visiblePreviews=new Set();
+  function playMuted(video) {
+    video.muted=true;
+    if(motion.matches){
+      video.autoplay=false;
+      video.pause();
+      video.controls=true;
+      return;
+    }
+    if(video.dataset.preview && !visiblePreviews.has(video))return;
+    video.play().catch(error=>{
+      if(error.name!=='AbortError')video.controls=true;
+    });
+  }
+  function previewVideo(kind,tab){
+    const video=$('video[data-preview="'+kind+'"]');
+    if(!video || !tab.dataset.video || video.getAttribute('src')===tab.dataset.video)return;
+    if(tab.dataset.poster)video.poster=tab.dataset.poster;
+    video.src=tab.dataset.video;
+    playMuted(video);
+  }
+  const backgroundVideos=$$('video[autoplay]');
+  const previewObserver=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(isIntersecting){
+        visiblePreviews.add(target);
+        playMuted(target);
+      }else{
+        visiblePreviews.delete(target);
+        target.pause();
+      }
+    }
+  });
+  // Start the hero immediately. Defer the larger previews below the fold.
+  for(const video of backgroundVideos.filter(v=>v.dataset.preview)){
+    video.autoplay=false;
+    previewObserver.observe(video);
+  }
+  backgroundVideos.forEach(playMuted);
+  motion.addEventListener('change',()=>backgroundVideos.forEach(playMuted));
+  $$('.js-boss[data-video]').forEach(tab=>{
+    for(const event of ['mouseenter','focus']){
+      tab.addEventListener(event,()=>{
+        $$('.js-boss[data-video]').forEach(card=>card.classList.toggle('is-active',card===tab));
+        previewVideo('boss',tab);
+      });
+    }
+  });
   roleTabs.forEach(tab=>{tab.addEventListener('click',()=>selectRole(tab));tab.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selectRole(tab);}});});
   if(roleTabs.length)selectRole(roleTabs.find(tab=>tab.getAttribute('aria-selected')==='true')||roleTabs[0]);
   // Source accordion content is retained; details/summary works without JavaScript.

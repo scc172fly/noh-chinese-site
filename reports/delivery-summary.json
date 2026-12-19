@@ -1,9 +1,9 @@
 {
   "snapshot_date": "2026-11-28",
-  "html_pages": 3192,
-  "indexed_pages": 3178,
+  "html_pages": 3330,
+  "indexed_pages": 3316,
   "details": {
-    "guides": 2604,
+    "guides": 2739,
     "guide-directories": 112,
     "bosses": 2,
     "heroes": 112,
@@ -11,21 +11,21 @@
     "maps": 2,
     "mechanics": 60,
     "mobs": 38,
-    "patches": 34
+    "patches": 36
   },
   "guide_capture": {
-    "expected": 2604,
-    "ok": 2604,
+    "expected": 2739,
+    "ok": 2739,
     "unattempted": 0
   },
   "assets": {
-    "source_pages": 4029,
-    "observed_urls": 1872,
-    "unique_resources": 1301,
-    "downloaded": 1301,
+    "source_pages": 4167,
+    "observed_urls": 1981,
+    "unique_resources": 1410,
+    "downloaded": 1410,
     "failed": 0,
     "deferred": 0,
-    "bytes": 121864566
+    "bytes": 156303504
   },
   "validation_errors": 0,
   "numeric_review_required": 0,
@@ -34,6 +34,7 @@
     "inline-final-assets.json": 127,
     "inline-final-crawler.json": 127,
     "inline-final-root.json": 133,
+    "inline-site-refresh.json": 26,
     "overrides-audit-attrs-a.json": 1,
     "overrides-audit-attrs-b.json": 39,
     "overrides-audit-core.json": 34,
@@ -66,9 +67,10 @@
     "overrides-mixed-ui.json": 38,
     "overrides-patch-quality.json": 593,
     "overrides-quality.json": 28,
+    "overrides-site-refresh.json": 253,
     "overrides-ui.json": 1728,
     "overrides-world.json": 112
   },
-  "video_count": 25,
-  "video_pages": 21
+  "video_count": 26,
+  "video_pages": 22
 }

@@ -58,6 +58,7 @@ def main():
     lexical={x['en']:x for p in ('guide-numeric-lexical-review.json','numeric-lexical-review.json','accuracy-numeric-semantic-review.json') for x in load_json(ROOT/'reports'/p,[])}
     lexical_used={};rendered_videos=collections.Counter();rendered_stats={}
     rendered_items={};asset_map=load_json(ROOT/'reports/asset-manifest.json')['assets']
+    patch_previews=load_json(ROOT/'content/patch-previews.json')
     for filename in ('fa-solid-900.woff2','fontawesome-LICENSE.txt'):
         target=DIST/'assets'/filename
         if not target.is_file() or target.read_bytes()!=(ROOT/'content'/filename).read_bytes():
@@ -66,6 +67,17 @@ def main():
     for page in pages:
         tree=html.fromstring(page.read_bytes())
         route=tree.xpath('string(//body/@data-route)')
+        if route=='/':
+            videos=tree.xpath('//video[@muted and @playsinline and @autoplay and @loop]')
+            clips=tree.xpath('//video/@src|//video/source/@src|//*[@data-video]/@data-video')
+            if len(videos)!=3 or len(set(clips))!=9 or not all(x.startswith('assets/') and x.endswith('.mp4') for x in clips):
+                failures.append({'error':'homepage video coverage or autoplay attributes changed'})
+        if route in patch_previews:
+            expected={ORIGIN+v+'.webm' for v in patch_previews[route].values()}
+            # Older notes also embed before/after map videos outside the preview buttons.
+            actual=set(tree.xpath('//video[@class="zh-patch-preview" and @controls and @poster]/@src'))
+            if actual!=expected or tree.find_class('preview-video'):
+                failures.append({'page':route,'error':'incomplete patch previews'})
         if STAT_PAGE.fullmatch(route):rendered_stats[route]=check_stat_help(tree,route,failures)
         if ITEM_PAGE.fullmatch(route):rendered_items[route]=item_snapshot(tree)
         for trigger in tree.xpath('//*[@data-youtube-id]'):
@@ -75,8 +87,8 @@ def main():
                 failures.append({'page':str(page.relative_to(DIST)),'error':'video missing usable watch link or thumbnail','video_id':video_id})
         if tree.get('lang')!='zh-CN':failures.append({'page':str(page.relative_to(DIST)),'error':'missing zh-CN lang'})
         if tree.xpath('//form|//input[@type="password"]'):failures.append({'page':str(page.relative_to(DIST)),'error':'unexpected authentication/submission form'})
-        for node in tree.xpath('//*[@href]|//*[@src]|//*[@poster]'):
-            for key in ('href','src','poster'):
+        for node in tree.xpath('//*[@href or @src or @poster or @data-video or @data-poster]'):
+            for key in ('href','src','poster','data-video','data-poster'):
                 url=node.get(key)
                 if not url:continue
                 p=urlsplit(url)

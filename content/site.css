@@ -53,3 +53,7 @@ body{margin:0;background:#101214;color:#f0f0f2;font-family:Inter,"Noto Sans SC",
 #main-content .zh-video-info{display:flex;align-items:baseline;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin:0 0 1.5rem;font-size:14px;line-height:1.6;color:#c5c0b7}
 #main-content .zh-video-info p{margin:0;flex:1 1 300px}
 #main-content .zh-video-info a{color:#ffd17b;text-underline-offset:3px;white-space:nowrap}
+.zh-content .zh-patch-preview{display:block;background:#080808;width:100%;height:auto;max-height:80vh;object-fit:contain;border-radius:8px}
+.zh-content .video-hero video[controls]{mask-image:none;-webkit-mask-image:none}
+.zh-guide-history summary{cursor:pointer;color:#ffbd43}
+.zh-guide-history li{margin-block:.6rem}

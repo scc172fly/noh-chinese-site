@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-19T04:30:14+00:00",
+  "updated_at": "2026-12-19T12:43:38+00:00",
   "passed": true,
-  "expected_guides": 2604,
+  "expected_guides": 2739,
   "excluded_guides": 0,
   "counts": {
-    "guides": 2604,
-    "authors_preserved": 2604,
-    "private_account_ids_absent": 2604,
-    "hero_routes_verified": 2604,
-    "skill_tables": 2604,
-    "skill_levels_verified": 65100,
-    "unassigned_skill_levels": 1489,
-    "item_entries_verified": 56194,
-    "item_routes_verified": 56187
+    "guides": 2739,
+    "authors_preserved": 2739,
+    "private_account_ids_absent": 2739,
+    "hero_routes_verified": 2739,
+    "skill_tables": 2739,
+    "skill_levels_verified": 68475,
+    "unassigned_skill_levels": 1537,
+    "item_entries_verified": 59014,
+    "item_routes_verified": 59007
   },
   "official_ssr_entity_routes": {
     "heroes": 112,

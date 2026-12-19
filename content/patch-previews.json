@@ -1,0 +1,65 @@
+{
+  "/patch-notes/0.13.3": {
+    "播放或暂停 Lord Pyro 皮肤展示": "/hon-content/media/img/patch-0-13-3/lord-pyro",
+    "播放或暂停 Ghostly Return 传送特效": "/hon-content/media/img/patch-0-13-3/ghostly-return",
+    "播放或暂停 Lord Pyro - Phoenix Wave": "/hon-content/media/img/patch-0-13-3/lord-pyro-ability-1",
+    "播放或暂停 Lord Pyro - Dragonfire": "/hon-content/media/img/patch-0-13-3/lord-pyro-ability-2",
+    "播放或暂停 Lord Pyro - Fervor": "/hon-content/media/img/patch-0-13-3/lord-pyro-ability-3",
+    "播放或暂停 Lord Pyro - Blazing Strike": "/hon-content/media/img/patch-0-13-3/lord-pyro-ability-4"
+  },
+  "/patch-notes/0.13.4": {
+    "播放或暂停 BlingKeeper - Corpse Toss": "/hon-content/media/img/patch-0-13-4/blingkeeper-ability-1",
+    "播放或暂停 BlingKeeper - Corpse Explosion": "/hon-content/media/img/patch-0-13-4/blingkeeper-ability-2",
+    "播放或暂停 BlingKeeper - Defiling Touch": "/hon-content/media/img/patch-0-13-4/blingkeeper-ability-3",
+    "播放或暂停 BlingKeeper - Zombie Apocalypse": "/hon-content/media/img/patch-0-13-4/blingkeeper-ability-4",
+    "播放或暂停 Safari Klanx": "/hon-content/media/img/patch-0-13-4/safari-klanx-showcase",
+    "播放或暂停 Safari Klanx - Staff of the Master": "/hon-content/media/img/patch-0-13-4/safari-klanx-staff-showcase",
+    "播放或暂停 Safari Klanx - B.A.N.G.": "/hon-content/media/img/patch-0-13-4/safari-klanx-ability-1",
+    "播放或暂停 Safari Klanx - H.A.W.K.": "/hon-content/media/img/patch-0-13-4/safari-klanx-ability-2",
+    "播放或暂停 Safari Klanx - A.T.K. Drones": "/hon-content/media/img/patch-0-13-4/safari-klanx-ability-4",
+    "播放或暂停 全新登录界面": "/hon-content/media/img/patch-0-13-4/login-screen"
+  },
+  "/patch-notes/0.13.5": {
+    "播放或暂停 商城中的 Tommy TwoGun": "/hon-content/media/img/patch-0-13-5/tommy-twogun-announce-panel-v4",
+    "播放或暂停 Tommy TwoGun": "/hon-content/media/img/patch-0-13-5/tommy-twogun-showcase-v2",
+    "播放或暂停 Tommy TwoGun - Burgundy": "/hon-content/media/img/patch-0-13-5/tommy-twogun-burgundy-showcase",
+    "播放或暂停 Tommy TwoGun - Grey": "/hon-content/media/img/patch-0-13-5/tommy-twogun-grey-showcase",
+    "播放或暂停 Tommy TwoGun - Staff of the Master": "/hon-content/media/img/patch-0-13-5/tommy-twogun-staff-showcase-v2",
+    "播放或暂停 Tommy TwoGun - Explosive Flare": "/hon-content/media/img/patch-0-13-5/tommy-twogun-explosive-flare-v3",
+    "播放或暂停 Tommy TwoGun - Hollowpoint Shells": "/hon-content/media/img/patch-0-13-5/tommy-twogun-hollowpoint-v2",
+    "播放或暂停 Tommy TwoGun - Money Shot": "/hon-content/media/img/patch-0-13-5/tommy-twogun-money-shot-v4",
+    "播放或暂停 Tommy TwoGun - Money Shots": "/hon-content/media/img/patch-0-13-5/tommy-twogun-money-shot-staff",
+    "播放或暂停 Tommy TwoGun Portal Key 特效": "/hon-content/media/img/patch-0-13-5/tommy-portal-key-v2",
+    "播放或暂停 装备 Speakeasy 套装的个人资料卡": "/hon-content/media/img/patch-0-13-5/speakeasy-profile-preview"
+  },
+  "/patch-notes/0.13.6": {
+    "Play or pause Artesia 在战斗中于伤害模式与治疗模式之间切换": "/hon-content/media/img/patch-0-13-6/artesia-spotlight",
+    "Play or pause Artesia - Arcane Missile": "/hon-content/media/img/patch-0-13-6/artesia-ability-1",
+    "Play or pause Artesia - Dance of Death": "/hon-content/media/img/patch-0-13-6/artesia-ability-2",
+    "Play or pause Artesia - Arcane Bolts": "/hon-content/media/img/patch-0-13-6/artesia-ability-3",
+    "Play or pause Artesia - Essence Projection": "/hon-content/media/img/patch-0-13-6/artesia-ability-4",
+    "Play or pause Master of Bows": "/hon-content/media/img/patch-0-13-6/master-of-bows-showcase",
+    "Play or pause Master of Bows - Overcharged Shot": "/hon-content/media/img/patch-0-13-6/master-of-bows-ability-1",
+    "Play or pause Master of Bows - Acid Bomb": "/hon-content/media/img/patch-0-13-6/master-of-bows-ability-2",
+    "Play or pause Master of Bows - Weapon Enhancement": "/hon-content/media/img/patch-0-13-6/master-of-bows-ability-3",
+    "Play or pause Master of Bows - Master's Call": "/hon-content/media/img/patch-0-13-6/master-of-bows-ability-4",
+    "Play or pause Redwood Trail": "/hon-content/media/img/patch-0-13-6/redwood-trail",
+    "Play or pause Redwood Stag": "/hon-content/media/img/patch-0-13-6/redwood-stag",
+    "Play or pause Bullseye": "/hon-content/media/img/patch-0-13-6/bullseye",
+    "Play or pause Firefly Glade 名称颜色": "/hon-content/media/img/patch-0-13-6/name-color-firefly-glade",
+    "Play or pause Flip-Flop Kill Screen": "/hon-content/media/img/patch-0-13-6/flip-flop-kill-screen"
+  },
+  "/patch-notes/0.13.7": {
+    "播放或暂停：全新游戏内商店中的 Voodoo Doctor": "/hon-content/media/img/patch-0-13-7/store-tour-v2",
+    "播放或暂停：游戏内商店 Winter Sale 页面中的礼包": "/hon-content/media/img/patch-0-13-7/winter-sale-tour-v4",
+    "播放或暂停：商店展台上的 Voodoo Doctor": "/hon-content/media/img/patch-0-13-7/voodoo-doctor-showcase",
+    "播放或暂停：Voodoo Doctor - Acid Cocktail": "/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-1",
+    "播放或暂停：Voodoo Doctor - Mojo": "/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-2",
+    "播放或暂停：Voodoo Doctor - Cursed Ground": "/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-3",
+    "播放或暂停：Voodoo Doctor - Spirit Ward": "/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-4",
+    "播放或暂停：越过岩石高台瞄准的 Pyromancer 的 Dragonfire，修改前与现在": "/hon-content/media/img/patch-0-13-7/smooth-ground-targeting",
+    "播放或暂停：瞄准敌方英雄身前小兵的 Gunblade 的 Grappling Shot，修改前与现在": "/hon-content/media/img/patch-0-13-7/cast-through-invalid-targets",
+    "播放或暂停：每位玩家名字前都带有英雄图标的 Kill Feed 条目": "/hon-content/media/img/patch-0-13-7/kill-feed",
+    "播放或暂停：Engineer 炮塔头像上正在倒计时的剩余秒数": "/hon-content/media/img/patch-0-13-7/summon-timer"
+  }
+}

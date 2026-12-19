@@ -1,0 +1,1019 @@
+{
+  "checked_at": "2026-12-19T20:17:19+08:00",
+  "baseline": "9e4a240",
+  "origin": "https://heroesofnewerth.com",
+  "sitemap": "/sitemap.xml",
+  "missing_routes": [
+    "/fair-play",
+    "/patch-notes/0.13.6",
+    "/patch-notes/0.13.7"
+  ],
+  "comparison": "574 existing public source pages excluding service bridges. Normalized body text, image URLs and links. Item details reused from same-day item review. Hero recommendations compared separately by guide ID. Guide bodies subsequently checked separately. No account/service checks.",
+  "pages_with_old_version": [
+    "/",
+    "/more-information",
+    "/welcome-back",
+    "/patch-notes"
+  ],
+  "hero_recommendation_changes": [
+    "/learnatorium/heroes/aluna",
+    "/learnatorium/heroes/behemoth",
+    "/learnatorium/heroes/berzerker",
+    "/learnatorium/heroes/blacksmith",
+    "/learnatorium/heroes/blood-hunter",
+    "/learnatorium/heroes/defiler",
+    "/learnatorium/heroes/devourer",
+    "/learnatorium/heroes/electrician",
+    "/learnatorium/heroes/ellonia",
+    "/learnatorium/heroes/emerald-warden",
+    "/learnatorium/heroes/engineer",
+    "/learnatorium/heroes/flux",
+    "/learnatorium/heroes/geomancer",
+    "/learnatorium/heroes/gravekeeper",
+    "/learnatorium/heroes/hammerstorm",
+    "/learnatorium/heroes/kane",
+    "/learnatorium/heroes/lord-salforis",
+    "/learnatorium/heroes/monkey-king",
+    "/learnatorium/heroes/moraxus",
+    "/learnatorium/heroes/parasite",
+    "/learnatorium/heroes/pebbles",
+    "/learnatorium/heroes/rhapsody",
+    "/learnatorium/heroes/silhouette",
+    "/learnatorium/heroes/solstice",
+    "/learnatorium/heroes/tempest"
+  ],
+  "guide_lists_changed": [
+    "/guides",
+    "/guides/heroes/accursed",
+    "/guides/heroes/aluna",
+    "/guides/heroes/amun-ra",
+    "/guides/heroes/andromeda",
+    "/guides/heroes/arachna",
+    "/guides/heroes/armadon",
+    "/guides/heroes/behemoth",
+    "/guides/heroes/berzerker",
+    "/guides/heroes/blacksmith",
+    "/guides/heroes/blood-hunter",
+    "/guides/heroes/bombardier",
+    "/guides/heroes/bubbles",
+    "/guides/heroes/bushwack",
+    "/guides/heroes/chronos",
+    "/guides/heroes/corrupted-disciple",
+    "/guides/heroes/cthulhuphant",
+    "/guides/heroes/dampeer",
+    "/guides/heroes/deadwood",
+    "/guides/heroes/defiler",
+    "/guides/heroes/demented-shaman",
+    "/guides/heroes/devourer",
+    "/guides/heroes/doctor-repulsor",
+    "/guides/heroes/drunken-master",
+    "/guides/heroes/electrician",
+    "/guides/heroes/ellonia",
+    "/guides/heroes/emerald-warden",
+    "/guides/heroes/empath",
+    "/guides/heroes/engineer",
+    "/guides/heroes/fayde",
+    "/guides/heroes/flint-beastwood",
+    "/guides/heroes/flux",
+    "/guides/heroes/forsaken-archer",
+    "/guides/heroes/gauntlet",
+    "/guides/heroes/gemini",
+    "/guides/heroes/geomancer",
+    "/guides/heroes/glacius",
+    "/guides/heroes/gravekeeper",
+    "/guides/heroes/gunblade",
+    "/guides/heroes/hammerstorm",
+    "/guides/heroes/hellbringer",
+    "/guides/heroes/jeraziah",
+    "/guides/heroes/kane",
+    "/guides/heroes/keeper-of-the-forest",
+    "/guides/heroes/kinesis",
+    "/guides/heroes/king-klout",
+    "/guides/heroes/klanx",
+    "/guides/heroes/kraken",
+    "/guides/heroes/legionnaire",
+    "/guides/heroes/lodestone",
+    "/guides/heroes/lord-salforis",
+    "/guides/heroes/magebane",
+    "/guides/heroes/magmus",
+    "/guides/heroes/maliken",
+    "/guides/heroes/martyr",
+    "/guides/heroes/master-of-arms",
+    "/guides/heroes/midas",
+    "/guides/heroes/monarch",
+    "/guides/heroes/monkey-king",
+    "/guides/heroes/moon-queen",
+    "/guides/heroes/moraxus",
+    "/guides/heroes/myrmidon",
+    "/guides/heroes/night-hound",
+    "/guides/heroes/nomad",
+    "/guides/heroes/nymphora",
+    "/guides/heroes/ophelia",
+    "/guides/heroes/pandamonium",
+    "/guides/heroes/parasite",
+    "/guides/heroes/pearl",
+    "/guides/heroes/pebbles",
+    "/guides/heroes/pestilence",
+    "/guides/heroes/pharaoh",
+    "/guides/heroes/plague-rider",
+    "/guides/heroes/pollywog-priest",
+    "/guides/heroes/predator",
+    "/guides/heroes/prisoner-945",
+    "/guides/heroes/prophet",
+    "/guides/heroes/puppet-master",
+    "/guides/heroes/pyromancer",
+    "/guides/heroes/rampage",
+    "/guides/heroes/ravenor",
+    "/guides/heroes/revenant",
+    "/guides/heroes/rhapsody",
+    "/guides/heroes/riftwalker",
+    "/guides/heroes/riptide",
+    "/guides/heroes/sand-wraith",
+    "/guides/heroes/scout",
+    "/guides/heroes/shadowblade",
+    "/guides/heroes/silhouette",
+    "/guides/heroes/sir-benzington",
+    "/guides/heroes/slither",
+    "/guides/heroes/solstice",
+    "/guides/heroes/soul-reaper",
+    "/guides/heroes/soulstealer",
+    "/guides/heroes/succubus",
+    "/guides/heroes/swiftblade",
+    "/guides/heroes/tarot",
+    "/guides/heroes/tempest",
+    "/guides/heroes/the-chipper",
+    "/guides/heroes/the-dark-lady",
+    "/guides/heroes/the-gladiator",
+    "/guides/heroes/the-madman",
+    "/guides/heroes/thunderbringer",
+    "/guides/heroes/torturer",
+    "/guides/heroes/tundra",
+    "/guides/heroes/valkyrie",
+    "/guides/heroes/vindicator",
+    "/guides/heroes/voodoo-jester",
+    "/guides/heroes/war-beast",
+    "/guides/heroes/witch-slayer",
+    "/guides/heroes/wretched-hag",
+    "/guides/heroes/zephyr"
+  ],
+  "guide_cards": {
+    "old": 2604,
+    "current": 2617,
+    "revised": {
+      "c7ceee45-f02c-4e04-b269-69a7d33e7773": [
+        [
+          "Legio the Jungle@",
+          "v 1.0.0",
+          "更新于：2026/9/18",
+          "Forests of Caldavar",
+          "Jungle"
+        ],
+        [
+          "Legio the Jungle@",
+          "v 1.0.0",
+          "更新于：2026/11/29",
+          "Forests of Caldavar",
+          "Jungle"
+        ]
+      ],
+      "663a0b52-2d06-473d-b1d0-396e83e8e7ad": [
+        [
+          "MWKEEPER BURST DAMAGE",
+          "v 1.0.0",
+          "更新于：2026/11/12",
+          "Midwars",
+          "Carry"
+        ],
+        [
+          "MWKEEPER BURST DAMAGE by GHETTOBLASTER",
+          "v 1.0.0",
+          "更新于：2026/12/10",
+          "Midwars",
+          "Carry"
+        ]
+      ],
+      "a1383631-3867-4c96-9474-0a765423bba5": [
+        [
+          "WYG's Guide to Core Gauntlet",
+          "v 1.0.0",
+          "更新于：2026/1/3",
+          "Forests of Caldavar",
+          "Mid"
+        ],
+        [
+          "WYG's Guide to Core Gauntlet",
+          "v 1.0.0",
+          "更新于：2026/12/12",
+          "Forests of Caldavar",
+          "Mid"
+        ]
+      ],
+      "c53d32c5-b3e1-4fa2-97ea-36ff5954dada": [
+        [
+          "Super Vip MasterNan",
+          "v 1.0.0",
+          "更新于：2026/10/8",
+          "Forests of Caldavar",
+          "Carry"
+        ],
+        [
+          "Super Vip MasterNan",
+          "v 1.0.0",
+          "更新于：2026/12/6",
+          "Forests of Caldavar",
+          "Carry"
+        ]
+      ],
+      "90ca9712-3347-49ff-8420-c0a500ca9235": [
+        [
+          "Midwars Contra",
+          "v 1.0.0",
+          "更新于：2026/1/9",
+          "Midwars",
+          "Mid"
+        ],
+        [
+          "Midwars Contra",
+          "v 1.0.0",
+          "更新于：2026/11/26",
+          "Midwars",
+          "Mid"
+        ]
+      ],
+      "fb977698-3ed5-4e0a-a144-8187c7c74817": [
+        [
+          "WYG's Guide to Core Lord Salforis",
+          "v 1.0.0",
+          "更新于：2026/6/19",
+          "Forests of Caldavar",
+          "Mid"
+        ],
+        [
+          "WYG's Guide to Core Lord Salforis",
+          "v 1.0.0",
+          "更新于：2026/12/10",
+          "Forests of Caldavar",
+          "Mid"
+        ]
+      ],
+      "0e57c77e-a639-480a-9783-46d204e73e3c": [
+        [
+          " RAVE by GHETTOBLASTER",
+          "v 1.0.0",
+          "更新于：2026/11/16",
+          "Midwars",
+          "Carry"
+        ],
+        [
+          " RAVE by GHETTOBLASTER",
+          "v 1.0.0",
+          "更新于：2026/12/10",
+          "Midwars",
+          "Carry"
+        ]
+      ],
+      "2482839d-3842-4f32-860e-8bc26c116ea4": [
+        [
+          "HAATRED GRAVE MIDWAR",
+          "v 1.0.0",
+          "更新于：2026/10/22",
+          "Midwars",
+          "Carry"
+        ],
+        [
+          "HAATRED'S GRAVE MIDWAR",
+          "v 1.0.0",
+          "更新于：2026/12/4",
+          "Midwars",
+          "Carry"
+        ]
+      ],
+      "23a27bbc-126c-46b4-92ab-73d55e4e771f": [
+        [
+          "MW Carry Klanx ",
+          "v 1.0.0",
+          "更新于：2026/11/12",
+          "Midwars",
+          "Mid"
+        ],
+        [
+          "MW Carry Klanx ",
+          "v 1.0.0",
+          "更新于：2026/12/3",
+          "Midwars",
+          "Mid"
+        ]
+      ],
+      "5217c4b6-0af5-465a-8012-b30b642ea380": [
+        [
+          "8888",
+          "v 1.0.0",
+          "更新于：2026/11/24",
+          "Forests of Caldavar",
+          "Mid"
+        ],
+        [
+          "8888",
+          "v 1.0.0",
+          "更新于：2026/12/11",
+          "Forests of Caldavar",
+          "Mid"
+        ]
+      ],
+      "b83ad5c2-6d1a-4c6c-b08d-cc77b695e38f": [
+        [
+          "Geo No.1",
+          "v 1.0.0",
+          "更新于：2026/2/22",
+          "Forests of Caldavar",
+          "Soft support"
+        ],
+        [
+          "Geo No.1",
+          "v Ball",
+          "更新于：2026/12/12",
+          "Forests of Caldavar",
+          "Hard support"
+        ]
+      ],
+      "7ad2ecfd-7d38-449a-b77e-391807b4d05f": [
+        [
+          "i Could Feel ur Feelings",
+          "v 1.0.0",
+          "更新于：2026/2/11",
+          "Midwars",
+          "Hard support"
+        ],
+        [
+          "i Could Feel ur Feelings",
+          "v 1.0.0",
+          "更新于：2026/12/3",
+          "Midwars",
+          "Hard support"
+        ]
+      ],
+      "dd8889d4-8249-4d81-bf22-01527cf39e00": [
+        [
+          ":O Power Slasher :O ",
+          "v 1.0.0",
+          "更新于：2026/8/17",
+          "Forests of Caldavar",
+          "Hard support"
+        ],
+        [
+          ":O Power Slasher :O ",
+          "v 1.0.0",
+          "更新于：2026/12/3",
+          "Forests of Caldavar",
+          "Hard support"
+        ]
+      ],
+      "91ecbc27-15d2-44ca-9456-f260752469ce": [
+        [
+          "Super VIP Bushwack DOG MasterNan",
+          "v 1.0.0",
+          "更新于：2026/10/30",
+          "Forests of Caldavar",
+          "Carry"
+        ],
+        [
+          "Super VIP Bushwack DOG MasterNan",
+          "v 1.0.0",
+          "更新于：2026/12/3",
+          "Forests of Caldavar",
+          "Carry"
+        ]
+      ],
+      "65e5eb78-b5cd-4732-86f8-a5f807c23b69": [
+        [
+          "Warden",
+          "v 1.0.0",
+          "更新于：2026/10/2",
+          "Forests of Caldavar",
+          "Carry"
+        ],
+        [
+          "Warden",
+          "v 1.0.0",
+          "更新于：2026/12/14",
+          "Forests of Caldavar",
+          "Carry"
+        ]
+      ],
+      "8105ac13-ecdf-4eec-aa5e-db9c5fb67f16": [
+        [
+          "E is for \"Emergencies Only!\"",
+          "v 1.0.0",
+          "更新于：2026/2/25",
+          "Midwars",
+          "Hard support"
+        ],
+        [
+          "E is for \"Emergencies Only!\"",
+          "v 1.0.0",
+          "更新于：2026/12/1",
+          "Midwars",
+          "Hard support"
+        ]
+      ],
+      "7db59310-fca9-46ab-9634-dd923bc7c4f4": [
+        [
+          "Defiler 888",
+          "v 1.0.0",
+          "更新于：2026/10/5",
+          "Forests of Caldavar",
+          "Mid"
+        ],
+        [
+          "888",
+          "v 1.0.0",
+          "更新于：2026/11/25",
+          "Forests of Caldavar",
+          "Mid"
+        ]
+      ]
+    },
+    "added": [
+      "04520358-c217-4c24-9adb-b8f14a041ce7",
+      "04ff9f77-fcff-4fa5-a108-caac34b28f2a",
+      "05a6c727-b397-4c0e-8969-0bb4e8687705",
+      "09b81836-0e6f-40d9-abda-e991d82a1976",
+      "0c71e986-06fc-412c-b73e-ce2bfa63d464",
+      "0e0afe3a-15ed-4597-a897-c590b88da116",
+      "0ef8a810-dea1-4ef2-b80d-ae5cd4ec9240",
+      "13b4cbd2-fc20-4ff3-a57b-8fc115041606",
+      "16914507-1739-489e-bb9a-58784c48ef16",
+      "18506c30-c942-4df2-8c59-f80454fbc8a0",
+      "1c67ba8c-e725-491a-ad93-cd78d0cc4e98",
+      "1c7da241-9879-4471-b41f-fbc5fcf468f0",
+      "1d8b2c63-b180-48bf-9b36-dbb2132ce4e2",
+      "1e9018e5-e2e9-49b7-a63a-35a29e6c2b33",
+      "1eb890c3-f7ea-494c-9ea9-9f04969f5a86",
+      "254301fb-4d21-4844-909d-243defcb8f47",
+      "2d150301-0597-46a2-a023-b27f5d593ed8",
+      "2dd4cec0-cd9a-4773-8045-ac6d23f729d8",
+      "2ed2037b-eeee-471a-9cc5-4f608661284f",
+      "2f179c00-7eb1-422f-83b0-de7dd619bb8e",
+      "3146f051-d410-47bb-883f-f020f5546f02",
+      "32270835-5049-4bac-b465-48f5a2ec346d",
+      "33fbbbef-dba0-49cb-bd0b-1ede9faeecf1",
+      "3902a8a6-4cba-4fa2-ac61-f241d6065a64",
+      "3d9b9717-fa79-4a8e-8ab6-7f5fb07c6a43",
+      "40abc255-0500-4594-8631-6edafd1e9ff0",
+      "41700b14-efa1-4dbc-a54b-a170f0c34450",
+      "4278042a-8c02-4216-9938-591bf56078f6",
+      "45f90803-1e47-48d4-90a9-79b4c5605713",
+      "4703e828-44d6-4c92-a3cc-4b0591a4973f",
+      "49340ee0-4400-426c-8c0b-ef331109bf77",
+      "4e90bd2f-d7d0-44db-b203-571695574720",
+      "5018c348-fd71-463a-b489-9cc384efba40",
+      "538aabd8-50a1-455d-a459-f32f573e364e",
+      "5543a37c-057c-4990-8607-4df1fa537ccd",
+      "5551bfce-0102-4860-9ee1-3bbb12c92839",
+      "55a73b67-25f9-43ac-9d4c-b30f1cd4249b",
+      "55bec329-f0d3-45f3-9247-b433e38ecab7",
+      "57579b76-0921-47fa-9757-4df08b9bc6a8",
+      "57eacee4-2037-4a94-ae40-aa0b81823978",
+      "5992b042-b80e-411c-a5e9-1768b5b91fb1",
+      "5a20ae5e-f34e-42d8-99a4-22c93d736757",
+      "5f742dbb-9341-4daf-a9de-25ae2447ee2f",
+      "61683629-1d27-42e5-b993-01a370181bfe",
+      "6256f68c-05da-49a2-b352-973ceee83dd6",
+      "6395d779-476b-4cce-824a-6f21b46032dd",
+      "640ef3e9-e266-47c6-9edd-8e80c51999f3",
+      "642d691a-61dc-47ad-b381-baac1259cff8",
+      "648d3a8b-c734-43af-a909-0d5b78821ed5",
+      "66041d25-b467-4833-a8ba-fb722485b150",
+      "694183d8-6499-497c-b977-4b36325d89bc",
+      "6c0b311b-e6bc-4710-ba46-a626344b7154",
+      "6fe3f52f-4650-474b-ba99-80dbcd22615b",
+      "70b1cac3-1677-4705-853d-133f98eb0577",
+      "7217194c-0bf5-4d6f-b882-9ae5bc6ed48e",
+      "74f3d9a7-3cf0-45e4-8562-1370b38bc4d2",
+      "76ded8e8-01ab-4d30-863a-19d516b35245",
+      "78eb5bf6-85ca-48a5-ae34-e7dfd6971ec3",
+      "79fc8ef6-641a-4486-bc43-6dc18c8842ac",
+      "7b353baa-7e23-403f-8aad-9b7ba4913298",
+      "7b7b6614-5b9c-457e-9ce5-c173de377133",
+      "7d9376a1-7f16-4880-b0b3-45b495129ae2",
+      "7e55e625-dd4d-47eb-a39d-53ce13ded014",
+      "7e7f00b6-c171-431b-a68c-b2d8e03ff971",
+      "7ec9fa5a-d2a8-449a-939a-6802e7532865",
+      "81a9c4f4-2739-46e8-b1fa-2995d0f1bce2",
+      "82297026-8132-4b0e-9a49-1d1e101a6d1c",
+      "83fed677-24ea-4c3b-b3de-1820f6aad2a3",
+      "85d16933-5fb1-4b4b-b026-8e3d8f396aea",
+      "8761498d-ee2f-4677-901f-7b2295a55bbc",
+      "8b6b8fb7-4909-4e37-a4e3-625934878949",
+      "8ba958a2-75ce-4cab-a219-92733923b20e",
+      "8bdfaeb7-cf10-4a42-9be9-d859762b5abc",
+      "8c7e64f9-6c43-4fdc-96c6-0f43f6fbbdc1",
+      "8d70baf5-c201-4670-b4ca-c36c13027038",
+      "8d9ecdbf-1524-4747-b6ed-dc456c8155c7",
+      "8e9b20f3-0b05-4914-a362-005ea4e64518",
+      "8f8ba49b-9401-4af2-94d2-535b7fa72900",
+      "954852c1-8db7-460b-8442-c3be0cd84ce1",
+      "982ab60b-7bca-4a8d-916e-5b2e5af487ae",
+      "9bbabfca-266f-4034-a952-7c0737258070",
+      "9f75dd35-77b7-4227-b6ee-b866a3304585",
+      "a07246e6-60a2-4961-9b14-d3d7d5c591e0",
+      "a0df90a3-4ffb-4e00-9f9c-5f96b02295b9",
+      "a661b7fc-90c5-428c-8402-7e95648bc7b1",
+      "a742f3bb-6df3-4348-b3e5-b59fdbc35afc",
+      "a9e27602-5e21-43d4-91e6-acaefd7d3bf8",
+      "a9f679dd-5902-4749-b07e-7849bce9855a",
+      "ad4b75fc-d11b-49b8-8451-78ff12afd7d3",
+      "b0b7ad89-76cd-4c9f-a572-3d85eb82b92f",
+      "b238f4a8-f3dd-449a-8d01-b81d1c4adb2c",
+      "b32563ad-3116-4463-bc7c-3d49a811fec5",
+      "b875c065-b328-4353-8f3e-ef7a87722d4a",
+      "b8cf2211-4d3e-429e-b0d8-cb8a88d489be",
+      "bb748a10-6375-4c66-a0cf-689330676e59",
+      "bdd037e7-f598-468f-884c-e0d05af3404f",
+      "bf581ae3-92bd-4046-a080-d237ead46e03",
+      "c16bb2c7-e754-4f40-8418-a4f2ea5b2426",
+      "c415c9e5-b532-4d90-8d31-09b052a05d4d",
+      "c65d26b5-09f3-4d5c-87ff-b8eddfdb7e58",
+      "c94066d7-efea-4710-ab40-9860b303bb46",
+      "c99e7de6-02d7-46f2-8203-e03e1a8f7f3b",
+      "cc524b4f-b10a-4dcf-94f4-cb28368746fd",
+      "cdef6c1e-3cd8-49f9-bb5c-37d1ac029515",
+      "ce2bc315-c02f-428e-906e-2ba0a069db21",
+      "ce4e9c7f-922e-4fa8-878c-26f7d1444038",
+      "d14dd1b0-ecb9-4cf9-a33e-cb5c44a3821d",
+      "d3f1c7bb-b180-4564-b98a-dd259338756f",
+      "d770c5b2-2b6e-477b-b0ce-8e5a40a3435c",
+      "d87adab3-b226-4bb8-b1ce-0cffa642c64d",
+      "d9da01e9-0498-472e-8fde-0759bf2628c9",
+      "de57da87-413b-4a7f-a0fc-d60fc2e97c87",
+      "de99a9e1-9bf5-49c4-87f0-86942c1f9639",
+      "df62bb4d-cbdc-4dbe-b4fa-ca1a5a53cb54",
+      "e018daa1-4684-431e-ad60-6d238aa7c3fc",
+      "e06dcd51-b1c8-47fb-871b-a1ca7909ae56",
+      "e0fdd746-8bdb-49a5-8822-aad7323d4415",
+      "e1f7953c-a67a-4710-b48c-2c3db5ba9317",
+      "e26b70a8-ddb7-400e-822e-e65af45c4cbc",
+      "e32c7b1f-2b63-434e-a016-5cbac4101f72",
+      "e49895c9-01f8-48a7-9295-5e82533fb94b",
+      "e560bcdd-e7ec-4791-bca8-60419acc6eb2",
+      "e6a6bb36-849c-43cf-af7d-ebe1fc7c4b46",
+      "e74bdf9c-49c3-405d-9c42-0987b62bbc19",
+      "e82de741-c9c5-48d3-89be-c419fab29226",
+      "ed0b1c6c-0b97-4d2f-9a6d-de541755581f",
+      "f04b1d3b-9864-4e73-9c47-ed11bc065591",
+      "f064952c-61d7-4209-97ad-372c8c8bdf07",
+      "f07a765f-5fec-46a4-9577-9f8ef39a31e2",
+      "f3caae38-f3f3-4788-9d7f-6466e76d857f",
+      "f5ea1dcb-18e5-44b8-a585-fd71c7f6b82f",
+      "f778b98a-26b0-497d-8e72-232fc8836120",
+      "fb5a3b3b-3896-40c7-9ce8-9e268ee2e602",
+      "fc5669a8-4bef-4a79-a7c7-eb866746380b",
+      "fd8242e7-24b9-4ad8-9887-7d80a1de1564"
+    ],
+    "unlisted": [
+      "044fba4e-af14-4a11-a5ea-77217e2a0ac5",
+      "08f1e349-f872-4660-99f3-47ce763e44d6",
+      "092ba7af-2b3b-42b5-bf76-5aa9fec08b11",
+      "0cc80a6a-468f-418b-a45b-db145b9915d6",
+      "0d3726a4-df6c-425d-b69e-d76d4fe21898",
+      "10f8ae01-7c77-4eb3-ab5f-fc1f640a5251",
+      "1206fa67-7a44-485f-8329-3ea76280c2f3",
+      "14de2a53-e354-4029-a5bc-a06471152bca",
+      "1501fae5-5ff3-4ff2-8405-89834566eceb",
+      "16659f85-0f3a-4552-99b3-e77478ec3526",
+      "16c7f284-1bb2-40a9-a388-72ef7b41201f",
+      "176e8695-c037-444d-a774-f00f711a215c",
+      "1ebe0708-4c45-4fde-ab16-abde90143ec3",
+      "1f708597-07a0-4ba7-aa17-3569758596de",
+      "20ff11c8-de15-4ea9-83bf-5d000eea353f",
+      "240ed896-3bf7-4031-b7a0-4bc978bb875c",
+      "25694469-26c7-4a6d-bc5a-2c766f620987",
+      "287c962f-7049-4629-907b-beee775934d6",
+      "2ae10fb1-25b3-418c-b34f-60bae3704c4a",
+      "2c8fb725-ee90-4e8b-a553-750c931a5a25",
+      "2d0f232c-70a5-4ceb-a56f-e14a785ec498",
+      "2ddc7830-9c5c-43f0-bb1b-cb00c55fdcc7",
+      "2f1141b4-5613-4315-af0d-3c3b0a191d0e",
+      "303cac51-e0a1-4c89-83e3-6edbb422cd63",
+      "34e0c8de-885c-487d-8d88-0620d11b2da7",
+      "35f9a84d-eb0a-4119-afc9-06730b610714",
+      "36a1739c-8dd7-48cc-ae49-9b3f2e5fc212",
+      "37698713-db67-4a73-a6a1-78c6fdefadb4",
+      "3939529e-85a9-4f1c-ad32-2d3785b13005",
+      "39df1974-5f93-4ff4-964d-cf9cbf82563d",
+      "3d313796-a330-41ad-aa40-060464102b4f",
+      "3f8e8fac-af5e-4cd7-8d0e-6655cb6c1953",
+      "447f951c-6e80-4a7c-acf7-57b57b1816dd",
+      "4848ac40-24d4-41a3-be84-a3b4af1bc24c",
+      "48b67001-0c7c-48d7-8e59-148b39954cb2",
+      "490f0831-b4ef-4d06-8ff8-a1ca8d163f5e",
+      "495b3fee-caa3-49f1-90c4-e0cc747bd331",
+      "4a2c7520-7547-4374-ab59-18033eed6c76",
+      "4d741583-3a49-43e8-a063-fcfea71acecb",
+      "4e2f5e44-e977-4939-ae5e-75a5d92367f6",
+      "551d2a08-f488-4f4f-aebd-f2f640e4cd91",
+      "554e0d8a-a52e-4c22-94a7-735bb0835c1e",
+      "565bac11-e3f8-4f6b-a421-a36aa9de6306",
+      "59237e34-d65a-428a-8054-9f8678d793ed",
+      "594a3105-27de-4d81-b070-84d686b53224",
+      "5b250434-21a4-4a9e-a894-be7aa096febe",
+      "5e380408-0cd4-4b3f-b59c-6a22973e50f5",
+      "61868ab8-3099-49fe-bc3b-6b6d13229942",
+      "648fa669-4a2c-4200-a620-bd2f325f25f8",
+      "674b69ca-5cf9-4c73-8358-b801619fc557",
+      "6fad04b0-dcc4-4e9e-8393-d832ba0c301d",
+      "709732a6-f595-4490-bea4-d9e390b679c8",
+      "737aed8f-44ed-47e6-a115-94efa8f1e4c4",
+      "73c16636-8fee-4ec2-8d3f-66240a1af583",
+      "76d7ab58-be2c-4115-9702-6b663918fbd7",
+      "77ecce0d-9a1e-4677-ad50-d17efb4ed914",
+      "78689410-0160-4d86-8698-44104e180d39",
+      "7b0185d4-598c-48e0-80f8-c2e49c9eeb75",
+      "7e2b0853-b018-4d90-bd06-84ba255faab9",
+      "7ee71dd4-b857-4d13-a486-53852bacd4af",
+      "84fcc98d-e490-405a-a2c6-011efe11b54f",
+      "85b546ed-a22c-4f04-bf11-9f6d5c4f9f1e",
+      "8804977b-ba85-4aa5-af56-1e346b639c3b",
+      "889b96f9-d6b5-4ad6-97a3-434c4c7db518",
+      "8bcf694b-23b5-495e-8897-4b908f22adb7",
+      "8c2f6b40-2f8f-4a2d-92d7-aa7cf87115c7",
+      "8c77fbe1-862e-40f5-8032-f4392cd7d1a4",
+      "8cc20769-9b68-4803-a79d-972e3331b378",
+      "90f9819e-dc43-4dd2-b43a-f592e4e05f4f",
+      "91b1fd4b-98e6-4f17-81e8-0cb547b5e197",
+      "91d811ee-288e-44b5-bd96-858f55e812e3",
+      "94615fb7-a94e-4877-ba79-22a9b41ac196",
+      "963c4153-91d0-4889-a8da-3cfc13746b9e",
+      "97e197ad-2198-4236-9c25-c5c7a13cbed5",
+      "9c1ebf1c-16d2-4ca0-b07e-3670fc121700",
+      "9cf74c98-db9b-4ad2-928a-e9c78880b733",
+      "9e15689a-796d-4c9b-88b9-6675fc3f57af",
+      "9e97622d-45c9-4939-8d94-550866403272",
+      "a089f700-af27-4b8c-900c-2fbaf9d3d235",
+      "a5af7f8a-b193-4908-bddf-9582e52182cf",
+      "a6e3ec4c-3dc8-4660-9f1c-8b649785db3b",
+      "a7562ac7-ac21-4f54-a0e9-a3955201754e",
+      "a7eb9487-e124-4bd2-8612-cc282338d9c1",
+      "a9cab496-2af8-4fa7-9603-e3e6ffd79757",
+      "aac3cd4d-07ea-461a-b9db-c4ee6859b8f3",
+      "ab83ac40-7640-4e47-9c19-79d3c4875e5e",
+      "ae34a46f-1671-415a-9b55-6d93f4c5d358",
+      "b04ce120-168d-4316-aaa0-ecbb1799fc83",
+      "b4f9a677-1bf0-4b2b-8bde-bc912a4ba1e3",
+      "b6178d63-2aa9-4c2a-a6c8-7bf439f1b24f",
+      "b797d628-afec-4f2b-8b14-76e53f9fea1b",
+      "b7f0409f-d417-4ab6-8d55-53bbdca47151",
+      "ba11ffd6-6796-4198-97f7-2e18f63b78fb",
+      "bacbd312-f391-4139-a4ec-059c213b8edb",
+      "bbb006e0-1180-4307-85b2-416c91d33fa5",
+      "c0a3836d-03a3-4548-96f1-0f4d26b062b3",
+      "c149b666-da86-4410-910c-77b90ab15507",
+      "c4624ed3-3e82-4a1b-a2b1-9831a16d5e0b",
+      "c70cb421-1955-4db7-bee5-9230b664e494",
+      "c85873a7-af50-4e3b-8b07-35fd4d6111e2",
+      "cb5be68d-0c5e-4564-a304-9ac71a9f4448",
+      "cd0b4a12-9553-4512-9225-876f06984728",
+      "d27265d5-a085-4edf-a190-2896b9fe7d13",
+      "d4297d62-577c-4ad1-bad7-e31dbea56b52",
+      "d51b73bf-d2a6-4884-aad0-3860246c115a",
+      "d712f13e-5eae-477e-8b5b-95dfa4e5e037",
+      "d9fba492-25e7-4b5b-be14-ffb82116a8d2",
+      "dbe00af9-dbc8-4c32-9e37-c47cc1e4bb9d",
+      "e8b166c3-280a-4578-957a-0e526f3a8027",
+      "eb88ed33-a02f-4e94-a300-8ffebe8a1e13",
+      "ec5f731e-b6f4-42cb-b448-7366bf6c2288",
+      "eccf7ae3-8cfa-4b50-ba37-0d1735a9d083",
+      "ee1ca56f-0503-474a-a48e-eee09a578dc3",
+      "ef305bed-3929-4b8d-98d3-78ec1dd840d4",
+      "f599e1db-3d0c-48e9-ac9f-204a68950b41",
+      "f78897ce-2b02-4d20-8c26-c8925233af47",
+      "f7dac5a7-35eb-4b35-b9b2-713aa82267ec",
+      "f91cc877-0be3-45fb-812b-00505f3a0158",
+      "fa1e23bb-7932-48d2-b1c1-debd9f77528d",
+      "faac81b7-b21d-42cf-abd5-5f3d6aaa0ccf",
+      "fef35eaf-f114-441b-89ef-0f77e889c538",
+      "ffc30c32-d369-41cd-836e-92cb06d7b6fe"
+    ]
+  },
+  "guide_scope": "Public lists only. Unlisted IDs do not imply removal. Revised entries compare titles, versions, dates and category labels.",
+  "game_data": "https://heroesofnewerth.com/assets/gamedata-fd402de4803b.json",
+  "data_differences": {
+    "Hero_Klanx": {
+      "storePassiveEffect": [
+        "effects/body_store.effect",
+        "store/effects/store_body.effect"
+      ]
+    },
+    "Ability_PhoenixBoss2": {
+      "castEffect": [
+        [
+          "effects/start_sound.effect"
+        ],
+        null
+      ]
+    },
+    "Ability_Gauntlet4_Sub": {
+      "dynamicPrecache": [
+        [
+          "effects/aoe.effect",
+          "../../polyphemus/ability_04/effects/impact_staff.effect",
+          "../ability_01/effects/impact.effect"
+        ],
+        [
+          "effects/aoe.effect",
+          "../../polyphemus/ability_04/effects/impact_staff.effect",
+          "../ability_01/effects/impact.effect",
+          "effects/impact_staff.effect"
+        ]
+      ]
+    },
+    "Ability_Kraken4": {
+      "targetScheme": [
+        [
+          "nonboss_enemy_units"
+        ],
+        [
+          "enemy_nonboss_units"
+        ]
+      ]
+    },
+    "Ability_AmunRa2": {
+      "statusEffectTooltip": [
+        [
+          "State_AmunRa_Ability2"
+        ],
+        [
+          "State_AmunRa_Ability2_Enemy"
+        ]
+      ]
+    },
+    "Ability_BloodHunter1": {
+      "statusEffectTooltip": [
+        [
+          "State_BloodHunter_Ability1"
+        ],
+        [
+          "State_BloodHunter_Ability1_Debuff"
+        ]
+      ]
+    },
+    "Ability_Cthulhuphant4": {
+      "castEffectType": [
+        [
+          "Superior Magic"
+        ],
+        [
+          "SuperiorMagic"
+        ]
+      ]
+    },
+    "Ability_Prisoner1": {
+      "lineCastMaxRange": [
+        null,
+        [
+          1025
+        ]
+      ]
+    }
+  },
+  "hero_and_ability_icon_sha256": {
+    "ok": 571
+  },
+  "icon_exceptions": {},
+  "completed_at": "2026-12-19T12:43:16+00:00",
+  "body_check": {
+    "attempted": 2739,
+    "public": 2738,
+    "new": 135,
+    "updated_content_or_metadata": {
+      "082b92fc-3f75-4fce-95cd-9d85aafc037c": [
+        "description",
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide",
+        "patchTag",
+        "versionNumber"
+      ],
+      "0e57c77e-a639-480a-9783-46d204e73e3c": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "17303d7f-12ae-4405-8c05-cfbae1c8353e": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "2032d572-6dd7-4d44-b8b4-3fa13ed9f75e": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "23a27bbc-126c-46b4-92ab-73d55e4e771f": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide"
+      ],
+      "2482839d-3842-4f32-860e-8bc26c116ea4": [
+        "guideName",
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "3635b0ea-664a-4d4b-b06b-160db0cc3886": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "39838820-0bb2-412c-9cb5-98c4fcba26d9": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "3edf994a-702c-4958-bd51-4097bc641039": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "5217c4b6-0af5-465a-8012-b30b642ea380": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "551d2a08-f488-4f4f-aebd-f2f640e4cd91": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide"
+      ],
+      "5fe33480-3cff-45fc-8b5b-8a8b413046d7": [
+        "description",
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "65e5eb78-b5cd-4732-86f8-a5f807c23b69": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "663a0b52-2d06-473d-b1d0-396e83e8e7ad": [
+        "guideName",
+        "lastUpdated"
+      ],
+      "7ad2ecfd-7d38-449a-b77e-391807b4d05f": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "8105ac13-ecdf-4eec-aa5e-db9c5fb67f16": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "820c6a6e-952d-4320-897f-962498f6ade6": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "885a21e9-de82-4e59-a59e-f7a08bc6075e": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "8d6574b7-cc0d-4f34-9b64-e6f8f4e38b32": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide",
+        "patchTag",
+        "versionNumber"
+      ],
+      "91ecbc27-15d2-44ca-9456-f260752469ce": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "97e197ad-2198-4236-9c25-c5c7a13cbed5": [
+        "guideName",
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "a1383631-3867-4c96-9474-0a765423bba5": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "a9f46ac2-b7c5-4791-a9b2-f005b1c49fa7": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "ac01aab3-d9a1-4995-96d1-da0d4a166337": [
+        "description",
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "b3fa5d50-e825-4174-81d3-f715bb953c83": [
+        "authorName"
+      ],
+      "b66571ad-ff51-463c-b4ae-f56dab034c22": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "b83ad5c2-6d1a-4c6c-b08d-cc77b695e38f": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "role",
+        "versionNumber"
+      ],
+      "bbb006e0-1180-4307-85b2-416c91d33fa5": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "bc225945-9a55-4d14-83ad-e6607143466a": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "bd3c74f5-074d-4542-bf8d-06c118eb025b": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "c53d32c5-b3e1-4fa2-97ea-36ff5954dada": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "c7ceee45-f02c-4e04-b269-69a7d33e7773": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide"
+      ],
+      "cfcfd0d8-5fac-4a43-82ed-e19a43452e2f": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "dc96a00d-7b65-480f-9b6a-e5f0133b2e44": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide",
+        "patchTag",
+        "versionNumber"
+      ],
+      "dd8889d4-8249-4d81-bf22-01527cf39e00": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "e62607c2-1422-402d-b645-598b82635410": [
+        "authorName"
+      ],
+      "ed23dc4d-efc7-47fa-958c-48a6aff58f3b": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide",
+        "patchTag",
+        "versionNumber"
+      ],
+      "eef09e6f-37fc-409b-9fd9-54487e188b07": [
+        "itemCategories",
+        "lastUpdated",
+        "levelGuide",
+        "patchTag",
+        "versionNumber"
+      ],
+      "f1be4949-fe3b-425b-ab83-6f80385b194e": [
+        "itemCategories",
+        "lastUpdated",
+        "patchTag",
+        "versionNumber"
+      ],
+      "f5a34947-459f-4ec6-81c0-dab643692c87": [
+        "authorName"
+      ],
+      "fb977698-3ed5-4e0a-a144-8187c7c74817": [
+        "itemCategories",
+        "lastUpdated"
+      ],
+      "fbd1689f-8f88-4fc1-a237-bf81246e54a6": [
+        "authorName"
+      ]
+    },
+    "only_votes_or_favorites": 1184,
+    "unchanged": 1377,
+    "retained_404": [
+      "ee1ca56f-0503-474a-a48e-eee09a578dc3"
+    ]
+  },
+  "synchronized_routes": [
+    "/fair-play",
+    "/patch-notes/0.13.6",
+    "/patch-notes/0.13.7",
+    "/",
+    "/more-information",
+    "/welcome-back",
+    "/patch-notes"
+  ],
+  "media": {
+    "local_home_clips": 9,
+    "patch_previews_with_local_posters": 53
+  }
+}

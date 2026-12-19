@@ -59,6 +59,8 @@ class Builder:
         self.records={p['route']:p for p in self.manifest.get('pages',[]) if p.get('status')==200 and p.get('content_available',True) and (ROOT/p.get('file','')).is_file()}
         self.gamedata=load_json(ROOT/'source/gamedata.json')
         self.stat_help=load_json(ROOT/'content/stat-help.json')
+        self.patch_previews=load_json(ROOT/'content/patch-previews.json')
+        self.home_videos=load_json(ROOT/'content/home-videos.json')
         self.heroes={slug(x['translatedName']):x for x in self.gamedata.get('heroes',[])}
         self.hero_roles={}
         for route,record in self.records.items():
@@ -67,9 +69,13 @@ class Builder:
                 self.hero_roles[route.split('/')[-1]]=[normalized(n.text_content()) for n in t.xpath('//*[contains(@class,"hero-role-badge")]/span')]
         self.names={x['translatedName'] for section in ('heroes','items','abilities') for x in self.gamedata.get(section,[])}
         self.authors=set()
+        self.guides_by_hero=collections.defaultdict(list)
         for record in self.records.values():
             if record['route'].startswith('/guides'):
                 raw=(ROOT/record['file']).read_text()
+                if record.get('content_kind')=='api-rendered':
+                    directory=re.search(r'href="/zh-hans(/guides/heroes/[^"]+)"',raw)
+                    if directory:self.guides_by_hero[directory[1]].append(record)
                 self.authors.update(re.findall(r'"authorName"\s*:\s*"([^"<>]+)"',raw))
         self.missing=collections.Counter();self.numeric=[];self.report=[];self.index=[];self.asset_missing=set();self.official_links=set()
         self.cache={};self.used={};self.videos=[];self.context_corrections=[]
@@ -130,6 +136,7 @@ class Builder:
         sections=[('/','首页'),('/learnatorium/heroes','英雄'),('/learnatorium/items','物品'),('/learnatorium/mechanics','机制'),('/guides','攻略'),('/patch-notes','更新日志'),('/search','搜索')]
         nav=''.join(f'<a href="{href(r,page)}" class="{"active" if route==r or r!="/" and route.startswith(r+"/") else ""}">{label}</a>' for r,label in sections)
         more=[('/learnatorium/maps','地图与模式'),('/learnatorium/bosses','首领'),('/learnatorium/mobs','小兵与野怪'),('/welcome-back','回归指南'),('/more-information','关于游戏'),('/rules','行为准则'),('/site-map','全站目录'),('/about-translation','汉化说明')]
+        more.insert(-2,('/fair-play','公平游戏与反作弊'))
         menu=''.join(f'<a href="{href(r,page)}">{label}</a>' for r,label in more if r in self.routes)
         logo=self.asset('/hon-content/media/img/hon_icon-96.webp',page)
         return f'''<header class="zh-header"><div class="zh-header-inner"><a class="zh-brand" href="{href('/',page)}"><img src="{esc(logo)}" alt="HoN 凤凰徽记" width="42" height="42"><span><strong>超神英雄 · 重生</strong><small>中文资料站</small></span></a><button class="zh-menu-toggle" aria-expanded="false" aria-controls="zh-nav">菜单</button><nav class="zh-nav" id="zh-nav" aria-label="主导航">{nav}<details class="zh-more"><summary>更多</summary><div class="zh-more-panel">{menu}</div></details></nav><button class="zh-source-toggle" aria-pressed="false" title="切换译文与原文，英文名称也可用于搜索">中英对照</button></div></header>'''
@@ -351,8 +358,22 @@ class Builder:
         english=title
         summary=normalized(tree.xpath('string(//meta[@name="description"]/@content)'))
         self.prepare_interactions(tree,route)
+        if record.get('archive_only'):
+            notice=html.Element('p',{'class':'zh-service-note'})
+            notice.text='历史攻略：官网已无法读取这篇攻略，以下保留此前公开的快照，内容可能不适用于当前版本。'
+            root[0].insert(0,notice)
         self.prepare_filters(tree,route)
         self.translate_tree(tree,route);self.restore_videos(tree,route);self.aliases(tree);self.rewrite(tree,page,route)
+        if route in self.guides_by_hero:
+            current=set(tree.xpath('//a/@href'))
+            older=[g for g in self.guides_by_hero[route] if href(g['route'],page) not in current]
+            if older:
+                history=etree.SubElement(root[0],'details',{'class':'zh-panel zh-guide-history'})
+                etree.SubElement(history,'summary').text=f'历史攻略（{len(older)} 篇，未列入当前榜单）'
+                links=etree.SubElement(history,'ul')
+                for guide in older:
+                    li=etree.SubElement(links,'li')
+                    etree.SubElement(li,'a',href=href(guide['route'],page)).text=self.title_tr(guide['title'],guide['route'])
         inner=''.join(html.tostring(x,encoding='unicode',method='html') for x in body)
         kind='资料'
         for key,label in [('heroes','英雄'),('items','物品'),('mechanics','机制'),('maps','地图'),('bosses','首领'),('mobs','野怪')]:
@@ -457,8 +478,32 @@ class Builder:
                 heading[0].addnext(note)
         for a in tree.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," zh-guide-source ")]//a'):
             a.set('data-official','true')
+        # The official app adds these sources only after the preview scrolls into view.
+        previews=self.patch_previews.get(route,{})
+        for button in tree.find_class('preview-video'):
+            label=button.get('aria-label','')
+            clip=previews.get(label)
+            if clip:
+                video=html.Element('video',{'class':'zh-patch-preview','aria-label':label,
+                    'controls':'','muted':'','loop':'','playsinline':'','preload':'none',
+                    'poster':clip+'-poster.webp','src':clip+'.webm'})
+                video.set('style',button.get('style',''))
+                button.getparent().replace(button,video)
         for vid in list(tree.xpath('//video')):
             poster=vid.get('poster');source=vid.get('src') or vid.xpath('string(./source/@src)')
+            if route=='/' and 'autoplay' in vid.attrib:
+                if not source:
+                    if poster:
+                        vid.set('src',poster.replace('-poster.webp','.mp4'))
+                        vid.set('data-preview','boss')
+                    else:
+                        vid.set('src','/hon-content/media/video/'+self.home_videos['roles']['carry']+'.mp4')
+                        vid.set('data-preview','role')
+                vid.set('muted','')
+                vid.set('playsinline','')
+                vid.set('loop','')
+                vid.set('preload','auto' if source else 'none')
+                continue
             if source:
                 vid.attrib.pop('autoplay',None);vid.set('controls','controls');vid.set('preload','none')
             elif poster:
@@ -468,9 +513,12 @@ class Builder:
                 panel=html.Element('div',{'class':'zh-role-preview'});panel.text='选择你的战斗位置'
                 vid.getparent().replace(vid,panel)
         if route=='/':
+            role_videos=self.home_videos['roles']
             for tab in tree.xpath('//*[@role="tab" and contains(@class,"js-role")]'):
                 src=tab.xpath('string(.//img/@src)');key=Path(urlsplit(src).path).stem.replace('_','-')
                 tab.set('data-home-role',key)
+                if key in role_videos:
+                    tab.set('data-video',self.asset('/hon-content/media/video/'+role_videos[key]+'.mp4',path_for(route)))
             belts=tree.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," hero-belt ")]')
             if belts:
                 belt=belts[0];belt.clear();belt.set('class','zh-role-grid');belt.set('aria-live','polite')
@@ -486,7 +534,12 @@ class Builder:
                     p=html.Element('p');p.text='当前商品、价格与库存请以官方市场为准。';empty_belt.extend([a,p])
             for tab in tree.xpath('//*[@role="tab" and (contains(@class,"js-boss") or contains(@class,"js-map"))]'):
                 text=normalized(' '.join(n.text_content() for n in tab.xpath('.//h3|.//h4')))
-                if class_has(tab,'js-boss'):target='/learnatorium/bosses/'+('phoenix' if 'Phoenix' in text or '凤凰' in text else 'kongor')
+                if class_has(tab,'js-boss'):
+                    boss='phoenix' if 'Phoenix' in text or '凤凰' in text else 'kongor'
+                    target='/learnatorium/bosses/'+boss
+                    base='/hon-content/media/video/'+self.home_videos['bosses'][boss]
+                    tab.set('data-video',self.asset(base+'.mp4',path_for(route)))
+                    tab.set('data-poster',self.asset(base+'-poster.webp',path_for(route)))
                 else:target='/learnatorium/maps/'+('midwars' if 'Mid' in text or '大乱斗' in text else 'foc')
                 tab.tag='a';tab.set('href',target);tab.attrib.pop('role',None);tab.attrib.pop('aria-selected',None);tab.set('style','display:block;text-decoration:none;color:inherit')
 
@@ -528,6 +581,7 @@ class Builder:
         print(json.dumps({'written':len(list(DIST.rglob('*.html'))),'indexed':len(self.index),'untranslated_strings':len(self.missing),'external_assets':len(self.asset_missing),'metadata_only':len(blank)},ensure_ascii=False))
 
     def build_about(self,blank):
+        patches=sum(route.startswith('/patch-notes/') for route in self.records)
         page=path_for('/about-translation')
         items=sum(bool(re.fullmatch(r'/learnatorium/items/[^/]+',x['route'])) for x in self.report)
         guides=sum(bool(re.fullmatch(r'/guides/[0-9a-f-]{36}',x['route'])) for x in self.report)
@@ -536,8 +590,8 @@ class Builder:
         issue_html=''.join(f'<li><strong>{esc(x.get("topic","资料差异"))}</strong>：{esc(x.get("action") or x.get("status") or x.get("reason") or "详见工程报告。")}</li>' for x in issues)
         fix_html=''.join(f'<li>{esc(x["reason"])} <a href="{esc(x["source_url"])}" target="_blank" rel="noopener noreferrer">核对原页</a></li>' for x in fixes)
         body=f'''<section class="zh-panel"><h1>中文站与翻译说明</h1>
-<p>本站是 Heroes of Newerth（超神英雄）重生官网公开资料的非官方中文快照。基础资料采集于 {DATE}。2026-12-19 补充了英雄属性说明、阿特西娅的资料和攻略，并更新了熔岩巨人的终极技能说明。保留原站主要布局、图片、数值与来源链接，供中文玩家阅读和对照。</p>
-<h2>翻译范围与译名</h2><p>学习中心的 {len(self.hero_roles)} 位英雄、{items} 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则和 34 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
+<p>本站是 Heroes of Newerth（超神英雄）重生官网公开资料的非官方中文快照。基础资料采集于 {DATE}。2026-12-19 补充了英雄属性说明、阿特西娅的资料和攻略，同步至 0.13.7，更新了物品和玩家攻略，并保留历史攻略。保留原站主要布局、图片、数值与来源链接，供中文玩家阅读和对照。</p>
+<h2>翻译范围与译名</h2><p>学习中心的 {len(self.hero_roles)} 位英雄、{items} 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则、公平游戏与反作弊和 {patches} 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
 <p>英雄、物品和技能采用统一中文译名，保留英文别名用于检索；这些译名不宣称等同于历史国服官方译名。玩家昵称、品牌名、按键、代码和网址按用途保留原样。</p>
 <p>本版已按全站译文清单逐项对照核验，范围包括英雄、技能、物品、机制、地图与单位资料、更新公告、攻略正文与标题，以及界面和文本属性。经上下文确认的译错已修订，原文自身的冲突、旧版信息和含义不明的简称单列记录。这是 AI 辅助对照审校，不是官方中文术语认证，也不等同于逐项游戏客户端实测。右上角“中英对照”可切换原文，也可打开官方原页核实。</p>
 <h2>数值与资料版本</h2><p>资料对应采集时的公开站点。原文缺失、占位符和矛盾之处保留核对记录，不能据此推定其他版本的实际数值。玩家攻略可能描述旧版本，作者署名、攻略版本、日期和已提供的加点顺序保持原始信息。</p>
@@ -547,7 +601,7 @@ class Builder:
 <p>登录、注册、购买、兑换、举报与客服由官方系统处理。站内相关入口会明确跳转至官网。</p>
 <h2>素材来源</h2><p>游戏文字和美术素材来自 heroesofnewerth.com 及其公开资源服务。Heroes of Newerth、HoN 与相关标识归原权利人所有，原站运营为 Kongor Studios。图片和影片内嵌文字、影片语音未重新制作。</p>
 <p>金币图标使用 Font Awesome Free 7.1.0 字体，版权归 Fonticons, Inc. 所有，遵循 <a href="{relative(DIST/'assets/fontawesome-LICENSE.txt',page)}">SIL Open Font License 1.1</a>。</p>
-<h2>浏览与部署</h2><p>页面、搜索和筛选在静态文件中运行，支持 GitHub Pages 仓库子路径。主要图片、字体和样式已随站点保存；原始视频及实时服务使用官方外链。部署只需发布工程中的 dist 目录。</p>
+<h2>浏览与部署</h2><p>页面、搜索和筛选在静态文件中运行，支持 GitHub Pages 仓库子路径。主要图片、字体、样式和首页的 9 段背景与演示视频已随站点保存。补丁演示、YouTube 视频和实时服务需要联网。部署只需发布工程中的 dist 目录。</p>
 <a class="zh-button" href="{href('/learnatorium/heroes',page)}">开始浏览英雄</a></section>'''
         self.write('/about-translation',self.shell(body,'中文站与翻译说明',page,'/about-translation'))
 

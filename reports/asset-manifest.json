@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T04:28:50.473799+00:00",
+  "generated_at": "2026-12-19T12:24:20+00:00",
   "source_origin": "https://heroesofnewerth.com",
   "assets": {
     "https://gamestorage.juvio.com/abilities/1000/icon.webp": {
@@ -18280,10 +18280,10 @@
       "source_path": "source/assets/27281ee5a7ff206f2907.webp",
       "status": "ok",
       "bytes": 216704,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "c21335f5705865711efdc9b9fb26cd087c85c01f76ec63bf4bde7e5de756990c",
-      "fetched_at": "2026-11-28T02:21:41.409525+00:00",
-      "seconds": 0.49
+      "fetched_at": "2026-11-28T03:21:40+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/kinesis-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/kinesis-icon.webp",
@@ -18324,10 +18324,10 @@
       "source_path": "source/assets/c2d4995cf93aa62d4259.webp",
       "status": "ok",
       "bytes": 79340,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "26086659cfdd59d3cd8ee3a49fb4aa4d203cff9564933838cb90a31602af31ee",
-      "fetched_at": "2026-11-28T02:21:44.054894+00:00",
-      "seconds": 0.73
+      "fetched_at": "2026-11-28T03:21:44+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-2-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-2-icon.webp",
@@ -18346,10 +18346,10 @@
       "source_path": "source/assets/4cba27d562166211a875.webp",
       "status": "ok",
       "bytes": 95664,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "01be9e6f07c12b248227cbb80ce612ff2ced13148f55909a04b84747ed9770c3",
-      "fetched_at": "2026-11-28T02:21:46.105331+00:00",
-      "seconds": 0.39
+      "fetched_at": "2026-11-28T03:21:46+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-3-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-3-icon.webp",
@@ -18368,10 +18368,10 @@
       "source_path": "source/assets/cae77f6b68a0735ce3c6.webp",
       "status": "ok",
       "bytes": 101146,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "0a928600bc79ab193fbe2e8834aa779246e1919ba89e5b17d093eb0a0862c431",
-      "fetched_at": "2026-11-28T02:21:48.805687+00:00",
-      "seconds": 0.69
+      "fetched_at": "2026-11-28T03:21:48+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-4-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-ability-4-icon.webp",
@@ -18390,10 +18390,10 @@
       "source_path": "source/assets/1ade53d95bab58ff4aa1.webp",
       "status": "ok",
       "bytes": 103174,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "b17a54d5a881175f18f6cf2f2236bdb3f0a34d99e190178a1bae94236e817602",
-      "fetched_at": "2026-11-28T02:21:51.313120+00:00",
-      "seconds": 0.79
+      "fetched_at": "2026-11-28T03:21:50+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-poster.webp",
@@ -18401,10 +18401,10 @@
       "source_path": "source/assets/3fd1c88458a31444d98f.webp",
       "status": "ok",
       "bytes": 118398,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "4e6b28a62a3ca606b84ed784b840cc2179cb3d09e0ac12f1a65588b3371d7eba",
-      "fetched_at": "2026-11-28T02:21:40.505834+00:00",
-      "seconds": 0.79
+      "fetched_at": "2026-11-28T03:21:40+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-title.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-3/lord-pyro-title.webp",
@@ -18621,10 +18621,10 @@
       "source_path": "source/assets/5f79584a9a516118aade.webp",
       "status": "ok",
       "bytes": 191928,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "d36db493cc84f6dd03f1970af31114cb3a553e978228b63cf0fb25e65b8f2684",
-      "fetched_at": "2026-11-28T02:22:23.759990+00:00",
-      "seconds": 0.84
+      "fetched_at": "2026-11-28T03:22:22+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-2-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-2-icon.webp",
@@ -18643,10 +18643,10 @@
       "source_path": "source/assets/81a783fa858c06cb5822.webp",
       "status": "ok",
       "bytes": 170562,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "ca73eb970a2a30d66b8262ac64adf9bc65d8536a5e2005b7bd17c5d40da02d86",
-      "fetched_at": "2026-11-28T02:22:26.117582+00:00",
-      "seconds": 0.8
+      "fetched_at": "2026-11-28T03:22:26+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-3-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-3-icon.webp",
@@ -18665,10 +18665,10 @@
       "source_path": "source/assets/33a3e4b3098222796b05.webp",
       "status": "ok",
       "bytes": 180748,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "e23c99ccbfa50619e6a225f97660aed7d7170fbeee5b7980b9f9f39bba0b4d5d",
-      "fetched_at": "2026-11-28T02:22:28.510474+00:00",
-      "seconds": 0.79
+      "fetched_at": "2026-11-28T03:22:28+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-4-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-ability-4-icon.webp",
@@ -18687,10 +18687,10 @@
       "source_path": "source/assets/26413a645aa170c65426.webp",
       "status": "ok",
       "bytes": 208050,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "463af4e594f89367d155a7cfabba8621ca6eb8bada98bce2a521f1ae3eb7d849",
-      "fetched_at": "2026-11-28T02:22:31.072856+00:00",
-      "seconds": 0.95
+      "fetched_at": "2026-11-28T03:22:30+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-store.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/blingkeeper-store.webp",
@@ -18786,10 +18786,10 @@
       "source_path": "source/assets/357f084f88e4faf66992.webp",
       "status": "ok",
       "bytes": 223774,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "85eaf70463b2b3c93f3b25750637661fbd6663f743a8357a7a79d534d158b76f",
-      "fetched_at": "2026-11-28T02:22:41.829895+00:00",
-      "seconds": 0.91
+      "fetched_at": "2026-11-28T03:22:40+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/patch-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/patch-icon.webp",
@@ -18808,10 +18808,10 @@
       "source_path": "source/assets/ca00fed0831c990d3c20.webp",
       "status": "ok",
       "bytes": 173412,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "84e6c3c9e6a4c23878fdce81462cc3318270c65d96f7d4bc50e9a8518e300f77",
-      "fetched_at": "2026-11-28T02:22:38.029945+00:00",
-      "seconds": 0.71
+      "fetched_at": "2026-11-28T03:22:38+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-ability-2-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-ability-2-poster.webp",
@@ -18819,10 +18819,10 @@
       "source_path": "source/assets/bc313e00c30d80e24d0d.webp",
       "status": "ok",
       "bytes": 161756,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "582624600761841fc3c02ddfdb5c3a12f9fd50fc3054a71a65693c95c5db3616",
-      "fetched_at": "2026-11-28T02:22:39.293836+00:00",
-      "seconds": 0.77
+      "fetched_at": "2026-11-28T03:22:38+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-ability-4-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-ability-4-poster.webp",
@@ -18830,10 +18830,10 @@
       "source_path": "source/assets/c5a7fdf575d463465dea.webp",
       "status": "ok",
       "bytes": 183598,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "d5a46aff2a94210b006440ef1ec5eadba26ed5a96150815b31e110a334efc2a7",
-      "fetched_at": "2026-11-28T02:22:40.414516+00:00",
-      "seconds": 0.69
+      "fetched_at": "2026-11-28T03:22:40+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-banner.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-banner.webp",
@@ -18863,10 +18863,10 @@
       "source_path": "source/assets/a55b34ecfe75db4ba6bc.webp",
       "status": "ok",
       "bytes": 136490,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "36782764b49e40594c2923525dfd64f1781d3780b1351d988276d970f161667a",
-      "fetched_at": "2026-11-28T02:22:34.411011+00:00",
-      "seconds": 0.69
+      "fetched_at": "2026-11-28T03:22:34+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-staff-showcase-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-staff-showcase-poster.webp",
@@ -18874,10 +18874,10 @@
       "source_path": "source/assets/3de6e8cb68218ec54f93.webp",
       "status": "ok",
       "bytes": 134414,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "aa4e9d833e15db7bd968bf5162c257a39beda260d53f602f0ab9eb07c217352c",
-      "fetched_at": "2026-11-28T02:22:36.832262+00:00",
-      "seconds": 0.71
+      "fetched_at": "2026-11-28T03:22:36+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-title.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-4/safari-klanx-title.webp",
@@ -19083,10 +19083,10 @@
       "source_path": "source/assets/35b4e46a9054aaff573d.webp",
       "status": "ok",
       "bytes": 73616,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "d36b816002dfc064b508cc548a23200bb3defa2c59907e556aa796e9d6e6cd96",
-      "fetched_at": "2026-11-28T02:23:07.347761+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:23:06+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/staff-of-the-master-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/staff-of-the-master-icon.webp",
@@ -19138,10 +19138,10 @@
       "source_path": "source/assets/42cea08085b862503d97.webp",
       "status": "ok",
       "bytes": 158254,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "352e033d78a13f1902602e0a53d3ca746f881c036491b71aa67192c44d47894d",
-      "fetched_at": "2026-11-28T02:23:06.190346+00:00",
-      "seconds": 0.07
+      "fetched_at": "2026-11-28T03:23:06+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-ability-1-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-ability-1-icon.webp",
@@ -19182,10 +19182,10 @@
       "source_path": "source/assets/899914fac33e32e4392e.webp",
       "status": "ok",
       "bytes": 135990,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "91db373ca341900233201ff070e37fc587ab11270f8bad4c0ddf4d749d2a155c",
-      "fetched_at": "2026-11-28T02:22:45.748891+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:22:44+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-burgundy-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-burgundy-icon.webp",
@@ -19204,10 +19204,10 @@
       "source_path": "source/assets/0d463747a1828c6cfc08.webp",
       "status": "ok",
       "bytes": 157178,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "eee8f01b374bed644a087ec2a976115b6885819fff30f16d9125bb401ab73cca",
-      "fetched_at": "2026-11-28T02:22:50.548340+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:22:50+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-explosive-flare-v3-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-explosive-flare-v3-poster.webp",
@@ -19215,10 +19215,10 @@
       "source_path": "source/assets/cb9193a90e08f1daa251.webp",
       "status": "ok",
       "bytes": 163092,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "d986d67f41c0ede34e9b7193cfa61d47480380917346c7016f730597b1f68401",
-      "fetched_at": "2026-11-28T02:22:57.753224+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:22:56+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-grey-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-grey-icon.webp",
@@ -19237,10 +19237,10 @@
       "source_path": "source/assets/e1f241af33243183f5e3.webp",
       "status": "ok",
       "bytes": 157442,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "ca727bb6cccf6d3c3e0e83881cf8a9f082120fa8e5880fc692c0c4f5a9d92142",
-      "fetched_at": "2026-11-28T02:22:52.956359+00:00",
-      "seconds": 0.04
+      "fetched_at": "2026-11-28T03:22:52+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-hollowpoint-v2-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-hollowpoint-v2-poster.webp",
@@ -19248,10 +19248,10 @@
       "source_path": "source/assets/aff9ba3c4693d9348533.webp",
       "status": "ok",
       "bytes": 194912,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "930f3c2b5bd2aee5a7542eacffd82c5115974fb4ddecf83a8f73796ac6108edd",
-      "fetched_at": "2026-11-28T02:23:00.189585+00:00",
-      "seconds": 0.07
+      "fetched_at": "2026-11-28T03:23:00+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-icon.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-icon.webp",
@@ -19270,10 +19270,10 @@
       "source_path": "source/assets/4c7d6dea6a7908abce54.webp",
       "status": "ok",
       "bytes": 191042,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "900386788babf40823a142514e8db35b8a8eafe7b2e1bc30a025079d67367133",
-      "fetched_at": "2026-11-28T02:23:04.968820+00:00",
-      "seconds": 0.05
+      "fetched_at": "2026-11-28T03:23:04+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-money-shot-v4-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-money-shot-v4-poster.webp",
@@ -19281,10 +19281,10 @@
       "source_path": "source/assets/2deeed18e19237b44e0d.webp",
       "status": "ok",
       "bytes": 187666,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "063495a4bd19835116d163e44e632d617c9558b88af9ddf010b438e5a0cacc8a",
-      "fetched_at": "2026-11-28T02:23:02.589707+00:00",
-      "seconds": 0.07
+      "fetched_at": "2026-11-28T03:23:02+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-set-product.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-set-product.webp",
@@ -19303,10 +19303,10 @@
       "source_path": "source/assets/b374e97bdcc912058624.webp",
       "status": "ok",
       "bytes": 168060,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "10dca1ce8d4e723ce52b55bb4adc2c7f544b95159ebcca27564932d3ec7acca4",
-      "fetched_at": "2026-11-28T02:22:48.148148+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:22:48+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-staff-showcase-v2-poster.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-staff-showcase-v2-poster.webp",
@@ -19314,10 +19314,10 @@
       "source_path": "source/assets/9cedab5d36aa601eb573.webp",
       "status": "ok",
       "bytes": 165268,
-      "content_type": "image/webp",
+      "content_type": "application/octet-stream",
       "sha256": "4fa2161bc6913a91dba4edcd5e8acf4c03fd17ca81239e7614b09029834163d8",
-      "fetched_at": "2026-11-28T02:22:55.348257+00:00",
-      "seconds": 0.03
+      "fetched_at": "2026-11-28T03:22:54+00:00",
+      "seconds": 0
     },
     "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-title.webp": {
       "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-5/tommy-twogun-title.webp",
@@ -20594,19 +20594,1218 @@
       "sha256": "d52447fc84363f3fed0ab93b16f03d9e4f6c1f805d619554f9dc17c5e3271a72",
       "fetched_at": "2026-11-28T02:27:46.940725+00:00",
       "seconds": 0.15
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-chronos.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-chronos.mp4",
+      "local_path": "assets/5337cae25df1f3cdb112.mp4",
+      "source_path": "source/assets/5337cae25df1f3cdb112.mp4",
+      "status": "ok",
+      "bytes": 2387278,
+      "content_type": "video/mp4",
+      "sha256": "cc96cfe91f6ffc0fe485ffa36601512a438aa670fa0ef0990bb1fe632e587c8e",
+      "fetched_at": "2026-12-19T12:21:31.937058+00:00",
+      "seconds": 6.42
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-voodoo-jester.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-voodoo-jester.mp4",
+      "local_path": "assets/921ac276a613778adfab.mp4",
+      "source_path": "source/assets/921ac276a613778adfab.mp4",
+      "status": "ok",
+      "bytes": 1815880,
+      "content_type": "video/mp4",
+      "sha256": "1dfee53a37772ed9205aab80cea0b284e08a16188e6164287e30ba80c6c43302",
+      "fetched_at": "2026-12-19T12:21:36.042048+00:00",
+      "seconds": 4.09
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-pyromancer.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-pyromancer.mp4",
+      "local_path": "assets/8021433ea3e26ecc076f.mp4",
+      "source_path": "source/assets/8021433ea3e26ecc076f.mp4",
+      "status": "ok",
+      "bytes": 2617057,
+      "content_type": "video/mp4",
+      "sha256": "049bc0f87d46980337d5762c21a35d358b85585b7cea1181704b607a2cd57333",
+      "fetched_at": "2026-12-19T12:21:36.890523+00:00",
+      "seconds": 12.58
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-behemoth.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-behemoth.mp4",
+      "local_path": "assets/1c12df24d06504396233.mp4",
+      "source_path": "source/assets/1c12df24d06504396233.mp4",
+      "status": "ok",
+      "bytes": 1676660,
+      "content_type": "video/mp4",
+      "sha256": "f6b9621aa66d6ca688c2ae9be2dbefb536c6d5168a3454213adc76801ab42b8a",
+      "fetched_at": "2026-12-19T12:21:40.805924+00:00",
+      "seconds": 4.76
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon_announcement_trailer.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon_announcement_trailer.mp4",
+      "local_path": "assets/5d3c9160b569003407ae.mp4",
+      "source_path": "source/assets/5d3c9160b569003407ae.mp4",
+      "status": "ok",
+      "bytes": 7542378,
+      "content_type": "video/mp4",
+      "sha256": "63640cb345cb361454b65cd0a12cd6d261d2b122f17a6137874d90e467da14b0",
+      "fetched_at": "2026-12-19T12:21:42.537238+00:00",
+      "seconds": 15.81
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-legionnaire.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-legionnaire.mp4",
+      "local_path": "assets/247a0f6364532e58284c.mp4",
+      "source_path": "source/assets/247a0f6364532e58284c.mp4",
+      "status": "ok",
+      "bytes": 1672293,
+      "content_type": "video/mp4",
+      "sha256": "2fc9b11ac806f7cc76a72c5bbdd104f938d0c93432589be042b276715fc867cd",
+      "fetched_at": "2026-12-19T12:21:44.743981+00:00",
+      "seconds": 3.94
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-jereziah.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-jereziah.mp4",
+      "local_path": "assets/ca2fd62aab8ce37424ab.mp4",
+      "source_path": "source/assets/ca2fd62aab8ce37424ab.mp4",
+      "status": "ok",
+      "bytes": 1812102,
+      "content_type": "video/mp4",
+      "sha256": "85a7bfecc41899d4a6741099e998e967c33c11000da126b5c3c92bf84370b798",
+      "fetched_at": "2026-12-19T12:21:46.314590+00:00",
+      "seconds": 9.08
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-phoenix-merged.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-phoenix-merged.mp4",
+      "local_path": "assets/a6c639f8eb4a2e1717cb.mp4",
+      "source_path": "source/assets/a6c639f8eb4a2e1717cb.mp4",
+      "status": "ok",
+      "bytes": 3043624,
+      "content_type": "video/mp4",
+      "sha256": "21a144adfacea11fa9bbaa366d70ee7bdea81e94491baffa33a0d2d626fcf979",
+      "fetched_at": "2026-12-19T12:21:47.637476+00:00",
+      "seconds": 5.11
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-kongor-merged-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-kongor-merged-poster.webp",
+      "local_path": "assets/18cf7f77bb31ffb3dca8.webp",
+      "source_path": "source/assets/18cf7f77bb31ffb3dca8.webp",
+      "status": "ok",
+      "bytes": 45506,
+      "content_type": "image/webp",
+      "sha256": "63c3b23a89e25e0b009ea071de6c85d3db0339b63515336106805bae5a3d5b35",
+      "fetched_at": "2026-12-19T12:21:47.762222+00:00",
+      "seconds": 1.45
+    },
+    "https://heroesofnewerth.com/hon-content/media/video/hon-kongor-merged.mp4": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/video/hon-kongor-merged.mp4",
+      "local_path": "assets/e7f6f635eba6c7d870d4.mp4",
+      "source_path": "source/assets/e7f6f635eba6c7d870d4.mp4",
+      "status": "ok",
+      "bytes": 5006232,
+      "content_type": "video/mp4",
+      "sha256": "e7853b86ea8c59f8cbefc48b478abf575028f3d626cd0a1ce528e75d142ebe90",
+      "fetched_at": "2026-12-19T12:21:52.132721+00:00",
+      "seconds": 7.39
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/accursed-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/accursed-icon.webp",
+      "local_path": "assets/0b4d7d0a255ebadb8dbd.webp",
+      "source_path": "source/assets/0b4d7d0a255ebadb8dbd.webp",
+      "status": "ok",
+      "bytes": 7836,
+      "content_type": "image/webp",
+      "sha256": "0e2f0a4413fbe2879e19fad04ff3dbbf6fdd64c413a263da98750768c8211780",
+      "fetched_at": "2026-12-19T12:22:56.688869+00:00",
+      "seconds": 4.5
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/adeves-cloak-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/adeves-cloak-icon.webp",
+      "local_path": "assets/9a67ac77ad0f56565098.webp",
+      "source_path": "source/assets/9a67ac77ad0f56565098.webp",
+      "status": "ok",
+      "bytes": 5556,
+      "content_type": "image/webp",
+      "sha256": "a9b99af960099d898d7e7738b0c1e95d92dc83ecc7ffa8b7d3a68ab03db24700",
+      "fetched_at": "2026-12-19T12:22:56.702054+00:00",
+      "seconds": 3.33
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/amun-ra-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/amun-ra-icon.webp",
+      "local_path": "assets/d6430e2ba0801d58be17.webp",
+      "source_path": "source/assets/d6430e2ba0801d58be17.webp",
+      "status": "ok",
+      "bytes": 6098,
+      "content_type": "image/webp",
+      "sha256": "80e984d0db9dde486329d69cf9e5275af4fe5a57246532b160fee91bb05e0a91",
+      "fetched_at": "2026-12-19T12:22:58.183915+00:00",
+      "seconds": 3.61
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-heal-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-heal-icon.webp",
+      "local_path": "assets/f5b8514cc1a4eb76d3d4.webp",
+      "source_path": "source/assets/f5b8514cc1a4eb76d3d4.webp",
+      "status": "ok",
+      "bytes": 3868,
+      "content_type": "image/webp",
+      "sha256": "7784668b26150e6032c1e7124690c5a95ad6535c890346c864d822107ec16179",
+      "fetched_at": "2026-12-19T12:22:58.549007+00:00",
+      "seconds": 1.86
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-icon.webp",
+      "local_path": "assets/609f217b43d462365f1d.webp",
+      "source_path": "source/assets/609f217b43d462365f1d.webp",
+      "status": "ok",
+      "bytes": 4058,
+      "content_type": "image/webp",
+      "sha256": "d25ec0abf43666ea62ffd88b11341c1fa5deb00ebc15a3256eabde44cfa25898",
+      "fetched_at": "2026-12-19T12:22:59.552467+00:00",
+      "seconds": 1.66
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-2-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-2-icon.webp",
+      "local_path": "assets/368d5879275828506ff5.webp",
+      "source_path": "source/assets/368d5879275828506ff5.webp",
+      "status": "ok",
+      "bytes": 6236,
+      "content_type": "image/webp",
+      "sha256": "5e855b3497685c0e15cf73f89c7ebf216bcdb3e465f2defeaa6302f3f9b0d78c",
+      "fetched_at": "2026-12-19T12:23:00.494564+00:00",
+      "seconds": 1.41
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-3-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-3-icon.webp",
+      "local_path": "assets/bde218a44903769b2e55.webp",
+      "source_path": "source/assets/bde218a44903769b2e55.webp",
+      "status": "ok",
+      "bytes": 4180,
+      "content_type": "image/webp",
+      "sha256": "0fce98e94eabc5db6a303deae728499ca9c7326d12dd92a0032316dfc4ebc2fb",
+      "fetched_at": "2026-12-19T12:23:02.179372+00:00",
+      "seconds": 1.89
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-4-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-4-icon.webp",
+      "local_path": "assets/a71d4b2a2129c9b092de.webp",
+      "source_path": "source/assets/a71d4b2a2129c9b092de.webp",
+      "status": "ok",
+      "bytes": 7130,
+      "content_type": "image/webp",
+      "sha256": "b132c55e337699178a5caff8c7eb8f8fc61bda8381f3e24d68336b26190344bf",
+      "fetched_at": "2026-12-19T12:23:03.354041+00:00",
+      "seconds": 1.86
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-icon.webp",
+      "local_path": "assets/fe648ae61f40d4ced9a5.webp",
+      "source_path": "source/assets/fe648ae61f40d4ced9a5.webp",
+      "status": "ok",
+      "bytes": 4484,
+      "content_type": "image/webp",
+      "sha256": "e08deb8c11c8808b12b2b7892db3db44d906a29bd24b8c6e3b3cbeb048f84952",
+      "fetched_at": "2026-12-19T12:23:04.243579+00:00",
+      "seconds": 1.55
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/blood-hunter-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/blood-hunter-icon.webp",
+      "local_path": "assets/e5e2bc2c8a278b2e12a4.webp",
+      "source_path": "source/assets/e5e2bc2c8a278b2e12a4.webp",
+      "status": "ok",
+      "bytes": 5448,
+      "content_type": "image/webp",
+      "sha256": "3c62a20390e23bab8b957c317bb42516ab8ce55f6763c1b2a39f7f7c7ab3fbf6",
+      "fetched_at": "2026-12-19T12:23:05.560659+00:00",
+      "seconds": 1.67
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/bullseye-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/bullseye-icon.webp",
+      "local_path": "assets/8bfdf2433c82d6480243.webp",
+      "source_path": "source/assets/8bfdf2433c82d6480243.webp",
+      "status": "ok",
+      "bytes": 78154,
+      "content_type": "image/webp",
+      "sha256": "f50dd6749a167c830398a9a5378a2b913a61baaf6ebaea78667b78e77df2f01f",
+      "fetched_at": "2026-12-19T12:23:07.407457+00:00",
+      "seconds": 2.31
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/deadwood-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/deadwood-icon.webp",
+      "local_path": "assets/9f43c19925b0b873d528.webp",
+      "source_path": "source/assets/9f43c19925b0b873d528.webp",
+      "status": "ok",
+      "bytes": 7380,
+      "content_type": "image/webp",
+      "sha256": "dd02a89dd48fd0dc302c9d854aaf4ac3611febb7028438df0688a31918944367",
+      "fetched_at": "2026-12-19T12:23:08.782195+00:00",
+      "seconds": 2.49
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/empath-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/empath-icon.webp",
+      "local_path": "assets/a885916998392eded88e.webp",
+      "source_path": "source/assets/a885916998392eded88e.webp",
+      "status": "ok",
+      "bytes": 6460,
+      "content_type": "image/webp",
+      "sha256": "d82e52f7148cb23baafc0aed04b53d17afe093a8f7c4751ffa8d0f70aa79bfc8",
+      "fetched_at": "2026-12-19T12:23:09.174391+00:00",
+      "seconds": 1.69
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/flint-beastwood-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/flint-beastwood-icon.webp",
+      "local_path": "assets/e0f46a93ebe27bc84008.webp",
+      "source_path": "source/assets/e0f46a93ebe27bc84008.webp",
+      "status": "ok",
+      "bytes": 6094,
+      "content_type": "image/webp",
+      "sha256": "14d34ec9967d2b51974b9ebc945960a862ec83ff0a94ca524689ea3206901815",
+      "fetched_at": "2026-12-19T12:23:12.417633+00:00",
+      "seconds": 1.31
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/firefly-glade-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/firefly-glade-icon.webp",
+      "local_path": "assets/dfc31c72c650a4a898a5.webp",
+      "source_path": "source/assets/dfc31c72c650a4a898a5.webp",
+      "status": "ok",
+      "bytes": 76268,
+      "content_type": "image/webp",
+      "sha256": "7e5818670f36931b31c0edd2d19513e086adb6193c71d4a58c1003adafb54183",
+      "fetched_at": "2026-12-19T12:23:12.734013+00:00",
+      "seconds": 2.84
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/featured-bundle-panel-v2.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/featured-bundle-panel-v2.webp",
+      "local_path": "assets/83c8051485b69f991421.webp",
+      "source_path": "source/assets/83c8051485b69f991421.webp",
+      "status": "ok",
+      "bytes": 206788,
+      "content_type": "image/webp",
+      "sha256": "4b4968b0d976241d1a525464b7a087cdf6164b6b72bf9731387e555d09ca50d9",
+      "fetched_at": "2026-12-19T12:23:12.832491+00:00",
+      "seconds": 4.14
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/golden-reach-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/golden-reach-icon.webp",
+      "local_path": "assets/8ba8c106c4cb764f470f.webp",
+      "source_path": "source/assets/8ba8c106c4cb764f470f.webp",
+      "status": "ok",
+      "bytes": 5072,
+      "content_type": "image/webp",
+      "sha256": "4ab883eb26a091ff38cc393c3f315bc43c98cec6f34530d7a8d2087ed2c51ee7",
+      "fetched_at": "2026-12-19T12:23:13.890720+00:00",
+      "seconds": 1.48
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/gravekeeper-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/gravekeeper-icon.webp",
+      "local_path": "assets/0db7a12c1063a88cadf7.webp",
+      "source_path": "source/assets/0db7a12c1063a88cadf7.webp",
+      "status": "ok",
+      "bytes": 5716,
+      "content_type": "image/webp",
+      "sha256": "d80a6d6112baec93660c20006ff2278e82638dfc5a95e6783b61be42ca918ae5",
+      "fetched_at": "2026-12-19T12:23:15.575730+00:00",
+      "seconds": 1.97
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/magebane-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/magebane-icon.webp",
+      "local_path": "assets/aee69b385e8113d29e18.webp",
+      "source_path": "source/assets/aee69b385e8113d29e18.webp",
+      "status": "ok",
+      "bytes": 5102,
+      "content_type": "image/webp",
+      "sha256": "dafc5c8ab17eac31335d0f594c5cb7c01b615dace90ef791b60a01a54948b7fa",
+      "fetched_at": "2026-12-19T12:23:16.482715+00:00",
+      "seconds": 1.67
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-1-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-1-icon.webp",
+      "local_path": "assets/a767a75032903f219801.webp",
+      "source_path": "source/assets/a767a75032903f219801.webp",
+      "status": "ok",
+      "bytes": 3872,
+      "content_type": "image/webp",
+      "sha256": "96e9eef7f3a1c30d19f21a72a2464c5d74e1ff2393ba058135bbc6f8b377a85e",
+      "fetched_at": "2026-12-19T12:23:18.384605+00:00",
+      "seconds": 2.38
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-2-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-2-icon.webp",
+      "local_path": "assets/59604c86547103660e8b.webp",
+      "source_path": "source/assets/59604c86547103660e8b.webp",
+      "status": "ok",
+      "bytes": 7852,
+      "content_type": "image/webp",
+      "sha256": "a0b78e443222d76c096c9e9983a14a3960928f449b39c15a1ef340f20f3f0848",
+      "fetched_at": "2026-12-19T12:23:18.745007+00:00",
+      "seconds": 1.53
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-3-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-3-icon.webp",
+      "local_path": "assets/6497ab3e1155fbd2e574.webp",
+      "source_path": "source/assets/6497ab3e1155fbd2e574.webp",
+      "status": "ok",
+      "bytes": 4816,
+      "content_type": "image/webp",
+      "sha256": "7f2652a63d88295878d20488f08aaf8a4d2897acc8547b9f475c3db2428a9132",
+      "fetched_at": "2026-12-19T12:23:19.818227+00:00",
+      "seconds": 1.41
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-4-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-4-icon.webp",
+      "local_path": "assets/c5070502a1c651ccadf2.webp",
+      "source_path": "source/assets/c5070502a1c651ccadf2.webp",
+      "status": "ok",
+      "bytes": 6330,
+      "content_type": "image/webp",
+      "sha256": "67a55563ed8bfe31d72b3246ae373bf9240dfb5895f86f9060b065b0a514c5d5",
+      "fetched_at": "2026-12-19T12:23:21.103651+00:00",
+      "seconds": 1.48
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-icon.webp",
+      "local_path": "assets/d5c189845ad345af4438.webp",
+      "source_path": "source/assets/d5c189845ad345af4438.webp",
+      "status": "ok",
+      "bytes": 5738,
+      "content_type": "image/webp",
+      "sha256": "ac2671c90d2bf40407a7dff92d0cc72f971729b12e07693cf902896b8e1e7446",
+      "fetched_at": "2026-12-19T12:23:22.453286+00:00",
+      "seconds": 1.66
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-store-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-store-icon.webp",
+      "local_path": "assets/50c52ac97b5525a1c81a.webp",
+      "source_path": "source/assets/50c52ac97b5525a1c81a.webp",
+      "status": "ok",
+      "bytes": 115310,
+      "content_type": "image/webp",
+      "sha256": "b3ae2e121b2ac4aa3a80d91d07fd0b786d46204cc4f3998f131a2ef155b454e1",
+      "fetched_at": "2026-12-19T12:23:24.567664+00:00",
+      "seconds": 2.55
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-title.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-title.webp",
+      "local_path": "assets/c885d99bae3aa3165cbc.webp",
+      "source_path": "source/assets/c885d99bae3aa3165cbc.webp",
+      "status": "ok",
+      "bytes": 122720,
+      "content_type": "image/webp",
+      "sha256": "c1280cf9b502d399718c0e73d50f8463ce1247b467864a36c93c92dcceb7f59d",
+      "fetched_at": "2026-12-19T12:23:25.200204+00:00",
+      "seconds": 1.98
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/pandamonium-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/pandamonium-icon.webp",
+      "local_path": "assets/98c142a82d4f5c5a17f2.webp",
+      "source_path": "source/assets/98c142a82d4f5c5a17f2.webp",
+      "status": "ok",
+      "bytes": 6136,
+      "content_type": "image/webp",
+      "sha256": "b8924cf345e5b59fe1031e44fb01cd43b029da4803cd1fab30cbe286b69c9e0c",
+      "fetched_at": "2026-12-19T12:23:26.306003+00:00",
+      "seconds": 1.89
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/patch-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/patch-icon.webp",
+      "local_path": "assets/ce0a936ac9bf6039f660.webp",
+      "source_path": "source/assets/ce0a936ac9bf6039f660.webp",
+      "status": "ok",
+      "bytes": 346198,
+      "content_type": "image/webp",
+      "sha256": "637e20af7a08b7111d15955d7fcc40989137583bd7b54afb922d99178282fa84",
+      "fetched_at": "2026-12-19T12:23:27.169913+00:00",
+      "seconds": 1.56
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/pebbles-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/pebbles-icon.webp",
+      "local_path": "assets/1838f524744b86b9b97e.webp",
+      "source_path": "source/assets/1838f524744b86b9b97e.webp",
+      "status": "ok",
+      "bytes": 5608,
+      "content_type": "image/webp",
+      "sha256": "30f50676bf5e87928f0c6ef42f649b22df30f153dca2cd02ac2610649fba5f10",
+      "fetched_at": "2026-12-19T12:23:28.614257+00:00",
+      "seconds": 1.81
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/post-match-replay-uploading.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/post-match-replay-uploading.webp",
+      "local_path": "assets/316c4d43de768c84f0e4.webp",
+      "source_path": "source/assets/316c4d43de768c84f0e4.webp",
+      "status": "ok",
+      "bytes": 26380,
+      "content_type": "image/webp",
+      "sha256": "8fd7507d90d94205617c984787c1ae3d453ad113cec936c048ca0252d75b48c3",
+      "fetched_at": "2026-12-19T12:23:29.583830+00:00",
+      "seconds": 1.56
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/prophet-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/prophet-icon.webp",
+      "local_path": "assets/e08fe78107392c629170.webp",
+      "source_path": "source/assets/e08fe78107392c629170.webp",
+      "status": "ok",
+      "bytes": 4440,
+      "content_type": "image/webp",
+      "sha256": "69ddb37085dc1706a6765ec4a078fc6be35856ea205c58cd9ecddcb0f6e04da2",
+      "fetched_at": "2026-12-19T12:23:30.559174+00:00",
+      "seconds": 1.36
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-stag-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-stag-icon.webp",
+      "local_path": "assets/021999e147fa6f61c645.webp",
+      "source_path": "source/assets/021999e147fa6f61c645.webp",
+      "status": "ok",
+      "bytes": 67312,
+      "content_type": "image/webp",
+      "sha256": "d34a9e3120532e53a87c7ff97a917eabe7bb4d839db1ea7229da5a27f73a7741",
+      "fetched_at": "2026-12-19T12:23:33.184262+00:00",
+      "seconds": 2.78
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-trail-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-trail-icon.webp",
+      "local_path": "assets/211b44ff6a0391e5f050.webp",
+      "source_path": "source/assets/211b44ff6a0391e5f050.webp",
+      "status": "ok",
+      "bytes": 33050,
+      "content_type": "image/webp",
+      "sha256": "4d7e6e34bd65e08dd3929ef6ac9ab25a18669b10c87c35d2c7299a8969d7d471",
+      "fetched_at": "2026-12-19T12:23:33.568758+00:00",
+      "seconds": 1.95
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/spellshards-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/spellshards-icon.webp",
+      "local_path": "assets/eb447ede1838a777c328.webp",
+      "source_path": "source/assets/eb447ede1838a777c328.webp",
+      "status": "ok",
+      "bytes": 5860,
+      "content_type": "image/webp",
+      "sha256": "6bdba05f32119a9662b65d9a4a5f525f27a2956b2fd47faf500addd6e4db3d9b",
+      "fetched_at": "2026-12-19T12:23:35.407207+00:00",
+      "seconds": 1.41
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/revenant-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/revenant-icon.webp",
+      "local_path": "assets/694c8f5de1a704125487.webp",
+      "source_path": "source/assets/694c8f5de1a704125487.webp",
+      "status": "ok",
+      "bytes": 6156,
+      "content_type": "image/webp",
+      "sha256": "04795d34b2e87c76a8126bcef657545634246cb92becbb222c5e1af2c4838d5c",
+      "fetched_at": "2026-12-19T12:23:35.585016+00:00",
+      "seconds": 2.78
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/staff-of-the-master-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/staff-of-the-master-icon.webp",
+      "local_path": "assets/5f23d81545b7db393fec.webp",
+      "source_path": "source/assets/5f23d81545b7db393fec.webp",
+      "status": "ok",
+      "bytes": 6636,
+      "content_type": "image/webp",
+      "sha256": "eab8f24b0801308434915eee82fb649d961e56d15713cf7c56fb5fdd3b89f740",
+      "fetched_at": "2026-12-19T12:23:36.673742+00:00",
+      "seconds": 1.47
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/twin-tiki-mask-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/twin-tiki-mask-icon.webp",
+      "local_path": "assets/ceeec55fcc1b00763841.webp",
+      "source_path": "source/assets/ceeec55fcc1b00763841.webp",
+      "status": "ok",
+      "bytes": 7074,
+      "content_type": "image/webp",
+      "sha256": "105df43b34797eef563d48a5af6905e24da63d29c62a14ccd8f024a57d05d5a9",
+      "fetched_at": "2026-12-19T12:23:37.832548+00:00",
+      "seconds": 1.42
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/ward-of-sight-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/ward-of-sight-icon.webp",
+      "local_path": "assets/7d8cb09f67f60d69ce93.webp",
+      "source_path": "source/assets/7d8cb09f67f60d69ce93.webp",
+      "status": "ok",
+      "bytes": 5408,
+      "content_type": "image/webp",
+      "sha256": "8e70fbc368e896c3fea45186e12337e8c3dc69d97c079198a2e9b2a995138aa2",
+      "fetched_at": "2026-12-19T12:23:39.706731+00:00",
+      "seconds": 0.89
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/vindicator-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/vindicator-icon.webp",
+      "local_path": "assets/458011f1dece7400be13.webp",
+      "source_path": "source/assets/458011f1dece7400be13.webp",
+      "status": "ok",
+      "bytes": 4776,
+      "content_type": "image/webp",
+      "sha256": "f85320cd8206e38fa8bb10ce4d08c460e24da2eb829083c9af0f4a3c7a056250",
+      "fetched_at": "2026-12-19T12:23:39.765127+00:00",
+      "seconds": 2.16
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/hero-vote-v2.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/hero-vote-v2.webp",
+      "local_path": "assets/d65b20b442be566c83ca.webp",
+      "source_path": "source/assets/d65b20b442be566c83ca.webp",
+      "status": "ok",
+      "bytes": 81626,
+      "content_type": "image/webp",
+      "sha256": "92f4526686d6f4064e32aa718ccaa33155d66cfa2e3bb550a6eb2de71ad71195",
+      "fetched_at": "2026-12-19T12:23:41.334349+00:00",
+      "seconds": 1.31
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/kinesis-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/kinesis-icon.webp",
+      "local_path": "assets/ac1edf1c0b31947bb48f.webp",
+      "source_path": "source/assets/ac1edf1c0b31947bb48f.webp",
+      "status": "ok",
+      "bytes": 3114,
+      "content_type": "image/webp",
+      "sha256": "982b5ea4238511a29c142c50694ddc8df54a06c896d64e6e7dc223c1cdbbfaa2",
+      "fetched_at": "2026-12-19T12:23:41.768182+00:00",
+      "seconds": 0.56
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/launcher-home-v2.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/launcher-home-v2.webp",
+      "local_path": "assets/f95563dfb021a41c105e.webp",
+      "source_path": "source/assets/f95563dfb021a41c105e.webp",
+      "status": "ok",
+      "bytes": 164428,
+      "content_type": "image/webp",
+      "sha256": "9160ddcb2e0d7c88d35fcb726bc2e65b94aaaa33713571b738e4a14bfccee5fb",
+      "fetched_at": "2026-12-19T12:23:44.660400+00:00",
+      "seconds": 1.05
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/ms-pudding-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/ms-pudding-icon.webp",
+      "local_path": "assets/1d97424b70bbcd2dc41b.webp",
+      "source_path": "source/assets/1d97424b70bbcd2dc41b.webp",
+      "status": "ok",
+      "bytes": 4352,
+      "content_type": "image/webp",
+      "sha256": "8c6c83f2aa227a64a303643e0022ed2555607111ef605968f6ea581ffe25a19a",
+      "fetched_at": "2026-12-19T12:23:45.495857+00:00",
+      "seconds": 0.67
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/launcher-home-thumb-v2.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/launcher-home-thumb-v2.webp",
+      "local_path": "assets/0dc97202f9cf9bf74d68.webp",
+      "source_path": "source/assets/0dc97202f9cf9bf74d68.webp",
+      "status": "ok",
+      "bytes": 50554,
+      "content_type": "image/webp",
+      "sha256": "19db85059c8d5c3452e992153fe45399c00cd671a98a2fb99bd5d3988ea8288a",
+      "fetched_at": "2026-12-19T12:23:45.617799+00:00",
+      "seconds": 3.2
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/oblivion-hammer-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/oblivion-hammer-icon.webp",
+      "local_path": "assets/02d48912a248465e6704.webp",
+      "source_path": "source/assets/02d48912a248465e6704.webp",
+      "status": "ok",
+      "bytes": 5742,
+      "content_type": "image/webp",
+      "sha256": "95f6f2d7b159b2d3946c8a60cd7fd06e7069bf01749de7008f0e57ecb59d59a2",
+      "fetched_at": "2026-12-19T12:23:46.912198+00:00",
+      "seconds": 0.89
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/pearl-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/pearl-icon.webp",
+      "local_path": "assets/1c31f1266221d160411b.webp",
+      "source_path": "source/assets/1c31f1266221d160411b.webp",
+      "status": "ok",
+      "bytes": 4830,
+      "content_type": "image/webp",
+      "sha256": "ba8068c975784660204318b70da3f08a2fd7c46d54f30e478f709bedf74ba064",
+      "fetched_at": "2026-12-19T12:23:48.828350+00:00",
+      "seconds": 0.42
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/puppet-master-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/puppet-master-icon.webp",
+      "local_path": "assets/42cd05c22f0635f940bf.webp",
+      "source_path": "source/assets/42cd05c22f0635f940bf.webp",
+      "status": "ok",
+      "bytes": 4068,
+      "content_type": "image/webp",
+      "sha256": "67e18c9732e76effcc6e2d26b77ed64e45f369423bc7ab8f45b10539a7e8cf06",
+      "fetched_at": "2026-12-19T12:23:50.190207+00:00",
+      "seconds": 0.58
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/staff-of-the-master-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/staff-of-the-master-icon.webp",
+      "local_path": "assets/6823adfbcf6db60e6ee0.webp",
+      "source_path": "source/assets/6823adfbcf6db60e6ee0.webp",
+      "status": "ok",
+      "bytes": 6636,
+      "content_type": "image/webp",
+      "sha256": "eab8f24b0801308434915eee82fb649d961e56d15713cf7c56fb5fdd3b89f740",
+      "fetched_at": "2026-12-19T12:23:52.051906+00:00",
+      "seconds": 1.23
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/swiftblade-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/swiftblade-icon.webp",
+      "local_path": "assets/6babefcd8ca5e0e54da4.webp",
+      "source_path": "source/assets/6babefcd8ca5e0e54da4.webp",
+      "status": "ok",
+      "bytes": 5832,
+      "content_type": "image/webp",
+      "sha256": "122dc0a087f8c2cb857bda5506fb432b2fc338afce4060fdfdfda71fa9402bec",
+      "fetched_at": "2026-12-19T12:23:53.639045+00:00",
+      "seconds": 1.64
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/patch-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/patch-icon.webp",
+      "local_path": "assets/a91bba60012ccc55d051.webp",
+      "source_path": "source/assets/a91bba60012ccc55d051.webp",
+      "status": "ok",
+      "bytes": 193510,
+      "content_type": "image/webp",
+      "sha256": "72cb01a055383f77b607aa4aa7f43ee4017ba57cafcf1581a2a94807e946d4a7",
+      "fetched_at": "2026-12-19T12:23:53.706024+00:00",
+      "seconds": 6.48
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/tundra-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/tundra-icon.webp",
+      "local_path": "assets/12fd1afc74022a2cc70b.webp",
+      "source_path": "source/assets/12fd1afc74022a2cc70b.webp",
+      "status": "ok",
+      "bytes": 5978,
+      "content_type": "image/webp",
+      "sha256": "8fad4b2fc24f413f95b54a1af637b3e54e833cf96a173e50b8da7ab3a01937df",
+      "fetched_at": "2026-12-19T12:23:54.003458+00:00",
+      "seconds": 0.8
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-1-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-1-icon.webp",
+      "local_path": "assets/cf0b9c36e06a90517c74.webp",
+      "source_path": "source/assets/cf0b9c36e06a90517c74.webp",
+      "status": "ok",
+      "bytes": 5036,
+      "content_type": "image/webp",
+      "sha256": "25358e867d5be529e5b76198afb65a428fdbb0b64265614491bc82bb31e9aa36",
+      "fetched_at": "2026-12-19T12:23:54.992249+00:00",
+      "seconds": 0.58
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-2-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-2-icon.webp",
+      "local_path": "assets/d9771419986e847cae52.webp",
+      "source_path": "source/assets/d9771419986e847cae52.webp",
+      "status": "ok",
+      "bytes": 5092,
+      "content_type": "image/webp",
+      "sha256": "3f32e42fe1153c2926ac1158a34b7ef8f9b67e73d6b98bff10640a2349725cb0",
+      "fetched_at": "2026-12-19T12:23:56.211746+00:00",
+      "seconds": 0.59
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-3-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-3-icon.webp",
+      "local_path": "assets/467921e06d92aae91d33.webp",
+      "source_path": "source/assets/467921e06d92aae91d33.webp",
+      "status": "ok",
+      "bytes": 5668,
+      "content_type": "image/webp",
+      "sha256": "39070531b2d5d473f4d26f78657cd43f165b9cb365d93926a7d9281f1e770649",
+      "fetched_at": "2026-12-19T12:23:57.598069+00:00",
+      "seconds": 0.78
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-4-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-4-icon.webp",
+      "local_path": "assets/9d340d4b2867a5880cde.webp",
+      "source_path": "source/assets/9d340d4b2867a5880cde.webp",
+      "status": "ok",
+      "bytes": 4816,
+      "content_type": "image/webp",
+      "sha256": "220f60390018a3215c7e340dce3cc9f7a509e018d609b95c6c9bf3bcbee2c8e6",
+      "fetched_at": "2026-12-19T12:23:58.574450+00:00",
+      "seconds": 0.56
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-icon.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-icon.webp",
+      "local_path": "assets/a6bcfe109f815893923d.webp",
+      "source_path": "source/assets/a6bcfe109f815893923d.webp",
+      "status": "ok",
+      "bytes": 5290,
+      "content_type": "image/webp",
+      "sha256": "8b08f7efc581823d598397ac7f9ce3dc45293fd59eb782580ea5c465edc37362",
+      "fetched_at": "2026-12-19T12:23:59.835663+00:00",
+      "seconds": 0.61
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-thumb.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-thumb.webp",
+      "local_path": "assets/52ff776fa3074aa0bd7b.webp",
+      "source_path": "source/assets/52ff776fa3074aa0bd7b.webp",
+      "status": "ok",
+      "bytes": 43280,
+      "content_type": "image/webp",
+      "sha256": "95c421827912dc3ddc3873f119205ce6fc6011d18d48625a72917d40d6a96d51",
+      "fetched_at": "2026-12-19T12:24:02.511859+00:00",
+      "seconds": 2.11
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-acme.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-acme.webp",
+      "local_path": "assets/c08acbbb257be2cae1d5.webp",
+      "source_path": "source/assets/c08acbbb257be2cae1d5.webp",
+      "status": "ok",
+      "bytes": 7150,
+      "content_type": "image/webp",
+      "sha256": "e4a913b8150273fbb4879e3e4caca05569bbd9af0edf11dfaf2a3010d2ea6a0c",
+      "fetched_at": "2026-12-19T12:24:02.656208+00:00",
+      "seconds": 1.06
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-bloodaxe-berzerker.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-bloodaxe-berzerker.webp",
+      "local_path": "assets/a5f53568119882b1f763.webp",
+      "source_path": "source/assets/a5f53568119882b1f763.webp",
+      "status": "ok",
+      "bytes": 13108,
+      "content_type": "image/webp",
+      "sha256": "baf4f8bfc53f9538368c1fa021025d1160064de0895ca6ad5058d496f5badebf",
+      "fetched_at": "2026-12-19T12:24:03.803932+00:00",
+      "seconds": 0.98
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-call-an-ambulance.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-call-an-ambulance.webp",
+      "local_path": "assets/5ad0394d5494bd524617.webp",
+      "source_path": "source/assets/5ad0394d5494bd524617.webp",
+      "status": "ok",
+      "bytes": 15132,
+      "content_type": "image/webp",
+      "sha256": "69dc83429df78dd265a3fbb5ba5d993e62d282f75d8c5b43bff0071fe29e6f68",
+      "fetched_at": "2026-12-19T12:24:05.460595+00:00",
+      "seconds": 1.45
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-demonic-sword-ward.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-demonic-sword-ward.webp",
+      "local_path": "assets/1da4f8727839f1f61185.webp",
+      "source_path": "source/assets/1da4f8727839f1f61185.webp",
+      "status": "ok",
+      "bytes": 15952,
+      "content_type": "image/webp",
+      "sha256": "83b06a19eeb5d89e0e31826b8322e490caebe3f2c07b67bcefbd7d27d038f1fa",
+      "fetched_at": "2026-12-19T12:24:06.196632+00:00",
+      "seconds": 0.99
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-harlequin-tarot.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-harlequin-tarot.webp",
+      "local_path": "assets/ba9b8a9ce40049c3b0df.webp",
+      "source_path": "source/assets/ba9b8a9ce40049c3b0df.webp",
+      "status": "ok",
+      "bytes": 9738,
+      "content_type": "image/webp",
+      "sha256": "385c8e8efb09ab97745de0edb4af1072ee440c8a0a3c562a38cfe46203d4acde",
+      "fetched_at": "2026-12-19T12:24:07.173805+00:00",
+      "seconds": 0.76
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-katana-kane.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-katana-kane.webp",
+      "local_path": "assets/65657e7ae94c4abbc66e.webp",
+      "source_path": "source/assets/65657e7ae94c4abbc66e.webp",
+      "status": "ok",
+      "bytes": 8438,
+      "content_type": "image/webp",
+      "sha256": "5d4d9400c3e98c11f9cddaf3fdc4b5bf03564ec69289da180a62931b72638698",
+      "fetched_at": "2026-12-19T12:24:08.622001+00:00",
+      "seconds": 1.01
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-kongor-airlines.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-kongor-airlines.webp",
+      "local_path": "assets/157f890c1bb7f4d51914.webp",
+      "source_path": "source/assets/157f890c1bb7f4d51914.webp",
+      "status": "ok",
+      "bytes": 11502,
+      "content_type": "image/webp",
+      "sha256": "07a7fc027ca1fad8f22683277950a85d3b2a0cf32af4935ca4b89c4bf7873180",
+      "fetched_at": "2026-12-19T12:24:09.767600+00:00",
+      "seconds": 0.95
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-loki-corrupted-disciple.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-loki-corrupted-disciple.webp",
+      "local_path": "assets/056a35c485ea086abd5f.webp",
+      "source_path": "source/assets/056a35c485ea086abd5f.webp",
+      "status": "ok",
+      "bytes": 12292,
+      "content_type": "image/webp",
+      "sha256": "bc1b1b205264f703c69062418a4059efcb873872e5ff1cd8c938258842ce1162",
+      "fetched_at": "2026-12-19T12:24:10.868526+00:00",
+      "seconds": 0.86
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-ninja-announcer.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-ninja-announcer.webp",
+      "local_path": "assets/b10a4e9cabbc128ae49c.webp",
+      "source_path": "source/assets/b10a4e9cabbc128ae49c.webp",
+      "status": "ok",
+      "bytes": 12752,
+      "content_type": "image/webp",
+      "sha256": "36330fc3046d15c976923b3f4fec589743c0860fd3a04c4c3d8508b8c4ef61d5",
+      "fetched_at": "2026-12-19T12:24:12.657703+00:00",
+      "seconds": 1.45
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-question-mark.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-question-mark.webp",
+      "local_path": "assets/734624f7db6c85127d68.webp",
+      "source_path": "source/assets/734624f7db6c85127d68.webp",
+      "status": "ok",
+      "bytes": 6112,
+      "content_type": "image/webp",
+      "sha256": "807f73a43c2c930348fdf1a425c4b37df12876ea1bc0161c86aeb3aca8a20ce1",
+      "fetched_at": "2026-12-19T12:24:13.785998+00:00",
+      "seconds": 1.38
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-steampunk-drone.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-steampunk-drone.webp",
+      "local_path": "assets/acffc91975ee978d7d7e.webp",
+      "source_path": "source/assets/acffc91975ee978d7d7e.webp",
+      "status": "ok",
+      "bytes": 12514,
+      "content_type": "image/webp",
+      "sha256": "b98bb201566c3b9ca7c30cf6c2973dc6e51b7216abe0500fa7d41037c35779da",
+      "fetched_at": "2026-12-19T12:24:14.436546+00:00",
+      "seconds": 0.83
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-the-streaker.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-the-streaker.webp",
+      "local_path": "assets/3fc0d9cdba7c5ec592b5.webp",
+      "source_path": "source/assets/3fc0d9cdba7c5ec592b5.webp",
+      "status": "ok",
+      "bytes": 18500,
+      "content_type": "image/webp",
+      "sha256": "1775ef7a5dbc94171512090aa3020e8bcfdf7fad9d30c6b6cd4d8b57ee80c87d",
+      "fetched_at": "2026-12-19T12:24:16.142911+00:00",
+      "seconds": 1.33
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-thumb-v4.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-thumb-v4.webp",
+      "local_path": "assets/b1ef9d224294731afc3e.webp",
+      "source_path": "source/assets/b1ef9d224294731afc3e.webp",
+      "status": "ok",
+      "bytes": 46026,
+      "content_type": "image/webp",
+      "sha256": "b78fb10439ec120db8a7bef5f3c094422047d8d4d93e9589d54afda29a069d35",
+      "fetched_at": "2026-12-19T12:24:16.991233+00:00",
+      "seconds": 0.99
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-worldcup-announcer.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-worldcup-announcer.webp",
+      "local_path": "assets/8b8b511cf04a5326e9bd.webp",
+      "source_path": "source/assets/8b8b511cf04a5326e9bd.webp",
+      "status": "ok",
+      "bytes": 10242,
+      "content_type": "image/webp",
+      "sha256": "6c5fade37e081be039988bbff3dc881ae3e97685eec2bf01821df347719ff617",
+      "fetched_at": "2026-12-19T12:24:17.938559+00:00",
+      "seconds": 0.74
+    },
+    "https://i.ytimg.com/vi_webp/3IlLMXePiFY/maxresdefault.webp": {
+      "canonical_url": "https://i.ytimg.com/vi_webp/3IlLMXePiFY/maxresdefault.webp",
+      "local_path": "assets/1f2853a61397dba27303.webp",
+      "source_path": "source/assets/1f2853a61397dba27303.webp",
+      "status": "ok",
+      "bytes": 150142,
+      "content_type": "image/webp",
+      "sha256": "fca5ff9a0d5d201b653706a106e2264de7a0558c29054b66b3a446fa0ce7b293",
+      "fetched_at": "2026-12-19T12:24:19.935247+00:00",
+      "seconds": 2.95
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-worldcup-teleport.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-worldcup-teleport.webp",
+      "local_path": "assets/019f3fe15e4f09478009.webp",
+      "source_path": "source/assets/019f3fe15e4f09478009.webp",
+      "status": "ok",
+      "bytes": 13372,
+      "content_type": "image/webp",
+      "sha256": "37efba70d3096a62508c6787b25656dceee76862378f46f1fbb1f71752bd8dcd",
+      "fetched_at": "2026-12-19T12:24:20.047785+00:00",
+      "seconds": 1.64
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-spotlight-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-spotlight-poster.webp",
+      "local_path": "assets/8b7b32603bd1f0da785f.webp",
+      "source_path": "source/assets/8b7b32603bd1f0da785f.webp",
+      "status": "ok",
+      "bytes": 340568,
+      "content_type": "image/webp",
+      "sha256": "e374ec9ba3dba18acdf56a2b420ebcb1c6d921427640aae8c4a5e96b5503b252",
+      "fetched_at": "2026-12-19T12:29:36.038049+00:00",
+      "seconds": 4.42
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-1-poster.webp",
+      "local_path": "assets/a4339cbec8f8a5d36646.webp",
+      "source_path": "source/assets/a4339cbec8f8a5d36646.webp",
+      "status": "ok",
+      "bytes": 232844,
+      "content_type": "image/webp",
+      "sha256": "b12104c63cb5793e479f581c8bd71438a3aa1ed8daf05333c0f0450968df1359",
+      "fetched_at": "2026-12-19T12:29:47.005625+00:00",
+      "seconds": 12.98
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-2-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-2-poster.webp",
+      "local_path": "assets/dac37deee2ab71012493.webp",
+      "source_path": "source/assets/dac37deee2ab71012493.webp",
+      "status": "ok",
+      "bytes": 237198,
+      "content_type": "image/webp",
+      "sha256": "a968dd2c26583106a7fbf3bf8918e0f4440f40a368412dad77fece297aa6374b",
+      "fetched_at": "2026-12-19T12:29:52.895225+00:00",
+      "seconds": 17.67
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-3-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-3-poster.webp",
+      "local_path": "assets/cf06bed5f1e74044fe15.webp",
+      "source_path": "source/assets/cf06bed5f1e74044fe15.webp",
+      "status": "ok",
+      "bytes": 237352,
+      "content_type": "image/webp",
+      "sha256": "37ba8b2acc184423aa0073bf94ef84f6c56eb5cb5595e47f6cf634ae2c5e990e",
+      "fetched_at": "2026-12-19T12:29:41.539835+00:00",
+      "seconds": 3.67
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-4-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/artesia-ability-4-poster.webp",
+      "local_path": "assets/7310166011d2c94daccd.webp",
+      "source_path": "source/assets/7310166011d2c94daccd.webp",
+      "status": "ok",
+      "bytes": 248926,
+      "content_type": "image/webp",
+      "sha256": "5da7230bee00a31ed21ad233e4ce614edd927e97c72dd70fcac1641047d55c41",
+      "fetched_at": "2026-12-19T12:29:46.002620+00:00",
+      "seconds": 3.14
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-showcase-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-showcase-poster.webp",
+      "local_path": "assets/57908efe041a81def775.webp",
+      "source_path": "source/assets/57908efe041a81def775.webp",
+      "status": "ok",
+      "bytes": 204800,
+      "content_type": "image/webp",
+      "sha256": "19024fde45ffe2fdc14fc5e3deca01ff99f460ead224ed923fa9d8bc8e57122c",
+      "fetched_at": "2026-12-19T12:29:52.582578+00:00",
+      "seconds": 4.17
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-1-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-1-poster.webp",
+      "local_path": "assets/0f637c6e0dd45acb8b65.webp",
+      "source_path": "source/assets/0f637c6e0dd45acb8b65.webp",
+      "status": "ok",
+      "bytes": 235990,
+      "content_type": "image/webp",
+      "sha256": "7c78106ded327686e5d69c05b16e3a44f5526ff347663dfb9a9289d39faeaea1",
+      "fetched_at": "2026-12-19T12:29:57.792916+00:00",
+      "seconds": 8.19
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-2-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-2-poster.webp",
+      "local_path": "assets/6205700218b3075e82c3.webp",
+      "source_path": "source/assets/6205700218b3075e82c3.webp",
+      "status": "ok",
+      "bytes": 245400,
+      "content_type": "image/webp",
+      "sha256": "fe2fbc665d502125631175b957ec43e6341637c7125cf81b32516b35a4c85d4b",
+      "fetched_at": "2026-12-19T12:29:58.348597+00:00",
+      "seconds": 3.38
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-3-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-3-poster.webp",
+      "local_path": "assets/a855b0b39d56dfeca07b.webp",
+      "source_path": "source/assets/a855b0b39d56dfeca07b.webp",
+      "status": "ok",
+      "bytes": 223914,
+      "content_type": "image/webp",
+      "sha256": "5b7e4c916d5e3cacf8a7b385312f33c0313f65e0f21c858ad72e2de14824f0a7",
+      "fetched_at": "2026-12-19T12:29:59.340769+00:00",
+      "seconds": 3.17
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-4-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/master-of-bows-ability-4-poster.webp",
+      "local_path": "assets/d70ffed39fbf76b6b3c3.webp",
+      "source_path": "source/assets/d70ffed39fbf76b6b3c3.webp",
+      "status": "ok",
+      "bytes": 246226,
+      "content_type": "image/webp",
+      "sha256": "bf4e37ca0e5081eba7389968ab701351fc9ea3fe3cff47b005980d06ed5f0249",
+      "fetched_at": "2026-12-19T12:30:04.884386+00:00",
+      "seconds": 3.48
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-trail-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-trail-poster.webp",
+      "local_path": "assets/1071e5e5799b86b410a2.webp",
+      "source_path": "source/assets/1071e5e5799b86b410a2.webp",
+      "status": "ok",
+      "bytes": 192898,
+      "content_type": "image/webp",
+      "sha256": "8cefa3398da6a68669d6f552a1625acc8da0e87ce96c33b5bff0b5460e814f1b",
+      "fetched_at": "2026-12-19T12:30:06.070164+00:00",
+      "seconds": 3.47
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-stag-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/redwood-stag-poster.webp",
+      "local_path": "assets/f99126c2506f7221b6e8.webp",
+      "source_path": "source/assets/f99126c2506f7221b6e8.webp",
+      "status": "ok",
+      "bytes": 227090,
+      "content_type": "image/webp",
+      "sha256": "44a53faf5326f748d9cb9b7fe2f4a77f805897b1e644611b122597105727d300",
+      "fetched_at": "2026-12-19T12:30:08.305648+00:00",
+      "seconds": 4.5
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/bullseye-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/bullseye-poster.webp",
+      "local_path": "assets/8fca1ed5907905bcee8f.webp",
+      "source_path": "source/assets/8fca1ed5907905bcee8f.webp",
+      "status": "ok",
+      "bytes": 176288,
+      "content_type": "image/webp",
+      "sha256": "8918159dc0151e78bf2ff06cf09a2333493a080226f00a6378d4452f980cfb69",
+      "fetched_at": "2026-12-19T12:30:10.343717+00:00",
+      "seconds": 2.95
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/name-color-firefly-glade-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/name-color-firefly-glade-poster.webp",
+      "local_path": "assets/6ae2913991b41ee2fbac.webp",
+      "source_path": "source/assets/6ae2913991b41ee2fbac.webp",
+      "status": "ok",
+      "bytes": 8730,
+      "content_type": "image/webp",
+      "sha256": "9d7bb0457cc3d2805be0e6d26fc3bc6c3d758746f0cccbd8efa42dc8fcca82ea",
+      "fetched_at": "2026-12-19T12:30:10.421267+00:00",
+      "seconds": 1.83
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/flip-flop-kill-screen-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-6/flip-flop-kill-screen-poster.webp",
+      "local_path": "assets/5ac15a608402a0e4f420.webp",
+      "source_path": "source/assets/5ac15a608402a0e4f420.webp",
+      "status": "ok",
+      "bytes": 362398,
+      "content_type": "image/webp",
+      "sha256": "255e1de4b191e20905811bec630371c72ca130827e6f2cfdbbf910e93ad6d0a6",
+      "fetched_at": "2026-12-19T12:30:18.680762+00:00",
+      "seconds": 4.08
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/store-tour-v2-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/store-tour-v2-poster.webp",
+      "local_path": "assets/45cc809bd724c7a7f946.webp",
+      "source_path": "source/assets/45cc809bd724c7a7f946.webp",
+      "status": "ok",
+      "bytes": 154334,
+      "content_type": "image/webp",
+      "sha256": "de4e2d07ffdc3e1cb6990d34f91bda0384d7d26c6ecddefdfdc39e3d8340c412",
+      "fetched_at": "2026-12-19T12:30:16.135678+00:00",
+      "seconds": 2.72
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-tour-v4-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/winter-sale-tour-v4-poster.webp",
+      "local_path": "assets/2dbd4bf5fc01e9ef04dd.webp",
+      "source_path": "source/assets/2dbd4bf5fc01e9ef04dd.webp",
+      "status": "ok",
+      "bytes": 139882,
+      "content_type": "image/webp",
+      "sha256": "58b4f2abeee1fe17a4ac2034c2299be134120efa10ace68506caf3bf462f3f9e",
+      "fetched_at": "2026-12-19T12:30:18.023036+00:00",
+      "seconds": 2.22
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-showcase-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-showcase-poster.webp",
+      "local_path": "assets/15af61669a5206b81169.webp",
+      "source_path": "source/assets/15af61669a5206b81169.webp",
+      "status": "ok",
+      "bytes": 31436,
+      "content_type": "image/webp",
+      "sha256": "367b8602da2a8671bd7f7d02231a44e06e38b4cfeb752a7903675e656aed1ec0",
+      "fetched_at": "2026-12-19T12:30:21.229553+00:00",
+      "seconds": 1.83
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-1-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-1-poster.webp",
+      "local_path": "assets/e3deab87db30e2b128ce.webp",
+      "source_path": "source/assets/e3deab87db30e2b128ce.webp",
+      "status": "ok",
+      "bytes": 154892,
+      "content_type": "image/webp",
+      "sha256": "9ee7b795d1938970723c35f3421101a3a4716966120271824dfb093dbaa7f2af",
+      "fetched_at": "2026-12-19T12:30:24.169147+00:00",
+      "seconds": 2.38
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-2-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-2-poster.webp",
+      "local_path": "assets/718165eced60074e841c.webp",
+      "source_path": "source/assets/718165eced60074e841c.webp",
+      "status": "ok",
+      "bytes": 135946,
+      "content_type": "image/webp",
+      "sha256": "fddd0c7b94c28d81c846927a29406b3c4362b046a41ab2d5f3087c48c87533c2",
+      "fetched_at": "2026-12-19T12:30:26.373084+00:00",
+      "seconds": 2.17
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-3-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-3-poster.webp",
+      "local_path": "assets/c2ae322b5cf6fb454c86.webp",
+      "source_path": "source/assets/c2ae322b5cf6fb454c86.webp",
+      "status": "ok",
+      "bytes": 150676,
+      "content_type": "image/webp",
+      "sha256": "7bebd2fa7faa933ef92bc2f8a6f3bff13c9927193f2f1fc48921be2fd184f146",
+      "fetched_at": "2026-12-19T12:30:29.615794+00:00",
+      "seconds": 3.0
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-4-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/voodoo-doctor-ability-4-poster.webp",
+      "local_path": "assets/39cdc81c24bcbcb19aac.webp",
+      "source_path": "source/assets/39cdc81c24bcbcb19aac.webp",
+      "status": "ok",
+      "bytes": 145232,
+      "content_type": "image/webp",
+      "sha256": "9cb3ea039ed9c459ecf65dbb0fb101f400e5435f7dacfa724a5e330e35a7a3b5",
+      "fetched_at": "2026-12-19T12:30:43.909939+00:00",
+      "seconds": 14.92
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/smooth-ground-targeting-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/smooth-ground-targeting-poster.webp",
+      "local_path": "assets/67c3d14fa9f4e681ac9c.webp",
+      "source_path": "source/assets/67c3d14fa9f4e681ac9c.webp",
+      "status": "ok",
+      "bytes": 145636,
+      "content_type": "image/webp",
+      "sha256": "53f7bdb9353481570377ab4d2ddf70904af26debe01745316cdd30491081e4a8",
+      "fetched_at": "2026-12-19T12:30:37.040527+00:00",
+      "seconds": 5.64
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/cast-through-invalid-targets-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/cast-through-invalid-targets-poster.webp",
+      "local_path": "assets/b548700b6bec93fc14c5.webp",
+      "source_path": "source/assets/b548700b6bec93fc14c5.webp",
+      "status": "ok",
+      "bytes": 94858,
+      "content_type": "image/webp",
+      "sha256": "b115b6f6888c7e81129cc0255c3114a4b9dc7d6118e16fbaf73b168c5f3c57e4",
+      "fetched_at": "2026-12-19T12:30:35.219837+00:00",
+      "seconds": 2.62
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/kill-feed-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/kill-feed-poster.webp",
+      "local_path": "assets/178d7ff15e839e314eb6.webp",
+      "source_path": "source/assets/178d7ff15e839e314eb6.webp",
+      "status": "ok",
+      "bytes": 31426,
+      "content_type": "image/webp",
+      "sha256": "a23cdb95cabaab0beec7b448354efc3c2b2898afa55848c5c3ed7cfe129af730",
+      "fetched_at": "2026-12-19T12:30:39.727810+00:00",
+      "seconds": 3.0
+    },
+    "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/summon-timer-poster.webp": {
+      "canonical_url": "https://heroesofnewerth.com/hon-content/media/img/patch-0-13-7/summon-timer-poster.webp",
+      "local_path": "assets/03fcd86fb3af4e0b4c5e.webp",
+      "source_path": "source/assets/03fcd86fb3af4e0b4c5e.webp",
+      "status": "ok",
+      "bytes": 8564,
+      "content_type": "image/webp",
+      "sha256": "9b4264ec728cf928a7bc75dd8a6f9167be49b720d24cc2930c1d5bcc8e9c9ac3",
+      "fetched_at": "2026-12-19T12:30:41.193995+00:00",
+      "seconds": 1.8
     }
   },
   "summary": {
-    "source_pages": 4029,
-    "observed_urls": 1872,
-    "unique_resources": 1301,
-    "downloaded": 1301,
+    "source_pages": 4167,
+    "observed_urls": 1981,
+    "unique_resources": 1410,
+    "downloaded": 1410,
     "failed": 0,
     "deferred": 0,
-    "bytes": 121864566
+    "bytes": 156303504
   },
   "notes": [
-    "Video, audio, game downloads, JavaScript, trackers and unrelated social assets are not mirrored.",
+    "Homepage motion clips are local. Other video and audio streams, game downloads, JavaScript, trackers and unrelated social assets are not mirrored.",
     "CSS references resolve to local siblings when downloads succeed; unavailable assets retain their official absolute URL.",
     "The .original directory stores original stylesheet bytes for repeatable localization."
   ]

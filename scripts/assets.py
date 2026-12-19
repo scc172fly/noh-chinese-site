@@ -104,6 +104,16 @@ def urls_in_css(text: str, base: str):
 
 def discover_html() -> dict[str, str]:
     found: dict[str, str] = {}
+    # Only mirror the short homepage clips. Patch previews stream on demand.
+    home = json.loads((PROJECT / 'content/home-videos.json').read_text(encoding='utf-8'))
+    for name in [home['trailer'], *home['roles'].values(), *home['bosses'].values()]:
+        found[f'{ORIGIN}/hon-content/media/video/{name}.mp4'] = 'video'
+    for name in home['bosses'].values():
+        found[f'{ORIGIN}/hon-content/media/video/{name}-poster.webp'] = 'image'
+    previews = json.loads((PROJECT / 'content/patch-previews.json').read_text(encoding='utf-8'))
+    for clips in previews.values():
+        for path in clips.values():
+            found[ORIGIN + path + '-poster.webp'] = 'image'
     for path in sorted((PROJECT / "source" / "pages").glob("*.html")):
         if path.name.startswith("sitemap"):
             continue
@@ -141,7 +151,7 @@ def discover_html() -> dict[str, str]:
 
 def filename(url: str, content_type: str = "") -> str:
     ext = Path(urllib.parse.urlsplit(url).path).suffix.lower()
-    if ext not in IMAGE_EXT | FONT_EXT | {".css"}:
+    if ext not in IMAGE_EXT | FONT_EXT | {".css", ".mp4"}:
         ext = mimetypes.guess_extension(content_type.split(";")[0]) or ".bin"
     return hashlib.sha256(url.encode()).hexdigest()[:20] + ext
 
@@ -219,7 +229,7 @@ def save_manifest(assets: dict, discovered: int, pages: int):
             "deferred": sum(v["status"] == "external" for v in unique.values()),
             "bytes": sum(v.get("bytes", 0) for v in unique.values() if v["status"] == "ok"),
         },
-        "notes": ["Video, audio, game downloads, JavaScript, trackers and unrelated social assets are not mirrored.", "CSS references resolve to local siblings when downloads succeed; unavailable assets retain their official absolute URL.", "The .original directory stores original stylesheet bytes for repeatable localization."],
+        "notes": ["Homepage motion clips are local. Other video and audio streams, game downloads, JavaScript, trackers and unrelated social assets are not mirrored.", "CSS references resolve to local siblings when downloads succeed; unavailable assets retain their official absolute URL.", "The .original directory stores original stylesheet bytes for repeatable localization."],
     }
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     temp = MANIFEST.with_suffix(".tmp")
