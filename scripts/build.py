@@ -21,7 +21,7 @@ ICONS={
  'fa-gear':'<path d="m9 2-1 3-3 1-3 3 2 3-1 4 3 3 4-1 2 3 4-1 1-3 3-2-1-4 1-3-3-3-4 1-2-2Z"/><circle cx="11.5" cy="11.5" r="3"/>',
  'fa-trophy':'<path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v4a4 4 0 0 0 4 4M17 5h4v4a4 4 0 0 1-4 4M12 15v6M7 22h10"/>',
  'fa-shield-halved':'<path d="m12 2 9 4-1 9-8 7-8-7-1-9 9-4Z"/><path d="M12 2v20"/>',
- 'fa-circle-info':'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/>',
+ 'fa-circle-info':'<path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 0a12 12 0 1 0 0 24 12 12 0 1 0 0-24Zm0 5.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4ZM9 10.5h4.5V16H15v2H9v-2h1.5v-3.5H9Z"/>',
  'fa-coins':'<ellipse cx="12" cy="6" rx="9" ry="4"/><path d="M3 6v6c0 5 18 5 18 0V6M3 12v6c0 5 18 5 18 0v-6"/>',
  'fa-thumbtack':'<path d="m9 3 6 0 0 5 4 4v2H5v-2l4-4V3ZM12 14v8"/>',
  'fa-star':'<path d="m12 2 3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7Z"/>',
@@ -59,6 +59,7 @@ class Builder:
         self.manifest=load_json(ROOT/'reports/crawl-manifest.json')
         self.records={p['route']:p for p in self.manifest.get('pages',[]) if p.get('status')==200 and p.get('content_available',True) and (ROOT/p.get('file','')).is_file()}
         self.gamedata=load_json(ROOT/'source/gamedata.json')
+        self.stat_help=load_json(ROOT/'content/stat-help.json')
         self.heroes={slug(x['translatedName']):x for x in self.gamedata.get('heroes',[])}
         self.hero_roles={}
         for route,record in self.records.items():
@@ -135,14 +136,15 @@ class Builder:
         return f'''<header class="zh-header"><div class="zh-header-inner"><a class="zh-brand" href="{href('/',page)}"><img src="{esc(logo)}" alt="HoN 凤凰徽记" width="42" height="42"><span><strong>超神英雄 · 重生</strong><small>中文资料站</small></span></a><button class="zh-menu-toggle" aria-expanded="false" aria-controls="zh-nav">菜单</button><nav class="zh-nav" id="zh-nav" aria-label="主导航">{nav}<details class="zh-more"><summary>更多</summary><div class="zh-more-panel">{menu}</div></details></nav><button class="zh-source-toggle" aria-pressed="false" title="切换译文与原文，英文名称也可用于搜索">中英对照</button></div></header>'''
 
     def shell(self,body,title,page,route,source_url=None,summary=''):
+        page_date=(self.records.get(route,{}).get('fetched_at') or DATE)[:10]
         css=[]
         for original in ['/assets/bootstrap.min-CcYoYf_H.css','/assets/style-UGNptk7S.css']:
             css.append(f'<link rel="stylesheet" href="{esc(self.asset(original,page))}">')
         css.append(f'<link rel="stylesheet" href="{relative(DIST/"assets/site.css",page)}">')
-        footer=f'''<footer class="zh-footer"><div class="zh-footer-inner"><div><strong>HoN 重生 · 中文资料站</strong><p>非官方中文翻译快照 · {DATE}。游戏名称、原文和美术素材归原权利人所有。</p><p>Heroes of Newerth © Garena Online · 原站运营：Kongor Studios</p><a href="{href('/about-translation',page)}">译名与翻译说明</a><a href="{href('/site-map',page)}">全站目录</a><a href="https://heroesofnewerth.com/zh-hans/" target="_blank" rel="noopener noreferrer">官方网站</a></div></div></footer>'''
+        footer=f'''<footer class="zh-footer"><div class="zh-footer-inner"><div><strong>HoN 重生 · 中文资料站</strong><p>非官方中文翻译快照 · {page_date}。游戏名称、原文和美术素材归原权利人所有。</p><p>Heroes of Newerth © Garena Online · 原站运营：Kongor Studios</p><a href="{href('/about-translation',page)}">译名与翻译说明</a><a href="{href('/site-map',page)}">全站目录</a><a href="https://heroesofnewerth.com/zh-hans/" target="_blank" rel="noopener noreferrer">官方网站</a></div></div></footer>'''
         source=f'<a href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">查看官方原页</a>' if source_url else f'<a href="{href("/about-translation",page)}">查看汉化说明</a>'
         root=relative(DIST/'index.html',page).removesuffix('index.html')
-        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>{esc(title)} · HoN 中文资料站</title><meta name="description" content="{esc(summary or title+'，超神英雄重生非官方中文资料。')}">{''.join(css)}<link rel="icon" href="{esc(self.asset('/hon-content/media/img/hon_icon-96.webp',page))}"></head><body data-root="{root}" data-route="{esc(route)}">{self.header(page,route)}<div class="zh-notice"><span>非官方中文资料 · {DATE} 快照 · 支持中英文检索</span>{source}</div><main class="zh-content" id="main-content">{body}</main>{footer}<button class="zh-back-top" aria-label="返回页面顶部">回到顶部</button><script src="{relative(DIST/'assets/search-index.js',page)}" defer></script><script src="{relative(DIST/'assets/site.js',page)}" defer></script></body></html>'''
+        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>{esc(title)} · HoN 中文资料站</title><meta name="description" content="{esc(summary or title+'，超神英雄重生非官方中文资料。')}">{''.join(css)}<link rel="icon" href="{esc(self.asset('/hon-content/media/img/hon_icon-96.webp',page))}"></head><body data-root="{root}" data-route="{esc(route)}">{self.header(page,route)}<div class="zh-notice"><span>非官方中文资料 · {page_date} 快照 · 支持中英文检索</span>{source}</div><main class="zh-content" id="main-content">{body}</main>{footer}<button class="zh-back-top" aria-label="返回页面顶部">回到顶部</button><script src="{relative(DIST/'assets/search-index.js',page)}" defer></script><script src="{relative(DIST/'assets/site.js',page)}" defer></script></body></html>'''
 
     def context_tr(self,key,route,node,attribute=None):
         # A short source label can describe different entities. Match the source
@@ -283,7 +285,7 @@ class Builder:
             elif any(x.startswith(('fa-','bi-')) for x in classes):
                 icon.text='';icon.set('aria-hidden','true')
         for button in list(tree.xpath('//button')):
-            if button.get('data-filter') is not None or button.get('data-guide-filter') is not None or class_has(button,'guide-hero-toggle'):continue
+            if button.get('data-filter') is not None or button.get('data-guide-filter') is not None or class_has(button,'guide-hero-toggle') or class_has(button,'zh-stat-info'):continue
             text=normalized(button.text_content())
             original=' '.join(button.xpath('.//*[@data-en]/@data-en')) or text
             if original.startswith('Back to') or text.startswith('返回'):
@@ -386,12 +388,40 @@ class Builder:
 
     def prepare_interactions(self,tree,route):
         # Restore content navigation represented by React-only controls in the source.
+        if route.startswith('/learnatorium/'):
+            # The source only renders the description on hover. Match the
+            # original label before translation, independent of row order.
+            for icon in tree.xpath('//i[contains(@class,"fa-circle-info")]'):
+                wrapper=icon.getparent()
+                label=wrapper.getprevious()
+                if label is None or not class_has(label,'stat-label'):continue
+                key=normalized(label.text_content())
+                help_text=self.stat_help[key]
+                tip_id='stat-help-'+slug(key)
+                wrapper.attrib.pop('style',None)
+                wrapper.set('class','zh-stat-help')
+                button=etree.SubElement(wrapper,'button',{'type':'button','class':'zh-stat-info','aria-label':self.tr(key)+'详情','aria-describedby':tip_id})
+                button.append(icon)
+                tip=etree.SubElement(wrapper,'div',{'id':tip_id,'class':'zh-stat-tip','role':'tooltip','hidden':'','data-zh':help_text['zh'],'data-en':help_text['en']})
+                tip.text=help_text['zh']
         for a in tree.xpath('//a[contains(concat(" ",normalize-space(@class)," ")," category-card ")]'):
             parent=a.getparent();parent.set('class',(parent.get('class') or '')+' zh-category-col')
             grand=parent.getparent();grand.set('class',(grand.get('class') or '')+' zh-categories-row')
         for author in tree.xpath('//*[contains(@class,"guide-info")]//*[contains(@class,"fw-semibold")]'):
             author.set('data-preserve','author')
         if route.startswith('/guides'):
+            # Older directory snapshots predate some heroes. Fill their
+            # missing links without moving the selected hero out of first place.
+            for nav in tree.xpath('//*[@id="guide-hero-links"]'):
+                present={route_of(url) for url in nav.xpath('./a/@href')}
+                for key,hero in sorted(self.heroes.items()):
+                    target='/guides/heroes/'+key
+                    if target in present or target not in self.routes:continue
+                    name=hero['translatedName']
+                    link=html.Element('a',{'class':'icon-filter-item','href':target,'title':name})
+                    etree.SubElement(link,'img',src=hero['icon'][0],alt=name,width='38',height='38')
+                    pos=next((i for i,a in enumerate(nav) if not a.get('aria-current') and a.get('title','')>name),len(nav))
+                    nav.insert(pos,link)
             for category in tree.xpath('//section[contains(concat(" ",normalize-space(@class)," ")," zh-guide-category ")]'):
                 heading=category.find('h3');description=normalized(' '.join(category.xpath('./p//text()')))
                 if heading is not None and normalized(heading.text_content())=='Starting Items' and re.search(r'^Items to (?:buy during (?:the )?|get right away during the )laning phase',description,re.I):
@@ -502,8 +532,8 @@ class Builder:
         issue_html=''.join(f'<li><strong>{esc(x.get("topic","资料差异"))}</strong>：{esc(x.get("action") or x.get("status") or x.get("reason") or "详见工程报告。")}</li>' for x in issues)
         fix_html=''.join(f'<li>{esc(x["reason"])} <a href="{esc(x["source_url"])}" target="_blank" rel="noopener noreferrer">核对原页</a></li>' for x in fixes)
         body=f'''<section class="zh-panel"><h1>中文站与翻译说明</h1>
-<p>本站是 Heroes of Newerth（超神英雄）重生官网公开资料的非官方中文快照，采集日期为 {DATE}。保留原站主要布局、图片、数值与来源链接，供中文玩家阅读和对照。</p>
-<h2>翻译范围与译名</h2><p>学习中心的 111 位英雄、196 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则和 34 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
+<p>本站是 Heroes of Newerth（超神英雄）重生官网公开资料的非官方中文快照。基础资料采集于 {DATE}。2026-12-19 补充了英雄属性说明、阿特西娅的资料和攻略，并更新了熔岩巨人的终极技能说明。保留原站主要布局、图片、数值与来源链接，供中文玩家阅读和对照。</p>
+<h2>翻译范围与译名</h2><p>学习中心的 {len(self.hero_roles)} 位英雄、196 件展示物品，以及地图、机制、首领、野怪、官网介绍、行为准则和 34 篇更新公告均纳入静态站。另保存了公开目录中可读取的 {guides:,} 篇玩家攻略正文，包括作者说明、技能加点和出装路线。</p>
 <p>英雄、物品和技能采用统一中文译名，保留英文别名用于检索；这些译名不宣称等同于历史国服官方译名。玩家昵称、品牌名、按键、代码和网址按用途保留原样。</p>
 <p>本版已按全站译文清单逐项对照核验，范围包括英雄、技能、物品、机制、地图与单位资料、更新公告、攻略正文与标题，以及界面和文本属性。经上下文确认的译错已修订，原文自身的冲突、旧版信息和含义不明的简称单列记录。这是 AI 辅助对照审校，不是官方中文术语认证，也不等同于逐项游戏客户端实测。右上角“中英对照”可切换原文，也可打开官方原页核实。</p>
 <h2>数值与资料版本</h2><p>资料对应采集时的公开站点。原文缺失、占位符和矛盾之处保留核对记录，不能据此推定其他版本的实际数值。玩家攻略可能描述旧版本，作者署名、攻略版本、日期和已提供的加点顺序保持原始信息。</p>

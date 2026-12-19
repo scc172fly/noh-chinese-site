@@ -1,12 +1,12 @@
 {
   "snapshot_date": "2026-11-28",
-  "html_pages": 3177,
-  "indexed_pages": 3163,
+  "html_pages": 3192,
+  "indexed_pages": 3178,
   "details": {
-    "guides": 2591,
-    "guide-directories": 111,
+    "guides": 2604,
+    "guide-directories": 112,
     "bosses": 2,
-    "heroes": 111,
+    "heroes": 112,
     "items": 196,
     "maps": 2,
     "mechanics": 60,
@@ -14,18 +14,18 @@
     "patches": 34
   },
   "guide_capture": {
-    "expected": 2591,
-    "ok": 2591,
+    "expected": 2604,
+    "ok": 2604,
     "unattempted": 0
   },
   "assets": {
-    "source_pages": 4014,
-    "observed_urls": 1864,
-    "unique_resources": 1296,
-    "downloaded": 1296,
+    "source_pages": 4029,
+    "observed_urls": 1872,
+    "unique_resources": 1301,
+    "downloaded": 1301,
     "failed": 0,
     "deferred": 0,
-    "bytes": 121662366
+    "bytes": 121864566
   },
   "validation_errors": 0,
   "numeric_review_required": 0,
@@ -50,6 +50,7 @@
     "overrides-final-polish-inventory.json": 173,
     "overrides-final-polish-root.json": 18,
     "overrides-final-polish.json": 120,
+    "overrides-guide-artesia.json": 18,
     "overrides-guide-body.json": 402,
     "overrides-guide-final-root.json": 293,
     "overrides-guide-intros.json": 219,
@@ -57,7 +58,7 @@
     "overrides-guide-short-crawler.json": 292,
     "overrides-guide-short-review.json": 1027,
     "overrides-guide-titles.json": 2708,
-    "overrides-heroes-a.json": 275,
+    "overrides-heroes-a.json": 295,
     "overrides-heroes-b.json": 451,
     "overrides-heroes-c.json": 630,
     "overrides-items.json": 578,

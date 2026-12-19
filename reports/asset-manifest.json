@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T02:48:50.443308+00:00",
+  "generated_at": "2026-12-19T04:28:50.473799+00:00",
   "source_origin": "https://heroesofnewerth.com",
   "assets": {
     "https://gamestorage.juvio.com/abilities/1000/icon.webp": {
@@ -3908,6 +3908,50 @@
       "fetched_at": "2026-11-28T02:10:36.239737+00:00",
       "seconds": 0.19
     },
+    "https://gamestorage.juvio.com/abilities/4270/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/abilities/4270/icon.webp",
+      "local_path": "assets/01491848ecaed4e1adff.webp",
+      "source_path": "source/assets/01491848ecaed4e1adff.webp",
+      "status": "ok",
+      "bytes": 28988,
+      "content_type": "image/webp",
+      "sha256": "e83e1437e1c5edcae1aa2b4b72658f6068ac9b648cef17852650d83e3ff5c581",
+      "fetched_at": "2026-12-19T04:24:49.204786+00:00",
+      "seconds": 2.59
+    },
+    "https://gamestorage.juvio.com/abilities/4278/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/abilities/4278/icon.webp",
+      "local_path": "assets/c41c06e24273bdb7dad1.webp",
+      "source_path": "source/assets/c41c06e24273bdb7dad1.webp",
+      "status": "ok",
+      "bytes": 51762,
+      "content_type": "image/webp",
+      "sha256": "70819e87e2a94641d60ca0a31ae5594ebea6eab0be3e80d718d86d67a2ff2b1a",
+      "fetched_at": "2026-12-19T04:24:50.743829+00:00",
+      "seconds": 3.92
+    },
+    "https://gamestorage.juvio.com/abilities/4283/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/abilities/4283/icon.webp",
+      "local_path": "assets/6d8c8cbaabf6116acc2d.webp",
+      "source_path": "source/assets/6d8c8cbaabf6116acc2d.webp",
+      "status": "ok",
+      "bytes": 31952,
+      "content_type": "image/webp",
+      "sha256": "cfe10bc1b394f31c94efd367d3dae9a79d1e6fb0759d47542495eb991ec96b29",
+      "fetched_at": "2026-12-19T04:24:51.236759+00:00",
+      "seconds": 2.09
+    },
+    "https://gamestorage.juvio.com/abilities/4291/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/abilities/4291/icon.webp",
+      "local_path": "assets/504227f4b6bd2a161a17.webp",
+      "source_path": "source/assets/504227f4b6bd2a161a17.webp",
+      "status": "ok",
+      "bytes": 55014,
+      "content_type": "image/webp",
+      "sha256": "0053bc12b07202b907c6c203901a64ed4338f63496121e244fcef582b9679b07",
+      "fetched_at": "2026-12-19T04:24:51.295869+00:00",
+      "seconds": 1.95
+    },
     "https://gamestorage.juvio.com/abilities/434/icon.webp": {
       "canonical_url": "https://gamestorage.juvio.com/abilities/434/icon.webp",
       "local_path": "assets/cc5611fe1a57ccdc77ec.webp",
@@ -6382,6 +6426,17 @@
       "sha256": "915bcb418dc34f2b386d197eea8aeb3dd94b1c623d1195c742a7f219d986f598",
       "fetched_at": "2026-11-28T02:08:56.901160+00:00",
       "seconds": 5.92
+    },
+    "https://gamestorage.juvio.com/cdn-cgi/image/width=144,format=auto,quality=85/heroes/4297/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/heroes/4297/icon.webp",
+      "local_path": "assets/4457dd482a044b58b36a.webp",
+      "source_path": "source/assets/4457dd482a044b58b36a.webp",
+      "status": "ok",
+      "bytes": 34484,
+      "content_type": "image/webp",
+      "sha256": "84f0411bfd379666c042df68e2a552bb8a74689e3871aba6ae16975fc3efb706",
+      "fetched_at": "2026-12-19T04:24:49.145076+00:00",
+      "seconds": 2.73
     },
     "https://gamestorage.juvio.com/cdn-cgi/image/width=144,format=auto,quality=85/heroes/431/icon.webp": {
       "canonical_url": "https://gamestorage.juvio.com/heroes/431/icon.webp",
@@ -9760,6 +9815,17 @@
       "fetched_at": "2026-11-28T02:08:56.901160+00:00",
       "seconds": 5.92
     },
+    "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/4297/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/heroes/4297/icon.webp",
+      "local_path": "assets/4457dd482a044b58b36a.webp",
+      "source_path": "source/assets/4457dd482a044b58b36a.webp",
+      "status": "ok",
+      "bytes": 34484,
+      "content_type": "image/webp",
+      "sha256": "84f0411bfd379666c042df68e2a552bb8a74689e3871aba6ae16975fc3efb706",
+      "fetched_at": "2026-12-19T04:24:49.145076+00:00",
+      "seconds": 2.73
+    },
     "https://gamestorage.juvio.com/cdn-cgi/image/width=320,format=auto,quality=85/heroes/431/icon.webp": {
       "canonical_url": "https://gamestorage.juvio.com/heroes/431/icon.webp",
       "local_path": "assets/1769129c231e8b35b979.webp",
@@ -10981,6 +11047,17 @@
       "fetched_at": "2026-11-28T02:08:56.901160+00:00",
       "seconds": 5.92
     },
+    "https://gamestorage.juvio.com/cdn-cgi/image/width=96,format=auto,quality=85/heroes/4297/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/heroes/4297/icon.webp",
+      "local_path": "assets/4457dd482a044b58b36a.webp",
+      "source_path": "source/assets/4457dd482a044b58b36a.webp",
+      "status": "ok",
+      "bytes": 34484,
+      "content_type": "image/webp",
+      "sha256": "84f0411bfd379666c042df68e2a552bb8a74689e3871aba6ae16975fc3efb706",
+      "fetched_at": "2026-12-19T04:24:49.145076+00:00",
+      "seconds": 2.73
+    },
     "https://gamestorage.juvio.com/cdn-cgi/image/width=96,format=auto,quality=85/heroes/431/icon.webp": {
       "canonical_url": "https://gamestorage.juvio.com/heroes/431/icon.webp",
       "local_path": "assets/1769129c231e8b35b979.webp",
@@ -12201,6 +12278,17 @@
       "sha256": "915bcb418dc34f2b386d197eea8aeb3dd94b1c623d1195c742a7f219d986f598",
       "fetched_at": "2026-11-28T02:08:56.901160+00:00",
       "seconds": 5.92
+    },
+    "https://gamestorage.juvio.com/heroes/4297/icon.webp": {
+      "canonical_url": "https://gamestorage.juvio.com/heroes/4297/icon.webp",
+      "local_path": "assets/4457dd482a044b58b36a.webp",
+      "source_path": "source/assets/4457dd482a044b58b36a.webp",
+      "status": "ok",
+      "bytes": 34484,
+      "content_type": "image/webp",
+      "sha256": "84f0411bfd379666c042df68e2a552bb8a74689e3871aba6ae16975fc3efb706",
+      "fetched_at": "2026-12-19T04:24:49.145076+00:00",
+      "seconds": 2.73
     },
     "https://gamestorage.juvio.com/heroes/431/icon.webp": {
       "canonical_url": "https://gamestorage.juvio.com/heroes/431/icon.webp",
@@ -20509,13 +20597,13 @@
     }
   },
   "summary": {
-    "source_pages": 4014,
-    "observed_urls": 1864,
-    "unique_resources": 1296,
-    "downloaded": 1296,
+    "source_pages": 4029,
+    "observed_urls": 1872,
+    "unique_resources": 1301,
+    "downloaded": 1301,
     "failed": 0,
     "deferred": 0,
-    "bytes": 121662366
+    "bytes": 121864566
   },
   "notes": [
     "Video, audio, game downloads, JavaScript, trackers and unrelated social assets are not mirrored.",

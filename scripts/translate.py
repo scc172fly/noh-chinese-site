@@ -59,6 +59,7 @@ def replace_terms(text,terms):
 
 def numeric_signature(s):
     # Ignore thousands separators and decimal formatting, preserve order and signs.
+    s=re.sub(r'(?<![\w.])\.(?=\d)', '0.', s)  # Skill timings such as .35 seconds.
     out=[]
     for x in re.findall(r'(?<![0-9])[-+]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?',s):
         try:out.append(float(x.replace(',','')))

@@ -19,6 +19,59 @@
     event.currentTarget.setAttribute('aria-pressed', String(original));
   });
   $('.zh-back-top')?.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+  // Hover or focus previews a stat. Clicking or tapping keeps it visible.
+  const statButtons = $$('.zh-stat-info');
+  if (statButtons.length) {
+    const header = $('.zh-header');
+    let active = null, pinned = false;
+    function positionTip() {
+      if (!active) return;
+      const rect = active.getBoundingClientRect();
+      const tip = active.nextElementSibling;
+      const center = rect.left + rect.width / 2;
+      const edge = tip.offsetWidth / 2 + 8;
+      const x = Math.max(edge, Math.min(center, document.documentElement.clientWidth - edge));
+      tip.style.setProperty('--shift', (x - center) + 'px');
+      tip.classList.toggle('is-below', rect.top - tip.offsetHeight - 8 < header.getBoundingClientRect().bottom);
+    }
+    function closeTip() {
+      if (!active) return;
+      active.nextElementSibling.hidden = true;
+      active = null;
+      pinned = false;
+    }
+    function showTip(button) {
+      if (active === button) return;
+      closeTip();
+      active = button;
+      button.nextElementSibling.hidden = false;
+      positionTip();
+    }
+    statButtons.forEach(button => {
+      const wrapper = button.parentElement;
+      wrapper.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse' && !pinned) showTip(button);
+      });
+      wrapper.addEventListener('pointerleave', () => {
+        if (active === button && !pinned) closeTip();
+      });
+      button.addEventListener('focus', () => {
+        if (button.matches(':focus-visible')) showTip(button);
+      });
+      button.addEventListener('blur', () => { if (active === button) closeTip(); });
+      button.addEventListener('click', () => {
+        if (active === button && pinned) return closeTip();
+        showTip(button);
+        pinned = true;
+      });
+    });
+    document.addEventListener('pointerdown', event => {
+      if (active && !active.parentElement.contains(event.target)) closeTip();
+    });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeTip(); });
+    window.addEventListener('resize', positionTip);
+    window.addEventListener('scroll', positionTip, {passive:true});
+  }
   // File URLs have no usable HTTP referrer for YouTube. Keep the real watch
   // link as the file/no-JavaScript fallback; embed only on HTTP(S), on click.
   $$('[data-youtube-id]').forEach(trigger => {

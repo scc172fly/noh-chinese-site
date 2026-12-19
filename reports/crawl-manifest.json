@@ -8,8 +8,8 @@
       "canonical_routes": 21
     },
     "sitemap-heroes.xml": {
-      "all_locale_urls": 2997,
-      "canonical_routes": 111
+      "all_locale_urls": 3024,
+      "canonical_routes": 112
     },
     "sitemap-items.xml": {
       "all_locale_urls": 5292,
@@ -24,8 +24,8 @@
       "canonical_routes": 34
     },
     "sitemap-guides.xml": {
-      "all_locale_urls": 3024,
-      "canonical_routes": 112
+      "all_locale_urls": 3051,
+      "canonical_routes": 113
     }
   },
   "pages": [
@@ -180,14 +180,14 @@
       "final_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes",
       "file": "source/pages/zh-hans__learnatorium__heroes.html",
       "status": 200,
-      "reused_snapshot": true,
-      "fetched_at": "2026-11-28T02:06:00+00:00",
-      "bytes": 73225,
-      "sha256": "1e4f2e8283360445c1b1ee1b815bb1e6f13ffc5cc49074b562b04c14ed4f10b9",
+      "fetched_at": "2026-12-19T04:23:46+00:00",
+      "bytes": 77715,
+      "sha256": "0087a21d52e6dbfe9ebae866fab28d3bcdf67550eb934988e9420f0d5436a60f",
       "title": "HoN 英雄百科：全英雄技能资料大全 | Heroes of Newerth",
       "html_lang": "zh-Hans",
       "content_available": true,
-      "content_kind": "rendered_html"
+      "content_kind": "rendered_html",
+      "content_type": "text/html"
     },
     {
       "route": "/learnatorium/heroes/armadon",
@@ -204,6 +204,23 @@
       "title": "Armadon：技能、出装与属性 | HoN Wiki",
       "html_lang": "zh-Hans",
       "reused_snapshot": true,
+      "content_available": true,
+      "content_kind": "rendered_html"
+    },
+    {
+      "route": "/learnatorium/heroes/artesia",
+      "source_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/artesia",
+      "discovered_in": "https://heroesofnewerth.com/sitemap-heroes.xml",
+      "source_locale": "zh-Hans",
+      "file": "source/pages/zh-hans__learnatorium__heroes__artesia.html",
+      "status": 200,
+      "final_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/artesia",
+      "content_type": "text/html",
+      "fetched_at": "2026-12-19T04:23:46+00:00",
+      "bytes": 62723,
+      "sha256": "74d0803b65aac5384e775b7880b4e2b841e1b698f62c2fc89fad25d9b6321eee",
+      "title": "Artesia：技能、出装与属性 | HoN Wiki",
+      "html_lang": "zh-Hans",
       "content_available": true,
       "content_kind": "rendered_html"
     },
@@ -1026,12 +1043,11 @@
       "status": 200,
       "final_url": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/magmus",
       "content_type": "text/html",
-      "fetched_at": "2026-11-28T02:08:42+00:00",
-      "bytes": 112040,
-      "sha256": "c9d81b99ac8185211ce097fa6cfa53d5d182e7c1f29740a534477ec16b2a3949",
+      "fetched_at": "2026-12-19T04:26:14+00:00",
+      "bytes": 115839,
+      "sha256": "bda335c621af07207621976c0d4186c35cc5072fd34656224eb1e2a3fd86861d",
       "title": "Magmus：技能、出装与属性 | HoN Wiki",
       "html_lang": "zh-Hans",
-      "reused_snapshot": true,
       "content_available": true,
       "content_kind": "rendered_html"
     },
@@ -7381,6 +7397,23 @@
       "bytes": 135965,
       "sha256": "a222ac22ea9c188b479971567d2a0657a260dd235a8e8304df8591973e49ed24",
       "title": "Armadon 攻略与出装 | Heroes of Newerth",
+      "html_lang": "zh-Hans",
+      "content_available": true,
+      "content_kind": "rendered_html"
+    },
+    {
+      "route": "/guides/heroes/artesia",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/learnatorium/heroes/artesia",
+      "file": "source/pages/zh-hans__guides__heroes__artesia.html",
+      "status": 200,
+      "final_url": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "content_type": "text/html",
+      "fetched_at": "2026-12-19T04:27:51+00:00",
+      "bytes": 117171,
+      "sha256": "4858c4f191d5da6119436e05be0bffa4f0dedc6e7b36e15d14632e80b140e359",
+      "title": "Artesia 攻略与出装 | Heroes of Newerth",
       "html_lang": "zh-Hans",
       "content_available": true,
       "content_kind": "rendered_html"
@@ -56911,6 +56944,201 @@
       "fetched_at": "2026-11-28T02:47:23+00:00",
       "bytes": 14762,
       "sha256": "603971656d1c7f2139a961457d4b5ea9dd3a9c8efbda2fa8d18a76c64e4da7c2"
+    },
+    {
+      "route": "/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "data_file": "source/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266.json",
+      "file": "source/pages/guide-api__6ba62303-d30c-4e1f-8722-62fdd99c7266.html",
+      "status": 200,
+      "title": "Absenthia’s MW SUPPORT/CORE Artesia",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:08+00:00",
+      "bytes": 13708,
+      "sha256": "b3e821c9bdaa2019613a62b3b6de29df3ff022db5a8b90531b803f5ba184cd31"
+    },
+    {
+      "route": "/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "data_file": "source/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f.json",
+      "file": "source/pages/guide-api__f4b680c8-cd80-4dc0-972f-d4a36797274f.html",
+      "status": 200,
+      "title": "Absenthia’s MID LANE Artesia",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:10+00:00",
+      "bytes": 16428,
+      "sha256": "c0c0cf75451f5528a3d0af586590834766935835151e35e71ab612f5c6a3aba3"
+    },
+    {
+      "route": "/guides/75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "data_file": "source/guides/75158169-98a9-41ab-8aea-ccc6b87880ac.json",
+      "file": "source/pages/guide-api__75158169-98a9-41ab-8aea-ccc6b87880ac.html",
+      "status": 200,
+      "title": "Artesia bad support",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:09+00:00",
+      "bytes": 14753,
+      "sha256": "1d4fa8f042406b91d68bf2bd330010550ce80ac8591a1b251f02513b28702fdd"
+    },
+    {
+      "route": "/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "data_file": "source/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09.json",
+      "file": "source/pages/guide-api__4b4f43d6-3795-444d-bfa9-f3062f529a09.html",
+      "status": 200,
+      "title": "MW Artesia Nuker Build",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:10+00:00",
+      "bytes": 15179,
+      "sha256": "bb311d203ed82d2ffeb2f51457b939f41d59ba60908229bbd2047b573a43ba88"
+    },
+    {
+      "route": "/guides/82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "data_file": "source/guides/82d6ead7-7001-4abb-9eaa-026dc621a373.json",
+      "file": "source/pages/guide-api__82d6ead7-7001-4abb-9eaa-026dc621a373.html",
+      "status": 200,
+      "title": "ChaoPopzNaJa8",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:11+00:00",
+      "bytes": 14036,
+      "sha256": "6f9dc2cff676bb4a083186b8e4aaf76dc57e39464a7bc5806e8aa1282f10b78e"
+    },
+    {
+      "route": "/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "data_file": "source/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078.json",
+      "file": "source/pages/guide-api__4d7713b1-be9c-4c0f-a896-eb3ff7abe078.html",
+      "status": 200,
+      "title": "WYG's Guide to Support Artesia",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:11+00:00",
+      "bytes": 16814,
+      "sha256": "4e0c34c1b3aa6b561798a917e967019269715342d9d121b526a8eb6febc670f4"
+    },
+    {
+      "route": "/guides/4bd44a29-402c-4f71-99ea-681583e81845",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4bd44a29-402c-4f71-99ea-681583e81845",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/4bd44a29-402c-4f71-99ea-681583e81845",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=4bd44a29-402c-4f71-99ea-681583e81845",
+      "data_file": "source/guides/4bd44a29-402c-4f71-99ea-681583e81845.json",
+      "file": "source/pages/guide-api__4bd44a29-402c-4f71-99ea-681583e81845.html",
+      "status": 200,
+      "title": "zSkippy's guide to Artesia",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:12+00:00",
+      "bytes": 14344,
+      "sha256": "560fb263012c2998c62693ec461660422d9e58d257f08fcba42ec1f3a8679ff0"
+    },
+    {
+      "route": "/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "data_file": "source/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9.json",
+      "file": "source/pages/guide-api__bcd19d77-5c84-4160-8c4a-afdff9b401e9.html",
+      "status": 200,
+      "title": "HAAAAVADA KEDAVRA!",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:12+00:00",
+      "bytes": 13983,
+      "sha256": "1b7bf3a6ee1c3ebd70d2a1a26ba74712e1d09a0736c4c46c28f7b52c2f30b052"
+    },
+    {
+      "route": "/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "data_file": "source/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf.json",
+      "file": "source/pages/guide-api__0effd0de-c8b4-40fb-af03-3e848d2027cf.html",
+      "status": 200,
+      "title": "WYG's Guide to Core Artesia",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:13+00:00",
+      "bytes": 17013,
+      "sha256": "65d9a6dbe22866f5245bd15b74be9d57609b95f164cb77a019ca1cdfe4bab542"
+    },
+    {
+      "route": "/guides/736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "data_file": "source/guides/736ebe15-8a8a-4611-859f-baf9db11ead0.json",
+      "file": "source/pages/guide-api__736ebe15-8a8a-4611-859f-baf9db11ead0.html",
+      "status": 200,
+      "title": "AdmiralPenguin",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:13+00:00",
+      "bytes": 13904,
+      "sha256": "0d6c6691ece5e6445f8f37a741efa9e78aa321b9e06dd515cd3b7d63f15f7a9a"
+    },
+    {
+      "route": "/guides/e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "data_file": "source/guides/e70363eb-51f7-440b-b651-4a05a1e35cea.json",
+      "file": "source/pages/guide-api__e70363eb-51f7-440b-b651-4a05a1e35cea.html",
+      "status": 200,
+      "title": "îñwÆårthGødküÿ56",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:14+00:00",
+      "bytes": 13917,
+      "sha256": "33d7139ba1cbdaa28102300866ab95adef267c01b1ba5e24e19923b52fe30e45"
+    },
+    {
+      "route": "/guides/21668491-168e-4ac3-bf53-aa959e946f53",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/21668491-168e-4ac3-bf53-aa959e946f53",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/21668491-168e-4ac3-bf53-aa959e946f53",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=21668491-168e-4ac3-bf53-aa959e946f53",
+      "data_file": "source/guides/21668491-168e-4ac3-bf53-aa959e946f53.json",
+      "file": "source/pages/guide-api__21668491-168e-4ac3-bf53-aa959e946f53.html",
+      "status": 200,
+      "title": "HIGH MAGICK SCHOOL",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:15+00:00",
+      "bytes": 14100,
+      "sha256": "0db0c87871886f55ae56326a46ddc2840f69763de440d8f03016337eae89e10a"
+    },
+    {
+      "route": "/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "web_source_url": "https://heroesofnewerth.com/zh-hans/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "data_source_url": "https://guides.juvio.com/v1/guides/get?guideId=5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "data_file": "source/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4.json",
+      "file": "source/pages/guide-api__5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4.html",
+      "status": 200,
+      "title": "GoodByeKlanx",
+      "content_available": true,
+      "content_kind": "api-rendered",
+      "fetched_at": "2026-12-19T04:28:15+00:00",
+      "bytes": 13573,
+      "sha256": "3fe050533bd432da5dc7350c9a339f5d8314b1bf023130cb245ea9edbc140997"
     }
   ],
   "excluded": [
@@ -56931,12 +57159,12 @@
       "reason": "Official account, redemption, or marketplace service; static site supplies an official-service bridge."
     }
   ],
-  "updated_at": "2026-11-28T02:47:45+00:00",
+  "updated_at": "2026-12-19T04:28:50+00:00",
   "counts": {
-    "pages": 3167,
-    "successful": 3167,
+    "pages": 3182,
+    "successful": 3182,
     "failed": 0,
-    "content_available": 3163,
+    "content_available": 3178,
     "metadata_shells": 4,
     "service_bridges": 4
   },
@@ -72486,6 +72714,84 @@
       "source_url": "https://heroesofnewerth.com/zh-hans/guides/c9256b71-e1a5-41db-9bfa-663dd44e23c4",
       "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/zephyr",
       "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/6ba62303-d30c-4e1f-8722-62fdd99c7266",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/f4b680c8-cd80-4dc0-972f-d4a36797274f",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/75158169-98a9-41ab-8aea-ccc6b87880ac",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4b4f43d6-3795-444d-bfa9-f3062f529a09",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/82d6ead7-7001-4abb-9eaa-026dc621a373",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4d7713b1-be9c-4c0f-a896-eb3ff7abe078",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/4bd44a29-402c-4f71-99ea-681583e81845",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/4bd44a29-402c-4f71-99ea-681583e81845",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/bcd19d77-5c84-4160-8c4a-afdff9b401e9",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/0effd0de-c8b4-40fb-af03-3e848d2027cf",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/736ebe15-8a8a-4611-859f-baf9db11ead0",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/e70363eb-51f7-440b-b651-4a05a1e35cea",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/21668491-168e-4ac3-bf53-aa959e946f53",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/21668491-168e-4ac3-bf53-aa959e946f53",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
+    },
+    {
+      "route": "/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "source_url": "https://heroesofnewerth.com/zh-hans/guides/5b2c7f31-2af1-43d8-903b-e1e8d7a59fa4",
+      "discovered_in": "https://heroesofnewerth.com/zh-hans/guides/heroes/artesia",
+      "source_locale": "zh-Hans"
     }
   ],
   "complete": true,
@@ -72493,11 +72799,11 @@
   "individual_guides_captured": true,
   "guide_source_boundary": "Public guide bodies are captured through the same unauthenticated GET API used by the official guide viewer, limited to IDs exposed by the snapshot indexes. Live voting, favorites and editing stay on the official service. Indexes expose up to 24 guides per hero; this is a bounded public snapshot, not an export of the entire live guide database.",
   "core_content_complete": true,
-  "core_content_expected": 572,
-  "core_content_available": 572,
+  "core_content_expected": 574,
+  "core_content_available": 574,
   "guide_api_snapshot": {
-    "expected": 2591,
-    "captured": 2591,
+    "expected": 2604,
+    "captured": 2604,
     "excluded": 0,
     "complete": true,
     "manifest": "reports/guide-manifest.json"

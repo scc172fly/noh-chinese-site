@@ -29,7 +29,7 @@ def main():
     dictionary_rows='\n'.join(f'| `{name}` | {count:,} |' for name,count in dictionaries.items())
     report=f'''# HoN 重生中文资料站：翻译与交付报告
 
-快照日期：{build.get('snapshot_date','2026-11-28')}。对应入口：[原站学习中心](https://heroesofnewerth.com/zh-hans/learnatorium/)。
+基础快照采集于 {build.get('snapshot_date','2026-11-28')}。2026-12-19 对照[官网英雄目录](https://heroesofnewerth.com/zh-hans/learnatorium/heroes)补充阿特西娅和 13 篇攻略，更新熔岩巨人的终极技能说明，并恢复属性提示。各资料页标明其来源采集日期。
 
 ## 交付结果
 
@@ -41,7 +41,7 @@ def main():
 
 另外包含官网首页、学习中心总入口、各分类目录、游戏介绍、回归指南、行为准则、管理与测试申请说明等公开内容，以及搜索页、全站目录、汉化说明和明确的官方服务入口。
 
-原始站点地图清单为576条规范路径，其中4条账号/交易服务采用中文入口页处理；其余572个公开渲染页面已纳入构建。玩家攻略为额外发现的公开条目，单独记录在 `reports/guide-manifest.json`，当前可用 {guides.get('counts',{}).get('ok',0):,} / {guides.get('expected',0):,} 篇。所有数量均指采集时的公开快照，不代表站点未来更新或整个动态投稿数据库。
+站点地图包含 {sum(v['canonical_routes'] for v in crawl['sitemap_counts'].values())} 条规范路径，其中 {len(crawl['excluded'])} 条账号或交易服务采用中文入口页处理，另有 {crawl['core_content_available']} 个公开页面已纳入构建。玩家攻略单独记录在 `reports/guide-manifest.json`，当前可用 {guides.get('counts',{}).get('ok',0):,} / {guides.get('expected',0):,} 篇。数量以采集时的公开快照为准。
 
 ## 翻译方式与质量边界
 
@@ -69,6 +69,7 @@ def main():
 
 - 保留原站黑金色视觉、图片、字体和主要内容结构，补充中文导航和窄屏布局。
 - 支持中英文全站搜索、英雄定位筛选、物品与机制分类筛选，以及当前攻略列表的排序。
+- 英雄、首领和野怪的属性图标支持悬停预览、点击或轻触固定、键盘操作及中英切换。
 - 攻略目录可叠加地图和定位筛选，再按名称搜索或排序。
 - 攻略正文包含25级技能加点表、出装分组、作者、版本与原始更新时间；可点击物品或英雄进入中文详情。
 - 站内页面及资源采用相对路径，适用于 `https://用户名.github.io/仓库名/` 这类项目站点地址。

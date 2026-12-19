@@ -1,0 +1,23 @@
+{
+  "Primary Attribute": {"zh": "每点主属性增加 1 点基础攻击力。", "en": "Each point of the primary attribute adds 1 base damage."},
+  "Base Strength": {"zh": "每点力量增加 21 点生命值上限，每秒额外回复 0.08 点生命值。", "en": "Each point of Strength adds 21 maximum health and 0.08 health per second."},
+  "Base Agility": {"zh": "每点敏捷增加 0.14 点护甲和 0.01 点攻击速度。", "en": "Each point of Agility adds 0.14 armor and 0.01 attack speed."},
+  "Base Intelligence": {"zh": "每点智力增加 13 点魔法值上限，每秒额外回复 0.05 点魔法值。", "en": "Each point of Intelligence adds 13 maximum mana and 0.05 mana per second."},
+  "Attack Type": {"zh": "普通攻击的方式，分为近战和远程。", "en": "Basic attacks can be melee or ranged."},
+  "Attack Range": {"zh": "普通攻击能打到敌人的最远距离。", "en": "The farthest distance from which a basic attack can hit an enemy."},
+  "Attack Animation": {"zh": "斜线前后分别是普通攻击的前摇和后摇时间，单位为秒。", "en": "Attack wind-up and recovery times in seconds, separated by a slash."},
+  "Armor": {"zh": "减少受到的物理伤害。", "en": "Reduces incoming physical damage."},
+  "Magic Armor": {"zh": "减少受到的魔法伤害。", "en": "Reduces incoming magic damage."},
+  "Base Health Regen": {"zh": "每秒自然回复的生命值。", "en": "Health naturally restored each second."},
+  "Base Mana Regen": {"zh": "每秒自然回复的魔法值。", "en": "Mana naturally restored each second."},
+  "Move Speed": {"zh": "每秒能移动的距离，以游戏距离单位计。", "en": "Distance traveled per second in game units."},
+  "Turn Rate": {"zh": "转向新目标的速度。数值越高，转身越快。", "en": "How fast the hero can change direction."},
+  "Gold Bounty": {"zh": "击杀该单位获得的金币。", "en": "Gold awarded for a kill."},
+  "Experience Bounty": {"zh": "击杀该单位获得的经验值。", "en": "Experience awarded for a kill."},
+  "Team Gold": {"zh": "击杀首领后全队共享的金币。", "en": "Gold shared by the team that defeats the boss."},
+  "Consolation Gold": {"zh": "首领被击杀后，另一方队伍获得的补偿金币。", "en": "Gold awarded to the opposing team when the boss falls."},
+  "Attack Damage": {"zh": "每次普通攻击造成的伤害。", "en": "Damage dealt per basic attack."},
+  "Base Health": {"zh": "该单位的生命值上限。", "en": "The unit’s maximum health."},
+  "Max Mana": {"zh": "该单位的魔法值上限。", "en": "The unit’s mana capacity."},
+  "Mana Regen": {"zh": "每秒回复的魔法值。", "en": "Mana restored each second."}
+}

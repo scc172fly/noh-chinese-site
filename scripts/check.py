@@ -4,10 +4,11 @@ import collections, json, re, sys
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from lxml import html
-from content import ROOT, load_json, save_json, normalized, EN
+from content import ROOT, load_json, save_json, normalized, route_of
 from translate import numeric_signature, glossary, replace_terms
 
 DIST=ROOT/'dist'
+STAT_PAGE=re.compile(r'/learnatorium/(?:heroes|bosses|mobs)/[^/]+')
 MONTHS=dict(zip('January February March April May June July August September October November December'.split(),range(1,13)))
 
 def values(text):
@@ -20,14 +21,30 @@ def date_values(text):
     pattern=r'\b(\d{1,2}) ('+'|'.join(MONTHS)+r') (\d{4})\b'
     return values(re.sub(pattern,lambda m:f'{m.group(1)} {MONTHS[m.group(2)]} {m.group(3)}',text))
 
+def check_stat_help(tree,route,failures):
+    labels=tree.find_class('stat-label')
+    ids=collections.Counter(tree.xpath('//@id'))
+    for label in labels:
+        row=label.getparent()
+        buttons=row.find_class('zh-stat-info')
+        tips=row.xpath('.//*[@role="tooltip" and normalize-space(@data-en) and normalize-space(@data-zh)]')
+        if len(buttons)==len(tips)==1:
+            button=buttons[0];tip_id=tips[0].get('id')
+            if (button.tag=='button' and normalized(button.get('aria-label')) and button.find_class('fa-circle-info')
+                and tip_id and ids[tip_id]==1 and button.get('aria-describedby')==tip_id):
+                continue
+        failures.append({'route':route,'error':'missing or invalid stat tooltip','stat':normalized(label.text_content())})
+    return len(labels)
+
 def main():
     failures=[];links=0;assets=0;external=set();numbers={};missing_imgs=set();runtime_scripts=set();terms=glossary();number_names=set()
     lexical={x['en']:x for p in ('guide-numeric-lexical-review.json','numeric-lexical-review.json','accuracy-numeric-semantic-review.json') for x in load_json(ROOT/'reports'/p,[])}
-    lexical_used={};rendered_videos=collections.Counter()
+    lexical_used={};rendered_videos=collections.Counter();rendered_stats={}
     pages=sorted(DIST.rglob('*.html'))
     for page in pages:
         tree=html.fromstring(page.read_bytes())
         route=tree.xpath('string(//body/@data-route)')
+        if STAT_PAGE.fullmatch(route):rendered_stats[route]=check_stat_help(tree,route,failures)
         for trigger in tree.xpath('//*[@data-youtube-id]'):
             video_id=trigger.get('data-youtube-id')
             rendered_videos[(route,video_id)]+=1
@@ -68,12 +85,19 @@ def main():
                 if len(entry['pages'])<3:entry['pages'].append(str(page.relative_to(DIST)))
     # Compare output against original facade thumbnails, not the generated
     # manifest: this catches accidentally converting a player back to a link.
-    source_videos=collections.Counter()
+    source_videos=collections.Counter();source_heroes=set()
     source_records={r['route']:r for r in load_json(ROOT/'reports/crawl-manifest.json').get('pages',[]) if r.get('status')==200 and r.get('content_available',True)}
     for route,record in source_records.items():
         path=ROOT/record.get('file','')
         if not path.is_file():continue
         raw=path.read_text()
+        if route=='/learnatorium/heroes':
+            source_heroes={route_of(url) for url in html.fromstring(raw).xpath('//*[@id="heroes-grid"]/a/@href')}
+            source_heroes.discard(None)
+        if STAT_PAGE.fullmatch(route):
+            expected=raw.count('fa-circle-info')
+            if rendered_stats.get(route,0)!=expected:
+                failures.append({'route':route,'error':'stat tooltip coverage mismatch','expected':expected,'actual':rendered_stats.get(route,0)})
         if 'youtube-facade' not in raw:continue
         original=html.fromstring(raw)
         for trigger in original.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," youtube-facade ")]'):
@@ -90,10 +114,14 @@ def main():
     byroute=collections.Counter(x['route'] for x in records)
     for route,count in byroute.items():
         if count!=1:failures.append({'error':'duplicate search route','route':route})
-    expected={'heroes':111,'items':196}
-    counts={kind:len([r for r in byroute if re.fullmatch('/learnatorium/'+kind+'/[^/]+',r)]) for kind in expected}
-    for kind,n in expected.items():
-        if counts[kind]!=n:failures.append({'error':'coverage mismatch','kind':kind,'expected':n,'actual':counts[kind]})
+    heroes={r for r in byroute if re.fullmatch('/learnatorium/heroes/[^/]+',r)}
+    counts={'heroes':len(heroes),'items':sum(bool(re.fullmatch('/learnatorium/items/[^/]+',r)) for r in byroute)}
+    if len(source_heroes)<112:
+        failures.append({'error':'incomplete source hero list','minimum':112,'actual':len(source_heroes)})
+    if heroes!=source_heroes:
+        failures.append({'error':'hero coverage mismatch','missing':sorted(source_heroes-heroes),'unexpected':sorted(heroes-source_heroes)})
+    if counts['items']!=196:
+        failures.append({'error':'coverage mismatch','kind':'items','expected':196,'actual':counts['items']})
     report={'html_pages':len(pages),'indexed_pages':len(records),'internal_links_checked':links,'local_assets_checked':assets,'runtime_scripts':sorted(runtime_scripts),'core_detail_counts':counts,'structural_errors':failures,'numeric_mismatches':list(numbers.values()),'reviewed_number_name_translations':sorted(number_names),'reviewed_numeric_lexical_exceptions':list(lexical_used.values()),'external_url_count':len(external),'video_coverage':video_check}
     save_json(ROOT/'reports/validation.json',report)
     save_json(ROOT/'reports/numeric-final-review.json',list(numbers.values()))
