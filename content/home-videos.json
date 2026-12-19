@@ -1,5 +1,10 @@
 {
   "trailer": "hon_announcement_trailer",
+  "optimizedTrailer": {
+    "file": "trailer-6647a7687a42.mp4",
+    "sourceSha256": "63640cb345cb361454b65cd0a12cd6d261d2b122f17a6137874d90e467da14b0",
+    "ffmpegOptions": "-c:v libx264 -preset slow -threads 6 -crf 24 -maxrate 1350k -bufsize 1300k -x264-params vbv-init=0.5 -g 120 -movflags +faststart -an"
+  },
   "roles": {
     "carry": "hon-chronos",
     "mid": "hon-pyromancer",

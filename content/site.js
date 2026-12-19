@@ -229,7 +229,7 @@
     video.src=tab.dataset.video;
     playMuted(video);
   }
-  const backgroundVideos=$$('video[autoplay]');
+  const backgroundVideos=$$('video[autoplay],video[data-preview]');
   const previewObserver=new IntersectionObserver(entries=>{
     for(const {target,isIntersecting} of entries){
       if(isIntersecting){
@@ -243,7 +243,6 @@
   });
   // Start the hero immediately. Defer the larger previews below the fold.
   for(const video of backgroundVideos.filter(v=>v.dataset.preview)){
-    video.autoplay=false;
     previewObserver.observe(video);
   }
   backgroundVideos.forEach(playMuted);

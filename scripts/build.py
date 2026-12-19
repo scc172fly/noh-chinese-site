@@ -61,6 +61,13 @@ class Builder:
         self.stat_help=load_json(ROOT/'content/stat-help.json')
         self.patch_previews=load_json(ROOT/'content/patch-previews.json')
         self.home_videos=load_json(ROOT/'content/home-videos.json')
+        # Fall back to the official file if a later snapshot changes the trailer.
+        self.trailer=None
+        original=self.assets.get(ORIGIN+'/hon-content/media/video/'+self.home_videos['trailer']+'.mp4')
+        optimized=self.home_videos['optimizedTrailer']
+        if original and original['sha256']==optimized['sourceSha256']:
+            self.trailer=ROOT/'content'/optimized['file']
+            self.assets[original['canonical_url']]={**original,'local_path':'assets/'+self.trailer.name}
         self.heroes={slug(x['translatedName']):x for x in self.gamedata.get('heroes',[])}
         self.hero_roles={}
         for route,record in self.records.items():
@@ -149,8 +156,10 @@ class Builder:
         css.append(f'<link rel="stylesheet" href="{relative(DIST/"assets/site.css",page)}">')
         footer=f'''<footer class="zh-footer"><div class="zh-footer-inner"><div><strong>HoN 重生 · 中文资料站</strong><p>非官方中文翻译快照 · {page_date}。游戏名称、原文和美术素材归原权利人所有。</p><p>Heroes of Newerth © Garena Online · 原站运营：Kongor Studios</p><a href="{href('/about-translation',page)}">译名与翻译说明</a><a href="{href('/site-map',page)}">全站目录</a><a href="https://heroesofnewerth.com/zh-hans/" target="_blank" rel="noopener noreferrer">官方网站</a></div></div></footer>'''
         source=f'<a href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">查看官方原页</a>' if source_url else f'<a href="{href("/about-translation",page)}">查看汉化说明</a>'
+        # The homepage has no search input. Keep its first requests for the trailer.
+        search_script='' if route=='/' else f'<script src="{relative(DIST/"assets/search-index.js",page)}" defer></script>'
         root=relative(DIST/'index.html',page).removesuffix('index.html')
-        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>{esc(title)} · HoN 中文资料站</title><meta name="description" content="{esc(summary or title+'，超神英雄重生非官方中文资料。')}">{''.join(css)}<link rel="icon" href="{esc(self.asset('/hon-content/media/img/hon_icon-96.webp',page))}"></head><body data-root="{root}" data-route="{esc(route)}">{self.header(page,route)}<div class="zh-notice"><span>非官方中文资料 · {page_date} 快照 · 支持中英文检索</span>{source}</div><main class="zh-content" id="main-content">{body}</main>{footer}<button class="zh-back-top" aria-label="返回页面顶部">回到顶部</button><script src="{relative(DIST/'assets/search-index.js',page)}" defer></script><script src="{relative(DIST/'assets/site.js',page)}" defer></script></body></html>'''
+        return f'''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>{esc(title)} · HoN 中文资料站</title><meta name="description" content="{esc(summary or title+'，超神英雄重生非官方中文资料。')}">{''.join(css)}<link rel="icon" href="{esc(self.asset('/hon-content/media/img/hon_icon-96.webp',page))}"></head><body data-root="{root}" data-route="{esc(route)}">{self.header(page,route)}<div class="zh-notice"><span>非官方中文资料 · {page_date} 快照 · 支持中英文检索</span>{source}</div><main class="zh-content" id="main-content">{body}</main>{footer}<button class="zh-back-top" aria-label="返回页面顶部">回到顶部</button>{search_script}<script src="{relative(DIST/'assets/site.js',page)}" defer></script></body></html>'''
 
     def context_tr(self,key,route,node,attribute=None):
         # A short source label can describe different entities. Match the source
@@ -493,6 +502,8 @@ class Builder:
             poster=vid.get('poster');source=vid.get('src') or vid.xpath('string(./source/@src)')
             if route=='/' and 'autoplay' in vid.attrib:
                 if not source:
+                    # An autoplay attribute overrides preload=none before JS can pause it.
+                    vid.attrib.pop('autoplay',None)
                     if poster:
                         vid.set('src',poster.replace('-poster.webp','.mp4'))
                         vid.set('data-preview','boss')
@@ -556,6 +567,7 @@ class Builder:
         DIST.mkdir(exist_ok=True);(DIST/'assets').mkdir(exist_ok=True)
         for p in (ROOT/'source/assets').glob('*'):
             if p.is_file():shutil.copy2(p,DIST/'assets'/p.name)
+        if self.trailer:shutil.copy2(self.trailer,DIST/'assets'/self.trailer.name)
         for name in ('site.css','site.js','fa-solid-900.woff2','fontawesome-LICENSE.txt'):
             shutil.copy2(ROOT/'content'/name,DIST/'assets'/name)
         blank=[]

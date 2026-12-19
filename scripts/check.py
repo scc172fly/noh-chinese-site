@@ -68,7 +68,11 @@ def main():
         tree=html.fromstring(page.read_bytes())
         route=tree.xpath('string(//body/@data-route)')
         if route=='/':
-            videos=tree.xpath('//video[@muted and @playsinline and @autoplay and @loop]')
+            videos=tree.xpath('//video[@muted and @playsinline and @loop]')
+            if len(tree.xpath('//video[@autoplay and @preload="auto"]'))!=1 or len(tree.xpath('//video[@data-preview and not(@autoplay) and @preload="none"]'))!=2:
+                failures.append({'error':'only the homepage trailer should load on startup'})
+            if tree.xpath('//script[contains(@src,"search-index.js")]'):
+                failures.append({'error':'unused search index on homepage'})
             clips=tree.xpath('//video/@src|//video/source/@src|//*[@data-video]/@data-video')
             if len(videos)!=3 or len(set(clips))!=9 or not all(x.startswith('assets/') and x.endswith('.mp4') for x in clips):
                 failures.append({'error':'homepage video coverage or autoplay attributes changed'})
